@@ -3,22 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>Vedic Shanti | Classical Remedial Upayas, Relationship & Marriage Kundli</title>
-  
+  <title>Vedic Shanti | Nitya Shwana Seva, Kalashtami &amp; Kundli</title>
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Google Fonts: Playfair Display (Serif) & Inter (Sans) -->
+  <!-- Google Fonts: Playfair Display (Serif), Cinzel & Inter (Sans) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
-
   <!-- Cashfree Payments v3 SDK -->
   <script src="https://sdk.cashfree.com/js/v3/cashfree.js"></script>
-  
   <!-- Custom Spiritual Pastel Styling -->
   <style>
     :root {
@@ -29,11 +24,10 @@
       --rose-soft: #FCEFEF;
       --lavender-soft: #F2EEFA;
     }
-    
     body {
       font-family: 'Inter', sans-serif;
       background-color: var(--bg-warm);
-      background-image: 
+      background-image:
         radial-gradient(at 0% 0%, rgba(212, 163, 115, 0.12) 0px, transparent 50%),
         radial-gradient(at 100% 0%, rgba(226, 236, 233, 0.4) 0px, transparent 50%),
         radial-gradient(at 50% 50%, rgba(252, 239, 239, 0.3) 0px, transparent 50%),
@@ -42,15 +36,12 @@
       color: #2D2723;
       overflow-x: hidden;
     }
-    
     .font-serif {
       font-family: 'Playfair Display', Georgia, serif;
     }
-    
     .font-cinzel {
       font-family: 'Cinzel', serif;
     }
-
     /* Glassmorphism Pastel Cards */
     .pastel-card {
       background: rgba(255, 255, 255, 0.78);
@@ -60,7 +51,6 @@
       box-shadow: 0 10px 30px -10px rgba(184, 115, 51, 0.08);
       transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    
     @media (min-width: 768px) {
       .pastel-card:hover {
         box-shadow: 0 20px 40px -15px rgba(184, 115, 51, 0.16);
@@ -68,7 +58,6 @@
         transform: translateY(-2px);
       }
     }
-
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -76,7 +65,6 @@
       -ms-overflow-style: none;
       scrollbar-width: none;
     }
-
     ::-webkit-scrollbar {
       width: 6px;
       height: 6px;
@@ -91,7 +79,6 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #B87333;
     }
-
     .pill-active {
       background: linear-gradient(135deg, #B87333 0%, #D4A373 100%);
       color: #FFFFFF !important;
@@ -99,36 +86,34 @@
     }
   </style>
 </head>
-<body class="min-h-screen text-stone-800 antialiased flex flex-col justify-between selection:bg-amber-100 selection:text-amber-900">
+<body class="min-h-screen text-stone-800 antialiased flex flex-col justify-between selection:bg-amber-200 selection:text-stone-900">
 
   <!-- Top Announcement Bar & Responsive Header -->
-  <header class="w-full border-b border-stone-200/80 bg-white/85 backdrop-blur-md sticky top-0 z-40 transition-all">
+  <header class="w-full border-b border-stone-200/80 bg-white/85 backdrop-blur-md sticky top-0 z-40">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
-      
       <!-- Upper Micro-Bar: Hora, Rahu Kaalam & Social Link -->
-      <div class="py-1.5 border-b border-stone-100 flex flex-wrap items-center justify-between gap-y-1 text-[10px] sm:text-[11px] text-stone-500 font-medium">
+      <div class="py-1.5 border-b border-stone-100 flex flex-wrap items-center justify-between gap-2 text-[11px]">
         <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
           <div class="flex items-center gap-1.5 text-amber-800">
-            <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
-            <span>Hora: <strong id="horaDisplay" class="font-semibold text-stone-800">Jupiter (Guru)</strong></span>
+            <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span>Hora: <strong id="horaDisplay" class="font-semibold text-stone-800">Sun (Surya)</strong></span>
           </div>
           <span class="text-stone-300">|</span>
-          <div class="flex items-center gap-1 text-rose-800" title="Avoid auspicious grain offerings during this 90-minute window">
+          <div class="flex items-center gap-1 text-rose-800" title="Avoid auspicious beginnings during Rahu Kaalam">
             <i data-lucide="clock" class="w-3 h-3 text-rose-600 shrink-0"></i>
-            <span>Rahu Kaalam: <strong id="rahuKaalamDisplay" class="text-stone-700 font-semibold">Calculating...</strong></span>
+            <span>Rahu Kaalam: <strong id="rahuKaalamDisplay" class="text-stone-700 font-semibold">04:30 PM – 06:00 PM</strong></span>
           </div>
         </div>
-        
         <div class="flex items-center gap-2.5 sm:gap-4">
-          <a href="https://instagram.com/vedicshanti_official" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-pink-700 hover:text-pink-900 font-semibold transition-colors">
+          <a href="https://instagram.com/vedicshanti_official" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-pink-700 hover:underline font-medium">
             <i data-lucide="instagram" class="w-3 h-3"></i>
             <span>@vedicshanti_official</span>
           </a>
           <span class="hidden sm:inline text-stone-300">|</span>
-          <button onclick="openTrackerModal()" class="hidden sm:inline-flex items-center gap-1 text-emerald-800 hover:text-emerald-900 transition-colors">
+          <button onclick="openTrackerModal()" class="hidden sm:inline-flex items-center gap-1 text-emerald-800 hover:underline font-medium">
             <i data-lucide="calendar" class="w-3 h-3"></i>
             <span>21-Day Seva Tracker</span>
-            <span id="trackerCounterBadge" class="ml-1 px-1.5 py-0.2 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold">0/21</span>
+            <span id="trackerCounterBadge" class="ml-1 px-1.5 py-0.2 rounded-full bg-emerald-100 text-emerald-900 text-[10px] font-bold">0/21</span>
           </button>
         </div>
       </div>
@@ -136,22 +121,22 @@
       <!-- Main Navigation & Brand Dock -->
       <div class="py-2.5 sm:py-3.5 flex items-center justify-between gap-2">
         <div class="flex items-center gap-2.5 min-w-0">
-          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-amber-700 to-amber-500 text-white flex items-center justify-center shadow-md font-serif text-lg sm:text-xl font-bold shrink-0">
-            🕉️
+          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-amber-700 to-amber-500 text-white flex items-center justify-center font-serif text-lg sm:text-xl font-bold shadow-sm shrink-0">
+            ॐ
           </div>
           <div class="min-w-0">
             <div class="flex items-center gap-1.5 sm:gap-2">
               <h1 class="font-cinzel text-base sm:text-xl font-bold tracking-wide text-stone-900 truncate">VEDIC SHANTI</h1>
-              <span class="hidden xs:inline-block text-[10px] px-2 py-0.5 rounded-full bg-amber-100/80 text-amber-900 border border-amber-200/60 font-semibold shrink-0">वैदिक शांति</span>
+              <span class="hidden xs:inline-block text-[10px] px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 font-semibold">Jyotish &amp; Seva</span>
             </div>
-            <p class="text-[10px] sm:text-[11px] text-stone-500 tracking-wide truncate">Relationship Clarity, Marriage Kundli &amp; Seva</p>
+            <p class="text-[10px] sm:text-[11px] text-stone-500 tracking-wide truncate">Classical Remedial Upayas &amp; Sacred Animal Seva</p>
           </div>
         </div>
 
         <!-- Controls: Language, Currency, Desktop Tools & My Kit -->
         <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
-          <select id="languageSelector" aria-label="Select Language" onchange="changeLanguage(this.value)" class="text-[11px] sm:text-xs rounded-xl border border-amber-200/80 bg-amber-50/60 px-2 py-1.5 text-amber-950 font-semibold hover:border-amber-400 focus:outline-none cursor-pointer max-w-[92px] sm:max-w-none">
-            <option value="en">🌐 EN</option>
+          <select id="languageSelector" aria-label="Select Language" onchange="changeLanguage(this.value)" class="text-xs px-2 py-1.5 rounded-xl border border-stone-200 bg-white/90 text-stone-700 font-medium focus:outline-none focus:border-amber-500">
+            <option value="en">EN</option>
             <option value="hi">हिन्दी</option>
             <option value="kn">ಕನ್ನಡ</option>
             <option value="ta">தமிழ்</option>
@@ -168,7 +153,7 @@
             <option value="pt">Português</option>
           </select>
 
-          <select id="currencySelector" aria-label="Select Currency" onchange="changeCurrency(this.value)" class="text-[11px] sm:text-xs rounded-xl border border-stone-200 bg-white/90 px-2 py-1.5 text-stone-700 font-medium hover:border-amber-400 focus:outline-none cursor-pointer">
+          <select id="currencySelector" aria-label="Select Currency" onchange="changeCurrency(this.value)" class="text-xs px-2 py-1.5 rounded-xl border border-stone-200 bg-white/90 text-stone-700 font-medium focus:outline-none focus:border-amber-500">
             <option value="INR">₹ INR</option>
             <option value="USD">$ USD</option>
             <option value="EUR">€ EUR</option>
@@ -176,17 +161,17 @@
             <option value="AED">AED</option>
           </select>
 
-          <button onclick="openRashiModal()" class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-amber-200/80 bg-amber-50/70 hover:bg-amber-100/80 text-amber-900 text-xs font-semibold transition-all">
+          <button onclick="openRashiModal()" class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-stone-200 bg-white hover:bg-amber-50 text-xs font-medium text-stone-700 transition">
             <i data-lucide="compass" class="w-3.5 h-3.5 text-amber-700"></i>
             <span>Moon Sign &amp; Totem</span>
           </button>
 
-          <button onclick="openAiAdvisorModal()" class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-stone-200 bg-white hover:bg-stone-50 text-stone-800 text-xs font-semibold shadow-2xs transition-all">
+          <button onclick="openAiAdvisorModal()" class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-stone-200 bg-white hover:bg-amber-50 text-xs font-medium text-stone-700 transition">
             <i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-600"></i>
             <span>Jyotish Guide</span>
           </button>
 
-          <button onclick="openKitRetrievalModal()" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-[11px] sm:text-xs font-medium shadow-sm transition-all">
+          <button onclick="openKitRetrievalModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-xs font-medium transition shadow-sm">
             <i data-lucide="download-cloud" class="w-3.5 h-3.5"></i>
             <span>My Kit</span>
           </button>
@@ -194,56 +179,59 @@
       </div>
 
       <!-- Mobile Quick-Access Tools Strip -->
-      <div class="lg:hidden py-2 border-t border-stone-100 flex items-center gap-2 overflow-x-auto no-scrollbar text-[11px] font-semibold">
-        <button onclick="filterPackages('love')" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-pink-50 border border-pink-200/80 text-pink-900">
+      <div class="lg:hidden py-2 border-t border-stone-100 flex items-center gap-2 overflow-x-auto no-scrollbar text-[11px]">
+        <button onclick="openCheckoutModal('nitya-kalashtami-dog-seva')" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-900 font-medium">
+          <i data-lucide="shield" class="w-3 h-3 text-amber-700"></i>
+          <span>Nitya &amp; Kalashtami Dog Seva</span>
+        </button>
+        <button onclick="filterPackages('love')" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-pink-50 border border-pink-200 text-pink-900 font-medium">
           <i data-lucide="sparkles" class="w-3 h-3 text-pink-700"></i>
           <span>GF Compatibility</span>
         </button>
-        <button onclick="filterPackages('kundli')" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-rose-50 border border-rose-200/80 text-rose-900">
+        <button onclick="filterPackages('kundli')" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-rose-50 border border-rose-200 text-rose-900 font-medium">
           <i data-lucide="heart" class="w-3 h-3 text-rose-700"></i>
           <span>Marriage Kundli</span>
         </button>
-        <button onclick="openRashiModal()" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-50 border border-amber-200/80 text-amber-900">
+        <button onclick="openRashiModal()" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-stone-50 border border-stone-200 text-stone-700 font-medium">
           <i data-lucide="compass" class="w-3 h-3 text-amber-700"></i>
           <span>Moon Sign &amp; Totem</span>
         </button>
-        <button onclick="openAiAdvisorModal()" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-stone-50 border border-stone-200 text-stone-800">
+        <button onclick="openAiAdvisorModal()" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-stone-50 border border-stone-200 text-stone-700 font-medium">
           <i data-lucide="message-circle" class="w-3 h-3 text-amber-600"></i>
           <span>Jyotish Guide</span>
         </button>
-        <button onclick="openTrackerModal()" class="sm:hidden shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900">
+        <button onclick="openTrackerModal()" class="sm:hidden shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-900 font-medium">
           <i data-lucide="calendar" class="w-3 h-3 text-emerald-700"></i>
           <span>21-Day Tracker (<span id="mobileTrackerCount">0</span>/21)</span>
         </button>
       </div>
-
     </div>
   </header>
 
   <!-- Hero Section -->
   <main class="flex-grow">
     <section class="relative pt-8 sm:pt-12 pb-10 sm:pb-16 px-4 sm:px-6 lg:px-8 text-center max-w-4xl mx-auto">
-      <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200/70 text-amber-900 text-[11px] sm:text-xs font-semibold mb-4 sm:mb-5 shadow-2xs">
+      <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1 rounded-full bg-amber-100/80 border border-amber-200/80 text-amber-900 text-[11px] font-medium mb-4 sm:mb-5">
         <i data-lucide="sun" class="w-3.5 h-3.5 text-amber-600 shrink-0"></i>
-        <span id="heroBadgeText">Classical Jyotish • Love Compatibility, Marriage Kundli &amp; Sacred Seva</span>
+        <span id="heroBadgeText">Nitya Shwana Seva, Kalashtami Upayas, Love Compatibility &amp; Marriage Kundli</span>
       </div>
-      
-      <h2 id="heroTitleText" class="font-serif text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-stone-900 leading-tight">
-        Relationship Clarity, <span class="text-rose-800">Marriage Kundli</span> &amp; Ancient <span class="text-amber-800 underline decoration-amber-300 decoration-wavy decoration-1">Animal Seva</span>
+
+      <h2 id="heroTitleText" class="font-serif text-2xl sm:text-4xl lg:text-5xl font-bold text-stone-900 tracking-tight leading-[1.18]">
+        Relationship Clarity, <span class="text-rose-800">Marriage Kundli</span> &amp; <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">Sacred Seva</span>
       </h2>
-      
+
       <p id="heroSubtitleText" class="mt-3 sm:mt-4 text-stone-600 text-xs sm:text-base max-w-2xl mx-auto leading-relaxed">
-        Grounded in <em>Brihat Parashara Hora Shastra</em>. Check if your relationship with your girlfriend/partner is astrologically aligned with tailored remedies, explore 36-Gun Marriage Kundli matching, and consecrate morning seva.
+        Grounded in <em>Brihat Parashara Hora Shastra</em>. Consecrate daily Nitya Shwana &amp; Kalashtami dog seva, check relationship compatibility, and receive your personalized Sankalp Scroll.
       </p>
 
       <!-- Responsive Category Filter Pills -->
-      <div class="mt-6 sm:mt-8 flex items-center justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar pb-1 text-xs font-medium">
-        <button onclick="filterPackages('all')" id="tab-all" class="pill-btn pill-active shrink-0 px-3.5 sm:px-4 py-2 rounded-xl border border-stone-200 transition-all">All Remedies &amp; Kundli</button>
-        <button onclick="filterPackages('love')" id="tab-love" class="pill-btn shrink-0 px-3.5 sm:px-4 py-2 rounded-xl border border-pink-200 bg-pink-50/90 hover:bg-pink-100 text-pink-900 font-semibold transition-all">💕 GF &amp; Love Compatibility</button>
-        <button onclick="filterPackages('kundli')" id="tab-kundli" class="pill-btn shrink-0 px-3.5 sm:px-4 py-2 rounded-xl border border-rose-200 bg-rose-50/90 hover:bg-rose-100 text-rose-900 font-semibold transition-all">💍 Marriage Kundli</button>
-        <button onclick="filterPackages('planetary')" id="tab-planetary" class="pill-btn shrink-0 px-3.5 sm:px-4 py-2 rounded-xl border border-stone-200 bg-white/80 hover:bg-amber-50 text-stone-700 transition-all">Shani, Mangal &amp; Rahu</button>
-        <button onclick="filterPackages('wealth')" id="tab-wealth" class="pill-btn shrink-0 px-3.5 sm:px-4 py-2 rounded-xl border border-stone-200 bg-white/80 hover:bg-emerald-50 text-stone-700 transition-all">Guru &amp; Shukra Wealth</button>
-        <button onclick="filterPackages('lineage')" id="tab-lineage" class="pill-btn shrink-0 px-3.5 sm:px-4 py-2 rounded-xl border border-stone-200 bg-white/80 hover:bg-stone-100 text-stone-700 transition-all">Pitri &amp; Lineage Peace</button>
+      <div class="mt-6 sm:mt-8 flex items-center justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar pb-1 text-xs">
+        <button onclick="filterPackages('all')" id="tab-all" class="pill-btn pill-active shrink-0 px-4 py-2 rounded-full border border-stone-200 font-semibold transition">All Offerings</button>
+        <button onclick="filterPackages('planetary')" id="tab-planetary" class="pill-btn shrink-0 px-4 py-2 rounded-full border border-stone-200 bg-white/80 text-stone-700 hover:bg-amber-50 font-medium transition">Nitya &amp; Kalashtami Seva</button>
+        <button onclick="filterPackages('love')" id="tab-love" class="pill-btn shrink-0 px-4 py-2 rounded-full border border-pink-200 bg-pink-50/90 text-pink-900 hover:bg-pink-100 font-semibold transition">GF &amp; Love Compatibility</button>
+        <button onclick="filterPackages('kundli')" id="tab-kundli" class="pill-btn shrink-0 px-4 py-2 rounded-full border border-rose-200 bg-rose-50/90 text-rose-900 hover:bg-rose-100 font-semibold transition">Marriage Kundli</button>
+        <button onclick="filterPackages('wealth')" id="tab-wealth" class="pill-btn shrink-0 px-4 py-2 rounded-full border border-stone-200 bg-white/80 text-stone-700 hover:bg-amber-50 font-medium transition">Wealth &amp; Career</button>
+        <button onclick="filterPackages('lineage')" id="tab-lineage" class="pill-btn shrink-0 px-4 py-2 rounded-full border border-stone-200 bg-white/80 text-stone-700 hover:bg-amber-50 font-medium transition">Pitri &amp; Ancestral</button>
       </div>
     </section>
 
@@ -256,32 +244,32 @@
 
     <!-- Dedicated Relationship & Marriage Kundli Banner Showcase -->
     <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-14 sm:mb-16">
-      <div class="pastel-card p-6 sm:p-8 rounded-3xl border border-rose-200/80 bg-gradient-to-r from-pink-50/80 via-white/90 to-rose-50/70">
+      <div class="pastel-card p-6 sm:p-8 rounded-3xl border border-rose-200/80 bg-gradient-to-br from-rose-50/85 via-white to-amber-50/70">
         <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
           <div class="max-w-2xl">
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-pink-100/90 text-pink-950 text-xs font-semibold mb-3">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-pink-100 text-pink-900 text-[11px] font-bold mb-2">
               <i data-lucide="heart" class="w-3.5 h-3.5 text-pink-700"></i>
               <span>Love &amp; Vivah Jyotish • Girlfriend Compatibility + 36-Gun Milan</span>
             </div>
-            <h3 class="font-serif text-xl sm:text-2xl font-bold text-stone-900">Will Your Relationship Work? Love Compatibility &amp; Marriage Kundli</h3>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-stone-900">Will Your Relationship Work? Classical Compatibility &amp; Remedies</h3>
             <p class="mt-2 text-stone-600 text-xs sm:text-sm leading-relaxed">
-              Submit both partners' Birth Date, Time, and Place to check Venus-Moon compatibility, communication friction, Nadi/Bhakoot alignment, and Mangal Dosha—complete with classical remedies and sunrise Sankalp.
+              Submit both partners' Birth Date, Time, and Place to check Venus-Moon emotional harmony, Rahu-Ketu misunderstandings, or full 36-Gun Ashtakoota Marriage Kundli Milan—paired with personalized mantras and sunrise animal seva remedies.
             </p>
           </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2.5 w-full lg:w-72 shrink-0">
-            <button onclick="openCheckoutModal('gf-relationship-check')" class="w-full px-4 py-2.5 rounded-xl bg-gradient-to-r from-pink-700 to-rose-700 hover:from-pink-800 hover:to-rose-800 text-white text-xs font-bold flex items-center justify-between shadow-sm transition-all">
-              <span>💕 GF Relationship Check + Remedy</span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2.5 w-full lg:w-80 shrink-0">
+            <button onclick="openCheckoutModal('gf-relationship-check')" class="w-full px-4 py-2.5 rounded-xl bg-pink-800 hover:bg-pink-900 text-white text-xs font-bold flex items-center justify-between shadow-sm transition">
+              <span>GF Relationship Check + Remedy</span>
               <span class="font-cinzel" data-inr="299">₹299</span>
             </button>
-            <button onclick="openCheckoutModal('breakup-patchup-clarity')" class="w-full px-4 py-2.5 rounded-xl bg-white hover:bg-pink-50 border border-pink-300 text-pink-950 text-xs font-bold flex items-center justify-between transition-all">
+            <button onclick="openCheckoutModal('breakup-patchup-clarity')" class="w-full px-4 py-2.5 rounded-xl bg-white hover:bg-pink-50 border border-pink-200 text-stone-900 text-xs font-bold flex items-center justify-between transition">
               <span>Situationship / Patch-Up + Remedy</span>
               <span class="font-cinzel text-amber-800" data-inr="399">₹399</span>
             </button>
-            <button onclick="openCheckoutModal('kundli-gun-milan')" class="w-full px-4 py-2.5 rounded-xl bg-white hover:bg-rose-50 border border-rose-300 text-rose-950 text-xs font-bold flex items-center justify-between transition-all">
-              <span>💍 36-Gun Marriage Kundli Milan</span>
+            <button onclick="openCheckoutModal('kundli-gun-milan')" class="w-full px-4 py-2.5 rounded-xl bg-white hover:bg-rose-50 border border-rose-200 text-stone-900 text-xs font-bold flex items-center justify-between transition">
+              <span>36-Gun Marriage Kundli Milan</span>
               <span class="font-cinzel text-amber-800" data-inr="499">₹499</span>
             </button>
-            <button onclick="openCheckoutModal('kundli-royal-dossier')" class="w-full px-4 py-2.5 rounded-xl bg-gradient-to-r from-rose-800 to-amber-800 hover:from-rose-900 hover:to-amber-900 text-white text-xs font-bold flex items-center justify-between shadow-sm transition-all">
+            <button onclick="openCheckoutModal('kundli-royal-dossier')" class="w-full px-4 py-2.5 rounded-xl bg-rose-900 hover:bg-rose-800 text-white text-xs font-bold flex items-center justify-between shadow-sm transition">
               <span>Royal Vivah Dossier</span>
               <span class="font-cinzel" data-inr="1199">₹1,199</span>
             </button>
@@ -290,94 +278,89 @@
       </div>
     </section>
 
-    <!-- Sacred Dāna Offerings: Vidya Dāna & Anna Dāna -->
+    <!-- Sacred Dana Offerings: Vidya Dāna & Anna Dāna -->
     <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-14 sm:mb-16">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6">
-        
-        <!-- 1. Vidya Dāna Card -->
-        <div class="pastel-card p-5 sm:p-7 rounded-3xl border border-emerald-200/80 bg-gradient-to-br from-emerald-50/70 via-white/85 to-amber-50/50 flex flex-col justify-between gap-4 sm:gap-5">
+        <!-- 1. Vidya Dana Card -->
+        <div class="pastel-card p-5 sm:p-7 rounded-3xl border border-emerald-200/80 bg-gradient-to-br from-emerald-50/75 via-white to-amber-50/50 flex flex-col justify-between gap-5">
           <div>
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100/80 text-emerald-900 text-[11px] sm:text-xs font-semibold mb-2.5">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-[11px] font-bold mb-2">
               <i data-lucide="book-open" class="w-3.5 h-3.5 text-emerald-700"></i>
               <span>Saraswati &amp; Budha Upaya • Vidya Dāna</span>
             </div>
             <h3 id="vidyaTitleText" class="font-serif text-lg sm:text-xl font-bold text-stone-900">Vidya Dāna (Education Offering)</h3>
             <p id="vidyaDescText" class="mt-1.5 text-stone-600 text-xs leading-relaxed">
-              Appease Mercury (Budha) and invoke Maa Saraswati's wisdom by supporting students with notebooks, books, and study kits. Donate any amount as your wish.
+              Appease Mercury (Budha) and invoke Maa Saraswati's wisdom by supporting books and learning tools for underprivileged students. Donate ₹1, ₹50, or any amount as your wish.
             </p>
           </div>
-          
           <div class="space-y-3">
             <div class="grid grid-cols-4 gap-1.5 sm:gap-2">
-              <button onclick="quickDonate('vidya', 1)" class="py-2 rounded-xl border border-stone-300 bg-white hover:bg-emerald-50 font-bold text-xs text-stone-800 transition-all">₹1</button>
-              <button onclick="quickDonate('vidya', 50)" class="py-2 rounded-xl border border-emerald-300 bg-emerald-50 hover:bg-emerald-100 font-bold text-xs text-emerald-900 transition-all">₹50</button>
-              <button onclick="quickDonate('vidya', 250)" class="py-2 rounded-xl border border-emerald-300 bg-emerald-50 hover:bg-emerald-100 font-bold text-xs text-emerald-900 transition-all">₹250</button>
-              <button onclick="quickDonate('vidya', 1000)" class="py-2 rounded-xl border border-emerald-300 bg-emerald-50 hover:bg-emerald-100 font-bold text-xs text-emerald-900 transition-all">₹1,000</button>
-              <button onclick="quickDonate('vidya', 5000)" class="py-2 rounded-xl border border-emerald-400 bg-emerald-100/70 hover:bg-emerald-200/70 font-bold text-xs text-emerald-950 transition-all">₹5,000</button>
-              <button onclick="quickDonate('vidya', 11000)" class="py-2 rounded-xl border border-emerald-400 bg-emerald-100/70 hover:bg-emerald-200/70 font-bold text-xs text-emerald-950 transition-all">₹11,000</button>
-              <button onclick="quickDonate('vidya', 51000)" class="py-2 rounded-xl border border-emerald-500 bg-emerald-100 hover:bg-emerald-200 font-bold text-xs text-emerald-950 transition-all">₹51,000</button>
-              <button onclick="quickDonate('vidya', 100000)" class="py-2 rounded-xl border border-emerald-700 bg-emerald-700 hover:bg-emerald-800 font-bold text-xs text-white transition-all">₹1,00,000</button>
+              <button onclick="quickDonate('vidya', 1)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹1</button>
+              <button onclick="quickDonate('vidya', 50)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹50</button>
+              <button onclick="quickDonate('vidya', 250)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹250</button>
+              <button onclick="quickDonate('vidya', 1000)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹1,000</button>
+              <button onclick="quickDonate('vidya', 5000)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹5,000</button>
+              <button onclick="quickDonate('vidya', 11000)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹11,000</button>
+              <button onclick="quickDonate('vidya', 51000)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹51,000</button>
+              <button onclick="quickDonate('vidya', 100000)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹1,00,000</button>
             </div>
             <div class="flex items-center gap-2">
               <div class="relative flex-grow">
-                <span class="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-bold text-stone-500">₹</span>
-                <input type="number" id="customVidyaInput" min="1" step="1" placeholder="Donate as your wish (₹)" class="w-full pl-7 pr-3 py-2.5 rounded-xl border border-stone-300 bg-white text-xs font-semibold text-stone-800 focus:outline-none focus:ring-2 focus:ring-emerald-500/30">
+                <span class="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-bold text-stone-400">₹</span>
+                <input type="number" id="customVidyaInput" min="1" step="1" placeholder="Enter amount as your wish" class="w-full pl-7 pr-3 py-2.5 rounded-xl border border-emerald-200 bg-white text-xs focus:outline-none focus:border-emerald-600">
               </div>
-              <button onclick="submitCustomSevaDonate('vidya')" class="px-3.5 sm:px-4 py-2.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-xs transition-all shrink-0">
+              <button onclick="submitCustomSevaDonate('vidya')" class="px-3.5 sm:px-4 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold shrink-0 shadow-sm transition">
                 Donate as Wish
               </button>
             </div>
           </div>
         </div>
 
-        <!-- 2. Anna Dāna Card -->
-        <div class="pastel-card p-5 sm:p-7 rounded-3xl border border-amber-300/80 bg-gradient-to-br from-amber-50/80 via-white/85 to-rose-50/40 flex flex-col justify-between gap-4 sm:gap-5">
+        <!-- 2. Anna Dana Card -->
+        <div class="pastel-card p-5 sm:p-7 rounded-3xl border border-amber-300/80 bg-gradient-to-br from-amber-50/85 via-white to-orange-50/50 flex flex-col justify-between gap-5">
           <div>
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100/90 text-amber-900 text-[11px] sm:text-xs font-semibold mb-2.5">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-[11px] font-bold mb-2">
               <i data-lucide="utensils" class="w-3.5 h-3.5 text-amber-700"></i>
               <span>Annapoorna &amp; Pitri Mahadāna • Anna Dāna</span>
             </div>
             <h3 id="annaTitleText" class="font-serif text-lg sm:text-xl font-bold text-stone-900">Anna Dāna (Sacred Food Offering)</h3>
             <p id="annaDescText" class="mt-1.5 text-stone-600 text-xs leading-relaxed">
-              Vedic scriptures extol <em>Anna Dāna</em> as the highest charity—pacifying Surya, Chandra, Shani, and ancestral Pitris by nourishing hungry souls and sacred creatures. Donate any amount as your wish.
+              Vedic scriptures extol <em>Anna Dāna</em> as the highest charity—pacifying Surya, Shani, and Pitri Dosha through pure sattvic meals and sunrise animal feeding. Donate ₹1, ₹50, or any amount as your wish.
             </p>
           </div>
-          
           <div class="space-y-3">
             <div class="grid grid-cols-4 gap-1.5 sm:gap-2">
-              <button onclick="quickDonate('anna', 1)" class="py-2 rounded-xl border border-stone-300 bg-white hover:bg-amber-50 font-bold text-xs text-stone-800 transition-all">₹1</button>
-              <button onclick="quickDonate('anna', 50)" class="py-2 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 font-bold text-xs text-amber-900 transition-all">₹50</button>
-              <button onclick="quickDonate('anna', 250)" class="py-2 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 font-bold text-xs text-amber-900 transition-all">₹250</button>
-              <button onclick="quickDonate('anna', 1000)" class="py-2 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 font-bold text-xs text-amber-900 transition-all">₹1,000</button>
-              <button onclick="quickDonate('anna', 5000)" class="py-2 rounded-xl border border-amber-400 bg-amber-100/70 hover:bg-amber-200/70 font-bold text-xs text-amber-950 transition-all">₹5,000</button>
-              <button onclick="quickDonate('anna', 11000)" class="py-2 rounded-xl border border-amber-400 bg-amber-100/70 hover:bg-amber-200/70 font-bold text-xs text-amber-950 transition-all">₹11,000</button>
-              <button onclick="quickDonate('anna', 51000)" class="py-2 rounded-xl border border-amber-500 bg-amber-100 hover:bg-amber-200 font-bold text-xs text-amber-950 transition-all">₹51,000</button>
-              <button onclick="quickDonate('anna', 100000)" class="py-2 rounded-xl border border-amber-700 bg-amber-700 hover:bg-amber-800 font-bold text-xs text-white transition-all">₹1,00,000</button>
+              <button onclick="quickDonate('anna', 1)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹1</button>
+              <button onclick="quickDonate('anna', 50)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹50</button>
+              <button onclick="quickDonate('anna', 250)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹250</button>
+              <button onclick="quickDonate('anna', 1000)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹1,000</button>
+              <button onclick="quickDonate('anna', 5000)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹5,000</button>
+              <button onclick="quickDonate('anna', 11000)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹11,000</button>
+              <button onclick="quickDonate('anna', 51000)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹51,000</button>
+              <button onclick="quickDonate('anna', 100000)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹1,00,000</button>
             </div>
             <div class="flex items-center gap-2">
               <div class="relative flex-grow">
-                <span class="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-bold text-stone-500">₹</span>
-                <input type="number" id="customAnnaInput" min="1" step="1" placeholder="Donate as your wish (₹)" class="w-full pl-7 pr-3 py-2.5 rounded-xl border border-stone-300 bg-white text-xs font-semibold text-stone-800 focus:outline-none focus:ring-2 focus:ring-amber-500/30">
+                <span class="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-bold text-stone-400">₹</span>
+                <input type="number" id="customAnnaInput" min="1" step="1" placeholder="Enter amount as your wish" class="w-full pl-7 pr-3 py-2.5 rounded-xl border border-amber-300 bg-white text-xs focus:outline-none focus:border-amber-700">
               </div>
-              <button onclick="submitCustomSevaDonate('anna')" class="px-3.5 sm:px-4 py-2.5 rounded-xl bg-amber-800 hover:bg-amber-900 text-white font-bold text-xs transition-all shrink-0">
+              <button onclick="submitCustomSevaDonate('anna')" class="px-3.5 sm:px-4 py-2.5 rounded-xl bg-amber-800 hover:bg-amber-900 text-white text-xs font-bold shrink-0 shadow-sm transition">
                 Donate as Wish
               </button>
             </div>
           </div>
         </div>
-
       </div>
     </section>
 
     <!-- Interactive Spiritual Tools: 108 Mala & 432Hz Drone Synth -->
     <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 sm:pb-20">
       <div class="text-center mb-6 sm:mb-8">
-        <h3 class="font-serif text-xl sm:text-2xl font-bold text-stone-900">Sadhana Audio &amp; 108 Japa Sanctuary</h3>
-        <p class="text-xs text-stone-500 mt-1">Immerse in pure 432 Hz harmonic drone frequencies while tracking your sacred daily japa.</p>
+        <h3 class="font-serif text-xl sm:text-2xl font-bold text-stone-900">Sadhana Acoustic Sanctuary</h3>
+        <p class="text-xs text-stone-500 mt-1">Immerse in pure 432 Hz harmonic drone frequencies while chanting your consecrated 108 Japa Mala</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
-        
         <!-- 432 Hz Drone Synthesizer & Spectrum Visualizer -->
         <div class="pastel-card p-5 sm:p-6 rounded-3xl border border-amber-200/60 flex flex-col justify-between">
           <div>
@@ -386,10 +369,10 @@
                 <i data-lucide="music" class="w-4 h-4 text-amber-700"></i>
                 <h4 class="font-bold text-stone-800 text-sm">432 Hz Vedic Soundscape</h4>
               </div>
-              <span id="synthStatusBadge" class="text-[10px] px-2 py-0.5 rounded-full bg-stone-100 text-stone-600 font-medium">Ready</span>
+              <span id="synthStatusBadge" class="text-[10px] px-2 py-0.5 rounded-full bg-stone-100 text-stone-500 font-medium">Ready</span>
             </div>
 
-            <div class="relative w-full h-28 sm:h-32 rounded-2xl bg-stone-900 overflow-hidden shadow-inner flex items-center justify-center">
+            <div class="relative w-full h-28 sm:h-32 rounded-2xl bg-stone-900 overflow-hidden flex items-center justify-center border border-stone-800">
               <canvas id="visualizerCanvas" width="500" height="150" class="w-full h-full"></canvas>
               <div id="visualizerIdleText" class="absolute text-stone-400 text-xs flex items-center gap-1.5">
                 <i data-lucide="play" class="w-3.5 h-3.5"></i>
@@ -398,20 +381,20 @@
             </div>
 
             <div class="mt-4 grid grid-cols-3 gap-2">
-              <button onclick="setSoundscape('tanpura')" id="layer-tanpura" class="layer-pill px-2 py-2 rounded-xl border border-amber-300 bg-amber-50 text-amber-900 text-xs font-semibold">Tanpura</button>
-              <button onclick="setSoundscape('ganga')" id="layer-ganga" class="layer-pill px-2 py-2 rounded-xl border border-stone-200 bg-white text-stone-700 text-xs font-semibold">River Ganga</button>
-              <button onclick="setSoundscape('bells')" id="layer-bells" class="layer-pill px-2 py-2 rounded-xl border border-stone-200 bg-white text-stone-700 text-xs font-semibold">Temple Bell</button>
+              <button onclick="setSoundscape('tanpura')" id="layer-tanpura" class="layer-pill px-2 py-2 rounded-xl border border-amber-300 bg-amber-50 text-amber-900 text-xs font-semibold transition">Om Tanpura</button>
+              <button onclick="setSoundscape('ganga')" id="layer-ganga" class="layer-pill px-2 py-2 rounded-xl border border-stone-200 bg-white text-stone-600 text-xs font-medium hover:bg-stone-50 transition">Sacred River</button>
+              <button onclick="setSoundscape('bells')" id="layer-bells" class="layer-pill px-2 py-2 rounded-xl border border-stone-200 bg-white text-stone-600 text-xs font-medium hover:bg-stone-50 transition">Temple Chimes</button>
             </div>
           </div>
 
           <div class="mt-6 pt-4 border-t border-stone-100 flex flex-wrap items-center justify-between gap-3">
-            <button id="toggleAudioBtn" onclick="toggleSynthAudio()" class="px-4 sm:px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700 text-white font-semibold text-xs flex items-center gap-2 shadow-sm transition-all">
+            <button id="toggleAudioBtn" onclick="toggleSynthAudio()" class="px-4 sm:px-5 py-2.5 rounded-xl bg-amber-700 hover:bg-amber-800 text-white text-xs font-semibold flex items-center gap-2 transition shadow-sm">
               <i data-lucide="play" id="audioBtnIcon" class="w-3.5 h-3.5"></i>
               <span id="audioBtnText">Play 432 Hz Drone</span>
             </button>
             <div class="flex items-center gap-2 text-xs text-stone-500">
               <span>Vol</span>
-              <input type="range" id="synthVolume" aria-label="Soundscape Volume" min="0" max="1" step="0.05" value="0.7" onchange="adjustVolume(this.value)" class="w-20 accent-amber-700">
+              <input type="range" id="synthVolume" aria-label="Soundscape Volume" min="0" max="1" step="0.05" value="0.7" oninput="adjustVolume(this.value)" class="w-16 sm:w-20 accent-amber-700">
             </div>
           </div>
         </div>
@@ -431,44 +414,42 @@
             </div>
 
             <div class="my-3 flex flex-col items-center">
-              <button onclick="incrementJapa()" class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-gradient-to-br from-amber-600 via-amber-700 to-amber-900 text-white shadow-xl flex flex-col items-center justify-center border-4 border-amber-200/60 active:scale-95 transition-transform">
+              <button onclick="incrementJapa()" class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-gradient-to-tr from-amber-800 via-amber-600 to-amber-500 text-white shadow-lg hover:scale-105 active:scale-95 transition flex flex-col items-center justify-center border-4 border-amber-200/60">
                 <span id="japaCountDisplay" class="font-cinzel text-3xl font-bold">0</span>
                 <span class="text-[10px] tracking-widest text-amber-200 uppercase mt-0.5">/ 108 Beads</span>
               </button>
-              <p class="text-[11px] text-stone-500 mt-3">Tap bead after every repetition of your chosen mantra</p>
+              <p class="text-[11px] text-stone-500 mt-3">Tap bead after every repetition of your mantra</p>
             </div>
           </div>
 
-          <div class="w-full mt-4 p-3 rounded-2xl bg-amber-50/60 border border-amber-200/40 text-stone-800 text-xs">
-            <span class="font-semibold text-amber-900">Active Chant:</span> 
-            <span id="activeMantraText" class="italic ml-1">ॐ शं शनैश्चराय नमः (Om Sham Shanaishcharaya Namah)</span>
+          <div class="w-full mt-4 p-3 rounded-2xl bg-amber-50/60 border border-amber-200/40 text-xs text-stone-700">
+            <span class="font-semibold text-amber-900">Active Chant:</span>
+            <span id="activeMantraText" class="italic ml-1">ॐ कालभैरवाय नमः (Om Kalabhairavaya Namah)</span>
           </div>
         </div>
-
       </div>
     </section>
   </main>
 
   <!-- Footer with Mandatory Payment Gateway Compliance Policies -->
-  <footer class="border-t border-stone-200/80 bg-white/70 backdrop-blur-md pt-10 sm:pt-12 pb-8 text-stone-600 text-xs">
+  <footer class="border-t border-stone-200/80 bg-white/70 backdrop-blur-md pt-10 sm:pt-12 pb-8 text-xs text-stone-600">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mb-8">
-        
         <!-- Brand Info -->
         <div class="sm:col-span-2">
           <div class="flex items-center gap-2 mb-3">
-            <div class="w-7 h-7 rounded-lg bg-amber-700 text-white flex items-center justify-center font-serif font-bold text-sm">🕉️</div>
+            <div class="w-7 h-7 rounded-lg bg-amber-700 text-white flex items-center justify-center font-serif font-bold">ॐ</div>
             <span class="font-cinzel text-base font-bold text-stone-900">VEDIC SHANTI</span>
           </div>
           <p class="text-xs text-stone-500 leading-relaxed max-w-sm">
-            Rooted in classical Jyotish tradition. Relationship compatibility &amp; remedies, 36-Gun Marriage Kundli matching, sacred animal seva, Vidya Dāna, and Anna Dāna.
+            Rooted in classical Jyotish tradition. Nitya Shwana Seva (daily dog feeding), Kalashtami Bhairava upayas, relationship compatibility &amp; remedies, and 36-Gun Marriage Kundli matching.
           </p>
           <div class="mt-4 flex flex-wrap items-center gap-2.5">
-            <a href="https://instagram.com/vedicshanti_official" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-pink-200 bg-pink-50 text-pink-900 font-semibold transition-all">
+            <a href="https://instagram.com/vedicshanti_official" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-pink-50 border border-pink-200 text-pink-800 font-semibold hover:bg-pink-100 transition">
               <i data-lucide="instagram" class="w-3.5 h-3.5 text-pink-700"></i>
               <span>@vedicshanti_official</span>
             </a>
-            <a href="mailto:vedicshanti.seva@gmail.com" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-amber-200 bg-amber-50/70 text-amber-900 font-semibold transition-all break-all">
+            <a href="mailto:vedicshanti.seva@gmail.com" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-900 font-medium hover:bg-amber-100 transition">
               <i data-lucide="mail" class="w-3.5 h-3.5 text-amber-700 shrink-0"></i>
               <span>vedicshanti.seva@gmail.com</span>
             </a>
@@ -477,11 +458,11 @@
 
         <!-- Classical Guidelines -->
         <div>
-          <h4 class="font-bold text-stone-900 uppercase tracking-wider text-[11px] mb-3">Vedic Offerings</h4>
+          <h4 class="font-bold text-stone-900 uppercase tracking-wider text-[11px] mb-3">Classical Offerings</h4>
           <ul class="space-y-2 text-stone-500">
+            <li>• Nitya Shwana &amp; Kalashtami Seva</li>
             <li>• GF &amp; Love Compatibility + Remedy</li>
             <li>• Marriage Kundli &amp; Gun Milan</li>
-            <li>• Pancha Mahayajna Seva</li>
             <li>• Vidya Dāna &amp; Anna Dāna</li>
           </ul>
         </div>
@@ -497,11 +478,10 @@
             <li><button onclick="openPolicyModal('contact')" class="hover:underline">Contact Us</button></li>
           </ul>
         </div>
-
       </div>
 
-      <div class="pt-6 border-t border-stone-200/60 flex flex-col sm:flex-row items-center justify-between text-stone-500 text-[11px] gap-2 text-center sm:text-left">
-        <p>© 2026 Vedic Shanti. All Offerings Priced in Indian Rupees (INR ₹).</p>
+      <div class="pt-6 border-t border-stone-200/60 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-stone-400 text-center sm:text-left">
+        <p>© 2026 Vedic Shanti. All Offerings Priced in Indian Rupees (INR).</p>
         <p>Rooted in Brihat Parashara Hora Shastra • Crafted for peaceful seekers worldwide.</p>
       </div>
     </div>
@@ -514,7 +494,7 @@
     <div class="pastel-card bg-white p-5 sm:p-6 rounded-3xl max-w-xl w-full max-h-[85vh] overflow-y-auto">
       <div class="flex items-center justify-between pb-3 border-b border-stone-100">
         <h3 id="policyTitle" class="font-serif text-base sm:text-lg font-bold text-stone-900">Policy</h3>
-        <button onclick="closePolicyModal()" class="p-1.5 rounded-lg hover:bg-stone-100 text-stone-400 hover:text-stone-700">
+        <button onclick="closePolicyModal()" class="p-1.5 rounded-lg hover:bg-stone-100">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
@@ -526,12 +506,12 @@
   <div id="rashiModal" class="fixed inset-0 z-50 bg-stone-950/40 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4">
     <div class="pastel-card bg-white p-5 sm:p-6 rounded-3xl max-w-xl w-full max-h-[85vh] overflow-y-auto">
       <div class="flex items-center justify-between pb-3 border-b border-stone-100">
-        <h3 class="font-serif text-base sm:text-lg font-bold text-stone-900">Vedic Moon Sign &amp; Animal Totems</h3>
-        <button onclick="closeRashiModal()" class="p-1.5 rounded-lg hover:bg-stone-100 text-stone-400 hover:text-stone-700">
+        <h3 class="font-serif text-base sm:text-lg font-bold text-stone-900">Vedic Moon Sign (Rashi) &amp; Sacred Animals</h3>
+        <button onclick="closeRashiModal()" class="p-1.5 rounded-lg hover:bg-stone-100">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
-      <p class="text-xs text-stone-500 mt-2">Find your sacred animal according to your birth constellation (Nakshatra):</p>
+      <p class="text-xs text-stone-500 mt-2">Find your sacred animal according to your birth Moon Sign (Chandra Rashi) in classical Jyotish:</p>
       <div id="rashiListGrid" class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs"></div>
     </div>
   </div>
@@ -544,15 +524,15 @@
           <i data-lucide="calendar-check" class="w-5 h-5 text-emerald-700"></i>
           <h3 class="font-serif text-base sm:text-lg font-bold text-stone-900">21-Day Sunrise Seva Tracker</h3>
         </div>
-        <button onclick="closeTrackerModal()" class="p-1.5 rounded-lg hover:bg-stone-100 text-stone-400 hover:text-stone-700">
+        <button onclick="closeTrackerModal()" class="p-1.5 rounded-lg hover:bg-stone-100">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
-      <p class="text-xs text-stone-500 mt-2">Check off each morning you perform your animal feeding and 108 japa repetitions:</p>
+      <p class="text-xs text-stone-500 mt-2">Check off each morning you perform your 108 mantra repetitions and animal feeding seva.</p>
       <div id="trackerGrid" class="mt-4 grid grid-cols-7 gap-1.5 sm:gap-2"></div>
       <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between">
         <span id="trackerProgressText" class="text-xs font-semibold text-emerald-800">0 of 21 Days Completed</span>
-        <button onclick="resetTracker()" class="text-xs text-stone-400 hover:text-rose-600 transition-colors">Reset Sadhana</button>
+        <button onclick="resetTracker()" class="text-xs text-stone-400 hover:text-rose-600">Reset Progress</button>
       </div>
     </div>
   </div>
@@ -563,21 +543,21 @@
       <div class="flex items-center justify-between pb-3 border-b border-stone-100">
         <div class="flex items-center gap-2">
           <i data-lucide="sparkles" class="w-5 h-5 text-amber-600"></i>
-          <h3 class="font-serif text-base sm:text-lg font-bold text-stone-900">Jyotish Remedial Consultant</h3>
+          <h3 class="font-serif text-base sm:text-lg font-bold text-stone-900">Jyotish Remedial Guide</h3>
         </div>
-        <button onclick="closeAiAdvisorModal()" class="p-1.5 rounded-lg hover:bg-stone-100 text-stone-400 hover:text-stone-700">
+        <button onclick="closeAiAdvisorModal()" class="p-1.5 rounded-lg hover:bg-stone-100">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
-      <p class="text-xs text-stone-500 mt-2">Ask questions regarding relationship compatibility, Marriage Kundli, or morning remedies:</p>
-      <div id="aiChatBox" class="mt-4 p-3 rounded-2xl bg-stone-50 border border-stone-200/70 h-44 sm:h-48 overflow-y-auto space-y-2 text-xs">
+      <p class="text-xs text-stone-500 mt-2">Ask questions regarding Nitya Shwana Seva, Kalashtami dog feeding, relationship compatibility, or Marriage Kundli.</p>
+      <div id="aiChatBox" class="mt-4 p-3 rounded-2xl bg-stone-50 border border-stone-200/60 h-48 overflow-y-auto space-y-2.5 text-xs text-stone-700">
         <div class="p-2.5 rounded-xl bg-amber-50/80 border border-amber-200/50 text-amber-950">
-          <strong>Vedic Guide:</strong> Hari Om! Ask about relationship compatibility with your girlfriend/partner, Marriage Kundli Gun Milan, or planetary remedies.
+          <strong>Vedic Guide:</strong> Hari Om! Ask about daily Nitya Shwana Seva, Kalashtami Bhairava dog seva, relationship compatibility with your girlfriend, or 36-Gun Marriage Kundli.
         </div>
       </div>
       <div class="mt-4 flex gap-2">
-        <input type="text" id="aiInput" placeholder="e.g. Which remedy helps relationship misunderstandings?" class="flex-grow px-3.5 py-2 text-xs rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-amber-500/20">
-        <button onclick="sendAiMessage()" class="px-4 py-2 bg-stone-900 hover:bg-stone-800 text-white rounded-xl text-xs font-semibold shrink-0">Ask</button>
+        <input type="text" id="aiInput" placeholder="e.g. How to do Nitya Shwana Seva daily?" class="flex-grow px-3.5 py-2 rounded-xl border border-stone-200 text-xs focus:outline-none focus:border-amber-500">
+        <button onclick="sendAiMessage()" class="px-4 py-2 bg-stone-900 hover:bg-stone-800 text-white rounded-xl text-xs font-medium shrink-0">Ask</button>
       </div>
     </div>
   </div>
@@ -586,49 +566,49 @@
   <div id="kitModal" class="fixed inset-0 z-50 bg-stone-950/40 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4">
     <div class="pastel-card bg-white p-5 sm:p-6 rounded-3xl max-w-md w-full">
       <div class="flex items-center justify-between pb-3 border-b border-stone-100">
-        <h3 class="font-serif text-base sm:text-lg font-bold text-stone-900">Retrieve Consecrated Kit &amp; Report</h3>
-        <button onclick="closeKitModal()" class="p-1.5 rounded-lg hover:bg-stone-100 text-stone-400 hover:text-stone-700">
+        <h3 class="font-serif text-base sm:text-lg font-bold text-stone-900">Retrieve Consecrated Kit</h3>
+        <button onclick="closeKitModal()" class="p-1.5 rounded-lg hover:bg-stone-100">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
-      <p class="text-xs text-stone-500 mt-2">Enter your email address to retrieve your Relationship/Marriage Kundli report, Sankalp scroll, or PDF guide:</p>
+      <p class="text-xs text-stone-500 mt-2">Enter your email address to retrieve your previously booked Sankalp scroll, compatibility report, and 5-page Sadhana Guide.</p>
       <div class="mt-4 space-y-3">
-        <input type="email" id="retrieveEmail" placeholder="yourname@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 text-xs focus:ring-2 focus:ring-amber-500/20 focus:outline-none">
-        <button onclick="retrieveUserKit()" class="w-full py-2.5 bg-amber-700 hover:bg-amber-800 text-white font-semibold rounded-xl text-xs shadow-sm transition-all">Find My Report / Kit</button>
+        <input type="email" id="retrieveEmail" placeholder="yourname@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 text-xs focus:outline-none focus:border-amber-500">
+        <button onclick="retrieveUserKit()" class="w-full py-2.5 bg-amber-700 hover:bg-amber-800 text-white rounded-xl text-xs font-semibold">Find My Sankalp</button>
       </div>
       <div id="retrieveResult" class="mt-3 text-xs text-stone-600"></div>
     </div>
   </div>
 
-  <!-- 5. Checkout & Consecration Modal (With Partner Birth Fields for Relationship & Marriage Kundli) -->
+  <!-- 5. Checkout & Consecration Modal (With Partner Birth Fields for Relationship & Kundli) -->
   <div id="checkoutModal" class="fixed inset-0 z-50 bg-stone-950/40 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4">
     <div class="pastel-card bg-white p-5 sm:p-6 rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto">
       <div class="flex items-center justify-between pb-3 border-b border-stone-100">
-        <h3 id="checkoutTitle" class="font-serif text-base sm:text-lg font-bold text-stone-900 pr-2">Consecrate Your Seva</h3>
-        <button onclick="closeCheckoutModal()" class="p-1.5 rounded-lg hover:bg-stone-100 text-stone-400 hover:text-stone-700 shrink-0">
+        <h3 id="checkoutTitle" class="font-serif text-base sm:text-lg font-bold text-stone-900 pr-2">Consecrate Your Sankalp</h3>
+        <button onclick="closeCheckoutModal()" class="p-1.5 rounded-lg hover:bg-stone-100 shrink-0">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
 
       <div class="mt-4 space-y-3 text-xs">
         <div>
-          <label class="block font-medium text-stone-700 mb-1">Your Full Name (Seeker / Primary Applicant)</label>
-          <input type="text" id="orderFullName" placeholder="e.g. Ramesh Kumar" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-amber-500/20">
+          <label class="block font-medium text-stone-700 mb-1">Your Full Name (Seeker)</label>
+          <input type="text" id="orderFullName" placeholder="e.g. Ramesh Kumar" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 focus:outline-none focus:border-amber-500">
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div>
-            <label class="block font-medium text-stone-700 mb-1">Email Address (For Report Delivery)</label>
-            <input type="email" id="orderEmail" placeholder="ramesh@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-amber-500/20">
+            <label class="block font-medium text-stone-700 mb-1">Email Address (For Report &amp; Scroll)</label>
+            <input type="email" id="orderEmail" placeholder="ramesh@example.com" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 focus:outline-none focus:border-amber-500">
           </div>
           <div>
-            <label class="block font-medium text-stone-700 mb-1">Mobile Number (For Payment &amp; WhatsApp)</label>
-            <input type="tel" id="orderPhone" placeholder="e.g. 9876543210" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-amber-500/20">
+            <label class="block font-medium text-stone-700 mb-1">Mobile Number (For Payment Receipt)</label>
+            <input type="tel" id="orderPhone" placeholder="e.g. 9876543210" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 focus:outline-none focus:border-amber-500">
           </div>
         </div>
 
         <!-- Conditional Couple Birth Details (Shown for Both Relationship Compatibility & Marriage Kundli) -->
-        <div id="kundliBirthFields" class="hidden p-3.5 rounded-2xl bg-rose-50/75 border border-rose-200/80 space-y-3">
+        <div id="kundliBirthFields" class="hidden p-3.5 rounded-2xl bg-rose-50/75 border border-rose-200 space-y-3">
           <div class="font-bold text-rose-950 flex items-center gap-1.5">
             <i data-lucide="heart" class="w-3.5 h-3.5 text-rose-700"></i>
             <span>Couple Birth Details (For Compatibility &amp; Remedy Analysis)</span>
@@ -636,55 +616,55 @@
 
           <!-- Partner 1 -->
           <div class="space-y-2 pt-1 border-t border-rose-200/60">
-            <span class="text-[11px] font-bold text-rose-900 uppercase tracking-wider block">Your Details (Partner 1)</span>
-            <input type="text" id="p1Name" placeholder="Your Full Name" class="w-full px-3 py-2 rounded-xl border border-rose-200 bg-white focus:outline-none">
+            <span class="text-[11px] font-bold text-rose-900 uppercase tracking-wider">Partner 1 (You)</span>
+            <input type="text" id="p1Name" placeholder="Your Full Name" class="w-full px-3 py-2 rounded-xl border border-rose-200 bg-white focus:outline-none focus:border-rose-500">
             <div class="grid grid-cols-2 gap-2">
-              <input type="date" id="p1Dob" aria-label="Your Date of Birth" class="w-full px-2.5 py-2 rounded-xl border border-rose-200 bg-white text-stone-700 focus:outline-none">
-              <input type="time" id="p1Tob" aria-label="Your Time of Birth" class="w-full px-2.5 py-2 rounded-xl border border-rose-200 bg-white text-stone-700 focus:outline-none">
+              <input type="date" id="p1Dob" aria-label="Your Date of Birth" class="w-full px-3 py-2 rounded-xl border border-rose-200 bg-white focus:outline-none focus:border-rose-500">
+              <input type="time" id="p1Tob" aria-label="Your Time of Birth" class="w-full px-3 py-2 rounded-xl border border-rose-200 bg-white focus:outline-none focus:border-rose-500">
             </div>
-            <input type="text" id="p1Pob" placeholder="Your Birth City &amp; State (e.g. Udupi, Karnataka)" class="w-full px-3 py-2 rounded-xl border border-rose-200 bg-white focus:outline-none">
+            <input type="text" id="p1Pob" placeholder="Your Birth City &amp; State (e.g. Udupi, Karnataka)" class="w-full px-3 py-2 rounded-xl border border-rose-200 bg-white focus:outline-none focus:border-rose-500">
           </div>
 
           <!-- Partner 2 -->
           <div class="space-y-2 pt-2 border-t border-rose-200/60">
-            <span class="text-[11px] font-bold text-rose-900 uppercase tracking-wider block">Girlfriend / Partner Details (Partner 2)</span>
-            <input type="text" id="p2Name" placeholder="Girlfriend / Partner Full Name" class="w-full px-3 py-2 rounded-xl border border-rose-200 bg-white focus:outline-none">
+            <span class="text-[11px] font-bold text-rose-900 uppercase tracking-wider">Partner 2 (Girlfriend / Bride / Groom)</span>
+            <input type="text" id="p2Name" placeholder="Girlfriend / Partner Full Name" class="w-full px-3 py-2 rounded-xl border border-rose-200 bg-white focus:outline-none focus:border-rose-500">
             <div class="grid grid-cols-2 gap-2">
-              <input type="date" id="p2Dob" aria-label="Partner Date of Birth" class="w-full px-2.5 py-2 rounded-xl border border-rose-200 bg-white text-stone-700 focus:outline-none">
-              <input type="time" id="p2Tob" aria-label="Partner Time of Birth (Optional if unknown)" class="w-full px-2.5 py-2 rounded-xl border border-rose-200 bg-white text-stone-700 focus:outline-none">
+              <input type="date" id="p2Dob" aria-label="Partner Date of Birth" class="w-full px-3 py-2 rounded-xl border border-rose-200 bg-white focus:outline-none focus:border-rose-500">
+              <input type="time" id="p2Tob" aria-label="Partner Time of Birth (Optional)" class="w-full px-3 py-2 rounded-xl border border-rose-200 bg-white focus:outline-none focus:border-rose-500">
             </div>
-            <input type="text" id="p2Pob" placeholder="Partner Birth City &amp; State (e.g. Bengaluru, Karnataka)" class="w-full px-3 py-2 rounded-xl border border-rose-200 bg-white focus:outline-none">
+            <input type="text" id="p2Pob" placeholder="Partner Birth City &amp; State (e.g. Bengaluru, Karnataka)" class="w-full px-3 py-2 rounded-xl border border-rose-200 bg-white focus:outline-none focus:border-rose-500">
           </div>
         </div>
 
         <div class="grid grid-cols-2 gap-3">
           <div>
             <label class="block font-medium text-stone-700 mb-1">Gotra (Optional)</label>
-            <input type="text" id="orderGotra" placeholder="e.g. Kashyapa" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:outline-none">
+            <input type="text" id="orderGotra" placeholder="e.g. Kashyapa" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 focus:outline-none focus:border-amber-500">
           </div>
           <div>
             <label class="block font-medium text-stone-700 mb-1">Rashi / Moon Sign</label>
-            <input type="text" id="orderRashi" placeholder="e.g. Mesha / Aries" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 focus:outline-none">
+            <input type="text" id="orderRashi" placeholder="e.g. Mesha / Aries" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 focus:outline-none focus:border-amber-500">
           </div>
         </div>
 
         <!-- Add-On 1: Vidya Dāna -->
-        <div id="vidyaAddonBox" class="p-3 rounded-2xl bg-emerald-50/70 border border-emerald-200/70">
+        <div id="vidyaAddonBox" class="p-3 rounded-2xl bg-emerald-50/70 border border-emerald-200/80">
           <div class="flex items-center justify-between">
             <span class="font-bold text-emerald-900">Add Vidya Dāna (Education Offering)</span>
             <span class="text-emerald-700 font-semibold" id="vidyaDonationDisplay">+ ₹0</span>
           </div>
           <div class="mt-2 grid grid-cols-4 gap-1.5">
-            <button type="button" onclick="setVidyaDonation(0)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px]">None</button>
-            <button type="button" onclick="setVidyaDonation(1)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px] font-bold">₹1</button>
-            <button type="button" onclick="setVidyaDonation(50)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px] font-bold">₹50</button>
-            <button type="button" onclick="setVidyaDonation(250)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px] font-bold">₹250</button>
-            <button type="button" onclick="setVidyaDonation(1000)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px] font-bold">₹1,000</button>
-            <button type="button" onclick="setVidyaDonation(5000)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px] font-bold">₹5,000</button>
-            <button type="button" onclick="setVidyaDonation(11000)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px] font-bold col-span-2">₹11,000</button>
+            <button type="button" onclick="setVidyaDonation(0)" class="py-1.5 rounded-lg border border-stone-200 bg-white hover:bg-stone-100 text-[11px] font-medium">None</button>
+            <button type="button" onclick="setVidyaDonation(1)" class="py-1.5 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-600 hover:text-white text-[11px] font-semibold">₹1</button>
+            <button type="button" onclick="setVidyaDonation(50)" class="py-1.5 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-600 hover:text-white text-[11px] font-semibold">₹50</button>
+            <button type="button" onclick="setVidyaDonation(250)" class="py-1.5 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-600 hover:text-white text-[11px] font-semibold">₹250</button>
+            <button type="button" onclick="setVidyaDonation(1000)" class="py-1.5 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-600 hover:text-white text-[11px] font-semibold">₹1,000</button>
+            <button type="button" onclick="setVidyaDonation(5000)" class="py-1.5 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-600 hover:text-white text-[11px] font-semibold">₹5,000</button>
+            <button type="button" onclick="setVidyaDonation(11000)" class="py-1.5 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-600 hover:text-white text-[11px] font-semibold">₹11,000</button>
           </div>
           <div class="mt-2">
-            <input type="number" id="checkoutCustomVidya" min="0" step="1" oninput="setCustomVidyaCheckout(this.value)" placeholder="Donate as your wish for Vidya Dāna (₹)" class="w-full px-3 py-2 rounded-lg border border-emerald-200 bg-white text-[11px] focus:outline-none">
+            <input type="number" id="checkoutCustomVidya" min="0" step="1" oninput="setCustomVidyaCheckout(this.value)" placeholder="Or type any Vidya Dāna amount (₹)" class="w-full px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-[11px] focus:outline-none focus:border-emerald-600">
           </div>
         </div>
 
@@ -695,26 +675,26 @@
             <span class="text-amber-800 font-semibold" id="annaDonationDisplay">+ ₹0</span>
           </div>
           <div class="mt-2 grid grid-cols-4 gap-1.5">
-            <button type="button" onclick="setAnnaDonation(0)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px]">None</button>
-            <button type="button" onclick="setAnnaDonation(1)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px] font-bold">₹1</button>
-            <button type="button" onclick="setAnnaDonation(50)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px] font-bold">₹50</button>
-            <button type="button" onclick="setAnnaDonation(250)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px] font-bold">₹250</button>
-            <button type="button" onclick="setAnnaDonation(1000)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px] font-bold">₹1,000</button>
-            <button type="button" onclick="setAnnaDonation(5000)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px] font-bold">₹5,000</button>
-            <button type="button" onclick="setAnnaDonation(11000)" class="py-1.5 rounded-lg border border-stone-200 bg-white text-[11px] font-bold col-span-2">₹11,000</button>
+            <button type="button" onclick="setAnnaDonation(0)" class="py-1.5 rounded-lg border border-stone-200 bg-white hover:bg-stone-100 text-[11px] font-medium">None</button>
+            <button type="button" onclick="setAnnaDonation(1)" class="py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-[11px] font-semibold">₹1</button>
+            <button type="button" onclick="setAnnaDonation(50)" class="py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-[11px] font-semibold">₹50</button>
+            <button type="button" onclick="setAnnaDonation(250)" class="py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-[11px] font-semibold">₹250</button>
+            <button type="button" onclick="setAnnaDonation(1000)" class="py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-[11px] font-semibold">₹1,000</button>
+            <button type="button" onclick="setAnnaDonation(5000)" class="py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-[11px] font-semibold">₹5,000</button>
+            <button type="button" onclick="setAnnaDonation(11000)" class="py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-[11px] font-semibold">₹11,000</button>
           </div>
           <div class="mt-2">
-            <input type="number" id="checkoutCustomAnna" min="0" step="1" oninput="setCustomAnnaCheckout(this.value)" placeholder="Donate as your wish for Anna Dāna (₹)" class="w-full px-3 py-2 rounded-lg border border-amber-200 bg-white text-[11px] focus:outline-none">
+            <input type="number" id="checkoutCustomAnna" min="0" step="1" oninput="setCustomAnnaCheckout(this.value)" placeholder="Or type any Anna Dāna amount (₹)" class="w-full px-3 py-1.5 rounded-lg border border-amber-200 bg-white text-[11px] focus:outline-none focus:border-amber-700">
           </div>
         </div>
 
         <!-- Total Price Summary -->
         <div class="pt-3 border-t border-stone-100 flex items-center justify-between text-sm">
           <span class="font-bold text-stone-800">Total Offering:</span>
-          <span id="checkoutTotalAmount" class="font-cinzel text-base font-bold text-amber-800">₹0</span>
+          <span id="checkoutTotalAmount" class="font-cinzel text-base font-bold text-amber-800">₹399</span>
         </div>
 
-        <button id="paySubmitBtn" onclick="submitOrder()" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700 text-white font-bold text-xs shadow-md transition-all">
+        <button id="paySubmitBtn" onclick="submitOrder()" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-amber-800 to-amber-600 hover:from-amber-900 hover:to-amber-700 text-white font-semibold shadow-md transition">
           Complete Sacred Consecration
         </button>
       </div>
@@ -724,14 +704,14 @@
   <!-- 6. Confirmation & Fulfillment Modal -->
   <div id="confirmationModal" class="fixed inset-0 z-50 bg-stone-950/40 backdrop-blur-sm hidden items-center justify-center p-3 sm:p-4">
     <div class="pastel-card bg-white p-6 sm:p-8 rounded-3xl max-w-lg w-full text-center">
-      <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 mx-auto flex items-center justify-center text-xl mb-3">
+      <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 mx-auto flex items-center justify-center text-xl font-bold mb-4">
         ✓
       </div>
       <h3 class="font-serif text-xl sm:text-2xl font-bold text-stone-900">Sankalp Consecrated</h3>
       <p class="text-xs text-stone-600 mt-2">
-        Your booking has been recorded into our prayers. Your personalized compatibility analysis &amp; remedy guide have been initiated to your email.
+        Your booking has been recorded into our prayers. Your personalized compatibility/seva details and Sankalp scroll have been dispatched to your email.
       </p>
-      <p id="confirmedPaymentRef" class="text-[11px] font-mono text-amber-800 bg-amber-50/80 border border-amber-200/60 rounded-lg py-1 px-2.5 mt-2 inline-block hidden"></p>
+      <p id="confirmedPaymentRef" class="text-[11px] font-mono text-amber-800 bg-amber-50 py-1 px-2.5 rounded-lg inline-block mt-3 hidden"></p>
 
       <div class="mt-6 space-y-2.5">
         <button onclick="downloadSankalpCertificate()" class="w-full py-3 bg-stone-900 hover:bg-stone-800 text-white rounded-xl text-xs font-semibold flex items-center justify-center gap-2">
@@ -745,7 +725,7 @@
       </div>
 
       <div class="mt-6 pt-4 border-t border-stone-100">
-        <a href="https://instagram.com/vedicshanti_official" target="_blank" rel="noopener noreferrer" class="text-xs text-pink-700 font-semibold inline-flex items-center gap-1.5 hover:underline">
+        <a href="https://instagram.com/vedicshanti_official" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-pink-700 hover:underline">
           <i data-lucide="instagram" class="w-3.5 h-3.5"></i>
           <span>Follow Daily Seva Proofs @vedicshanti_official</span>
         </a>
@@ -762,35 +742,37 @@
       about: {
         title: 'About Us — Vedic Shanti',
         body: `
-          <p><strong>Vedic Shanti</strong> is an online spiritual seva and classical Jyotish platform grounded in <em>Brihat Parashara Hora Shastra</em>. We facilitate relationship &amp; marriage compatibility reports, personalized Sankalp consecrations, sunrise sacred animal feeding (Gau Seva, Shani/Bhairava Seva, Pitri Seva), Vidya Dāna, and Anna Dāna offerings across India.</p>
+          <p><strong>Vedic Shanti</strong> is an online spiritual seva and classical Jyotish platform dedicated to making traditional Vedic remedies, Nitya Shwana Seva (daily dog feeding), Kalashtami Bhairava upayas, relationship compatibility, Marriage Kundli matching, and charitable offerings (<em>Vidya Dāna</em> and <em>Anna Dāna</em>) accessible to seekers worldwide.</p>
+          <p>Rooted in classical principles from <em>Brihat Parashara Hora Shastra</em>, every Sankalp includes a personalized digital Sankalp Scroll and a 5-page home altar Sadhana guide.</p>
         `
       },
       terms: {
         title: 'Terms & Conditions',
         body: `
-          <p>By booking a Sankalp, Relationship/Marriage Kundli report, or seva offering on <strong>https://vedic-shanti-lovat.vercel.app</strong>, you agree to provide accurate seeker/birth details (Full Name, Gotra, Rashi, Birth Date/Time/Place, email, and phone number).</p>
-          <p>All offerings are priced in Indian Rupees (INR ₹). Vedic Shanti provides traditional spiritual seva, digital Jyotish compatibility reports, and sacred guides rooted in classical Vedic tradition.</p>
+          <p>By booking a Sankalp, Nitya Shwana &amp; Kalashtami Seva, Relationship/Marriage Kundli report, or seva offering on <strong>Vedic Shanti</strong>, you agree to provide accurate name, birth, and contact details for personalization.</p>
+          <p>All offerings are priced in Indian Rupees (INR). Vedic Shanti provides traditional spiritual guidance and charitable seva facilitation and does not guarantee specific medical, legal, or financial outcomes.</p>
         `
       },
       privacy: {
         title: 'Privacy Policy',
         body: `
-          <p>We collect only the details necessary to consecrate your personalized Sankalp or prepare your Relationship/Marriage Kundli report (Name, Gotra, Rashi, birth date/time/place, email address, and mobile number).</p>
-          <p>All online payments are processed securely via PCI-DSS compliant payment gateways (Cashfree Payments). We do not store card/UPI credentials or sell your personal data to third parties. For privacy queries, write to <strong>vedicshanti.seva@gmail.com</strong>.</p>
+          <p>We collect only the details necessary to consecrate your personalized Sankalp certificate and compatibility report (Name, Email, Mobile Number, Birth Details, Gotra, and Rashi).</p>
+          <p>All online payments are processed securely via PCI-DSS compliant payment gateways. We never sell or share your personal details with third parties.</p>
         `
       },
       refund: {
         title: 'Refund & Cancellation Policy',
         body: `
-          <p><strong>No Refunds or Cancellations:</strong> All Sankalp bookings, Relationship &amp; Marriage Kundli compatibility reports, spiritual seva offerings, and digital guides on <strong>Vedic Shanti</strong> are custom-prepared to the seeker's Name, Gotra, Rashi, and birth details immediately upon confirmation. Therefore, <strong>all payments are final, and no refunds or cancellations are permitted</strong> once an order is placed.</p>
-          <p><strong>Duplicate / Technical Errors:</strong> In the rare event of a verified duplicate payment due to a banking or technical error, please contact <strong>vedicshanti.seva@gmail.com</strong> within 48 hours with your transaction reference number for resolution.</p>
+          <p><strong>No Refunds or Cancellations:</strong> All Sankalp bookings, Nitya Shwana &amp; Kalashtami Seva, Relationship/Marriage Kundli reports, and charitable contributions (<em>Vidya Dāna</em> / <em>Anna Dāna</em>) are personalized and allocated immediately upon confirmation and are non-refundable.</p>
+          <p><strong>Duplicate / Technical Errors:</strong> In the rare event of a verified duplicate payment due to a technical gateway error, please email <strong>vedicshanti.seva@gmail.com</strong> within 48 hours with your payment reference for review.</p>
         `
       },
       contact: {
         title: 'Contact Us',
         body: `
           <p><strong>Brand Name:</strong> Vedic Shanti<br>
-          <strong>Email:</strong> <a href="mailto:vedicshanti.seva@gmail.com" class="text-amber-800 underline font-semibold">vedicshanti.seva@gmail.com</a><br>
+          <strong>Email:</strong> <a href="mailto:vedicshanti.seva@gmail.com" class="text-amber-800 underline">vedicshanti.seva@gmail.com</a><br>
+          <strong>Instagram:</strong> <a href="https://instagram.com/vedicshanti_official" target="_blank" class="text-pink-700 underline">@vedicshanti_official</a><br>
           <strong>Support Hours:</strong> Monday – Saturday, 9:00 AM – 6:00 PM IST</p>
         `
       }
@@ -810,8 +792,26 @@
       document.getElementById('policyModal').classList.remove('flex');
     }
 
-    // --- Master Data (Relationship Compatibility + Marriage Kundli + Remedies) ---
+    // --- Master Data (Nitya Shwana & Kalashtami + Relationship + Marriage Kundli + Remedies) ---
     const PACKAGES = [
+      {
+        id: 'nitya-kalashtami-dog-seva',
+        title: 'Nitya Shwana Seva & Kalashtami Bhairava Dog Seva',
+        category: 'planetary',
+        requiresCoupleBirth: false,
+        planet: 'Lord Kala Bhairava & Saturn (Shani Deva)',
+        animal: 'Daily Sunrise Stray Dog Feeding & Kalashtami Protection',
+        offering: 'Daily warm roti, sweet biscuits, mustard-oil offering & clean water',
+        mantra: 'ॐ कालभैरवाय नमः (Om Kalabhairavaya Namah)',
+        homePooja: [
+          'Every morning after bath (or specially on Kalashtami / Saturday), light a mustard or sesame oil diya facing South or West.',
+          'Place a pinch of black sesame seeds (Kala Til) beside the lamp while praying to Lord Kala Bhairava and Shani Deva.',
+          'Chant "Om Kalabhairavaya Namah" 108 times for daily protection from Nazar, Rahu-Ketu blocks, and hidden obstacles.',
+          'Feed warm rotis (brushed with mustard oil on Saturdays/Kalashtami) or sweet biscuits and clean water to stray dogs.'
+        ],
+        basePriceINR: 399,
+        badge: 'Nitya & Kalashtami'
+      },
       {
         id: 'gf-relationship-check',
         title: 'Girlfriend & Relationship Compatibility Check + Remedy',
@@ -819,16 +819,16 @@
         requiresCoupleBirth: true,
         planet: 'Venus (Shukra), Moon & 5th/7th House',
         animal: 'Will Your Relationship Work? Full Compatibility & Remedy',
-        offering: 'Venus-Moon harmony check, communication friction analysis & personalized Upaya',
+        offering: 'Venus-Moon harmony check, communication friction analysis & personalized mantra',
         mantra: 'ॐ शुं शुक्राय नमः • ॐ गौरी शङ्कराय नमः',
         homePooja: [
-          'Light a pure cow-ghee diya on Friday morning facing East while wearing clean white or pastel clothing.',
+          'Light a pure cow-ghee diya on Friday morning facing East while wearing clean light-colored attire.',
           'Place two white flowers and rock sugar (Mishri) before the lamp.',
-          'Chant "Om Shum Shukraya Namah" 108 times to soften ego clashes and deepen mutual trust.',
+          'Chant "Om Shum Shukraya Namah" 108 times to soften ego clashes and deepen mutual understanding.',
           'Feed sweet green fodder or soaked white millet to cows or doves at sunrise.'
         ],
         basePriceINR: 299,
-        badge: '💕 GF Compatibility'
+        badge: 'GF Compatibility'
       },
       {
         id: 'breakup-patchup-clarity',
@@ -841,12 +841,12 @@
         mantra: 'ॐ कामदेवाय विद्महे पुष्पबाणाय धीमहि तन्नो अनङ्गः प्रचोदयात्',
         homePooja: [
           'Light a pure cow-ghee diya on Friday or Monday morning in a calm space.',
-          'Keep a small copper cup of clean water beside the lamp while chanting your mantra 108 times.',
-          'Offer sweetened green grass to a cow or scatter soaked grains for wild birds.',
+          'Keep a small copper cup of clean water beside the lamp while chanting your consecrated mantra 108 times.',
+          'Offer sweetened green grass to a cow or scatter soaked grains for wild birds at sunrise.',
           'Pour the energized water at the base of a Tulsi plant.'
         ],
         basePriceINR: 399,
-        badge: '💕 Love & Patch-Up'
+        badge: 'Love & Patch-Up'
       },
       {
         id: 'kundli-gun-milan',
@@ -864,7 +864,7 @@
           'Feed sweet green fodder or soaked yellow dal to a cow for auspicious Vivah blessings.'
         ],
         basePriceINR: 499,
-        badge: '💍 Marriage Kundli'
+        badge: 'Marriage Kundli'
       },
       {
         id: 'kundli-manglik-muhurat',
@@ -877,11 +877,11 @@
         mantra: 'ॐ श्रीं ह्रीं क्लीं पार्वतीपतये नमः',
         homePooja: [
           'On Tuesday or Friday morning, light a pure ghee lamp with a red or white cotton wick.',
-          'Place turmeric (Haldi) and kumkum on a clean plate while chanting the Parvati-Pati mantra 108 times.',
+          'Place turmeric (Haldi) and kumkum on a clean plate while chanting the Parvatipati mantra 108 times.',
           'Offer organic jaggery and roasted chana on Tuesdays or sweet fodder to white cows on Fridays.'
         ],
         basePriceINR: 799,
-        badge: '💍 Vivah & Manglik'
+        badge: 'Vivah & Manglik'
       },
       {
         id: 'kundli-royal-dossier',
@@ -898,25 +898,7 @@
           'Perform sunrise Gau Seva and Anna Dāna to bless the upcoming union.'
         ],
         basePriceINR: 1199,
-        badge: '💍 Complete Dossier'
-      },
-      {
-        id: 'prem-shanti',
-        title: 'Prem Shanti & Heartbreak Cord-Cutting',
-        category: 'love',
-        requiresCoupleBirth: false,
-        planet: 'Venus & Ketu',
-        animal: 'White Cows & Spotted Doves',
-        offering: 'Sweetened green fodder & soaked millets',
-        mantra: 'ॐ कामदेवाय विद्महे पुष्पबाणाय धीमहि तन्नो अनङ्गः प्रचोदयात्',
-        homePooja: [
-          'Light a pure cow-ghee diya in your home altar on Friday morning wearing clean white or pastel attire.',
-          'Place two white flowers and a small spoon of rock sugar (Mishri) before the lamp.',
-          'Chant your consecrated Kamadeva Gayatri mantra 108 times with calm breathing to release emotional heaviness.',
-          'Offer sweet milk-rice or green grass to a cow, or scatter soaked millets for doves.'
-        ],
-        basePriceINR: 499,
-        badge: 'Emotional Healing'
+        badge: 'Complete Dossier'
       },
       {
         id: 'shani-sade-sati',
@@ -928,9 +910,9 @@
         offering: 'Mustard oil roti & black sesame laddus',
         mantra: 'ॐ शं शनैश्चराय नमः',
         homePooja: [
-          'On Saturday morning or dusk, light a sesame or mustard oil diya in a clean corner facing West.',
-          'Place a pinch of black sesame seeds (Kala Til) in a small bowl beside the lamp.',
-          'Chant "Om Sham Shanaishcharaya Namah" 108 times seeking patience, protection, and karmic relief.',
+          'On Saturday morning or dusk, light a sesame or mustard oil diya in a clean clay lamp.',
+          'Place a pinch of black sesame seeds (Kala Til) in a small bowl beside the diya.',
+          'Chant "Om Sham Shanaishcharaya Namah" 108 times seeking patience, protection, and discipline.',
           'Brush a warm roti with mustard oil and feed it to a stray dog outside your home.'
         ],
         basePriceINR: 599,
@@ -946,9 +928,9 @@
         offering: 'Cooked rice balls with black sesame seeds',
         mantra: 'ॐ पितृभ्यः स्वधायिभ्यः स्वधा नमः',
         homePooja: [
-          'Before noon, light a ghee lamp facing South in gratitude to your ancestors.',
-          'Offer water mixed with a few black sesame seeds in a copper vessel while chanting the Pitri mantra 108 times.',
-          'Place a small portion of cooked rice mixed with ghee and sesame on a clean leaf on your terrace or balcony for crows.',
+          'Before noon, light a ghee lamp facing South in gratitude to your ancestors (Pitris).',
+          'Offer water mixed with a few black sesame seeds in a copper vessel while chanting the Pitri mantra.',
+          'Place a small portion of cooked rice mixed with ghee and sesame on a clean leaf on your terrace/balcony for crows.',
           'Pour the sacred water at the base of a clean tree or plant.'
         ],
         basePriceINR: 649,
@@ -964,10 +946,10 @@
         offering: 'Soaked yellow chana dal & jaggery bread',
         mantra: 'ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः',
         homePooja: [
-          'On Thursday morning, apply a tiny tilak of turmeric (Haldi) on your forehead and light a ghee lamp.',
+          'On Thursday morning, apply a tiny tilak of turmeric (Haldi) on your forehead after bathing.',
           'Place a pinch of turmeric and soaked yellow chana dal on a clean plate in your prayer space.',
           'Chant the Brihaspati Beej mantra 108 times to invite wisdom and steady prosperity.',
-          'Feed the soaked yellow dal and jaggery to a Desi cow or offer it at a local temple.'
+          'Feed the soaked yellow dal and jaggery to a Desi cow or offer it at a local Gaushala.'
         ],
         basePriceINR: 799,
         badge: 'Prosperity & Grace'
@@ -975,18 +957,18 @@
     ];
 
     const RASHI_DATA = [
-      { sign: 'Mesha (Aries)', ruler: 'Mars', totem: 'Bull / Ram', remedy: 'Offer jaggery & chana to animals on Tuesdays' },
-      { sign: 'Vrishabha (Taurus)', ruler: 'Venus', totem: 'Cow / Bull', remedy: 'Offer green fodder to white cows on Fridays' },
-      { sign: 'Mithuna (Gemini)', ruler: 'Mercury', totem: 'Green Parrots / Birds', remedy: 'Scatter soaked green moong to wild birds on Wednesdays' },
-      { sign: 'Karka (Cancer)', ruler: 'Moon', totem: 'Water Creatures / Cow', remedy: 'Offer water bowls & milk-dough to stray cows on Mondays' },
-      { sign: 'Simha (Leo)', ruler: 'Sun', totem: 'Lion / Forest Birds', remedy: 'Scatter wheat grains for birds before 8:00 AM on Sundays' },
-      { sign: 'Kanya (Virgo)', ruler: 'Mercury', totem: 'Wild Birds / Ants', remedy: 'Feed kasari (flour-sugar) to ants under banyan trees' },
-      { sign: 'Tula (Libra)', ruler: 'Venus', totem: 'White Birds / Cows', remedy: 'Feed cows sweet chapati prepared with butter' },
-      { sign: 'Vrishchika (Scorpio)', ruler: 'Mars', totem: 'Monkeys / Dogs', remedy: 'Feed stray dogs and offer fruits to monkeys on Tuesdays' },
-      { sign: 'Dhanu (Sagittarius)', ruler: 'Jupiter', totem: 'Horses / Elephants', remedy: 'Offer soaked yellow dal & bananas on Thursdays' },
-      { sign: 'Makara (Capricorn)', ruler: 'Saturn', totem: 'Black Dogs / Crows', remedy: 'Feed mustard oil rotis to black dogs on Saturdays' },
-      { sign: 'Kumbha (Aquarius)', ruler: 'Saturn', totem: 'Crows & Fish', remedy: 'Feed flour dough balls to lake fish on Saturdays' },
-      { sign: 'Meena (Pisces)', ruler: 'Jupiter', totem: 'Water Fish & Cows', remedy: 'Scatter soaked yellow gram for temple cows on Thursdays' }
+      { sign: 'Mesha (Aries)', ruler: 'Mars', totem: 'Bull / Ram', remedy: 'Offer jaggery & wheat bread to cows or bulls on Tuesday morning.' },
+      { sign: 'Vrishabha (Taurus)', ruler: 'Venus', totem: 'Cow / Bull', remedy: 'Offer fresh green grass and white sweets to Desi cows on Friday.' },
+      { sign: 'Mithuna (Gemini)', ruler: 'Mercury', totem: 'Green Parrots / Birds', remedy: 'Scatter soaked green moong dal for wild birds at sunrise on Wednesday.' },
+      { sign: 'Karka (Cancer)', ruler: 'Moon', totem: 'Water Creatures / Cow', remedy: 'Feed puffed rice/flour balls to fish or milk-rice to cows on Monday.' },
+      { sign: 'Simha (Leo)', ruler: 'Sun', totem: 'Lion / Forest Birds', remedy: 'Scatter whole wheat grains for sunrise birds and offer water to Surya.' },
+      { sign: 'Kanya (Virgo)', ruler: 'Mercury', totem: 'Wild Birds / Ants', remedy: 'Offer crushed grains and green moong to birds and ants on Wednesday.' },
+      { sign: 'Tula (Libra)', ruler: 'Venus', totem: 'White Birds / Cows', remedy: 'Feed white millets/rice to doves and sweet fodder to white cows.' },
+      { sign: 'Vrishchika (Scorpio)', ruler: 'Mars', totem: 'Monkeys / Dogs', remedy: 'Offer roasted chana and organic jaggery to monkeys or stray dogs.' },
+      { sign: 'Dhanu (Sagittarius)', ruler: 'Jupiter', totem: 'Horses / Elephants', remedy: 'Offer soaked chana dal with turmeric and jaggery to cows on Thursday.' },
+      { sign: 'Makara (Capricorn)', ruler: 'Saturn', totem: 'Black Dogs / Crows', remedy: 'Feed mustard-oil brushed chapati to black stray dogs on Saturday.' },
+      { sign: 'Kumbha (Aquarius)', ruler: 'Saturn', totem: 'Crows & Fish', remedy: 'Feed black sesame rice balls to crows and clean grains to fish.' },
+      { sign: 'Meena (Pisces)', ruler: 'Jupiter', totem: 'Water Fish & Cows', remedy: 'Offer yellow gram flour balls to water fish and sweet fodder to cows.' }
     ];
 
     const CURRENCY_RATES = {
@@ -994,44 +976,44 @@
       USD: { symbol: '$', rate: 0.012 },
       EUR: { symbol: '€', rate: 0.011 },
       GBP: { symbol: '£', rate: 0.0095 },
-      AED: { symbol: 'د.إ', rate: 0.044 }
+      AED: { symbol: 'AED ', rate: 0.044 }
     };
 
     const TRANSLATIONS = {
       en: {
-        heroBadge: "Classical Jyotish • Love Compatibility, Marriage Kundli & Sacred Seva",
-        heroTitle: 'Relationship Clarity, <span class="text-rose-800">Marriage Kundli</span> &amp; Ancient <span class="text-amber-800 underline decoration-amber-300 decoration-wavy decoration-1">Animal Seva</span>',
-        heroSubtitle: "Grounded in <em>Brihat Parashara Hora Shastra</em>. Check if your relationship with your girlfriend/partner is astrologically aligned with tailored remedies, explore 36-Gun Marriage Kundli matching, and consecrate morning seva.",
+        heroBadge: "Nitya Shwana Seva, Kalashtami Upayas, Love Compatibility & Marriage Kundli",
+        heroTitle: 'Relationship Clarity, <span class="text-rose-800">Marriage Kundli</span> &amp; <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">Sacred Seva</span>',
+        heroSubtitle: "Grounded in <em>Brihat Parashara Hora Shastra</em>. Consecrate daily Nitya Shwana &amp; Kalashtami dog seva, check relationship compatibility, and receive your personalized Sankalp Scroll.",
         vidyaTitle: "Vidya Dāna (Education Offering)",
-        vidyaDesc: "Appease Mercury (Budha) and invoke Maa Saraswati's wisdom by supporting students with notebooks, books, and study kits. Donate any amount as your wish.",
+        vidyaDesc: "Appease Mercury (Budha) and invoke Maa Saraswati's wisdom by supporting books and learning tools for underprivileged students. Donate ₹1, ₹50, or any amount as your wish.",
         annaTitle: "Anna Dāna (Sacred Food Offering)",
-        annaDesc: "Vedic scriptures extol Anna Dāna as the highest charity—pacifying Surya, Chandra, Shani, and ancestral Pitris by nourishing hungry souls and sacred creatures. Donate any amount as your wish.",
+        annaDesc: "Vedic scriptures extol Anna Dāna as the highest charity—pacifying Surya, Shani, and Pitri Dosha through pure sattvic meals and sunrise animal feeding. Donate ₹1, ₹50, or any amount as your wish.",
         consecrateBtn: "Check / Consecrate",
         offeringLabel: "Amount",
         animalLabel: "Focus:",
         prescribedLabel: "Includes:"
       },
       hi: {
-        heroBadge: "शास्त्रीय ज्योतिष • लव कम्पैटिबिलिटी, विवाह कुंडली एवं जीव सेवा",
-        heroTitle: 'रिश्तों की स्पष्टता, <span class="text-rose-800">विवाह कुंडली</span> एवं पावन <span class="text-amber-800 underline decoration-amber-300 decoration-wavy decoration-1">जीव सेवा</span>',
-        heroSubtitle: "<em>बृहत् पाराशर होरा शास्त्र</em> पर आधारित। अपने पार्टनर/गर्लफ्रेंड के साथ ग्रह मिलान और उपाय जानें, 36 गुण विवाह कुंडली मिलान करें, और सुबह की सेवा का संकल्प लें।",
-        vidyaTitle: "विद्या दान • शिक्षा हेतु सहयोग",
-        vidyaDesc: "बुध ग्रह की शांति और माँ सरस्वती की कृपा हेतु विद्यार्थियों की पुस्तकों व शिक्षा में अपनी इच्छानुसार दान करें।",
-        annaTitle: "अन्न दान • महादान सेवा",
-        annaDesc: "शास्त्रों में अन्न दान को सर्वश्रेष्ठ महादान कहा गया है। अपनी इच्छानुसार दान कर पितरों और ग्रहों की कृपा प्राप्त करें।",
+        heroBadge: "नित्य श्वान सेवा, कालाष्टमी उपाय, लव कम्पैटिबिलिटी एवं विवाह कुंडली",
+        heroTitle: 'रिश्तों की स्पष्टता, <span class="text-rose-800">विवाह कुंडली</span> एवं <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">पावन सेवा</span>',
+        heroSubtitle: "<em>बृहत् पाराशर होरा शास्त्र</em> पर आधारित। दैनिक नित्य श्वान एवं कालाष्टमी भैरव सेवा, रिलेशनशिप कम्पैटिबिलिटी और 36 गुण विवाह कुंडली का संकल्प लें।",
+        vidyaTitle: "विद्या दान — शिक्षा हेतु सहयोग",
+        vidyaDesc: "बुध ग्रह की शांति और माँ सरस्वती की कृपा हेतु विद्यार्थियों की पुस्तकों व शिक्षा में ₹1, ₹50 या अपनी इच्छानुसार दान करें।",
+        annaTitle: "अन्न दान — महादान सेवा",
+        annaDesc: "शास्त्रों में अन्न दान को सर्वश्रेष्ठ महादान कहा गया है। अपनी इच्छानुसार दान कर पावन संकल्प पत्र प्राप्त करें।",
         consecrateBtn: "संकल्प / चेक करें",
         offeringLabel: "राशि",
         animalLabel: "विवरण:",
         prescribedLabel: "लाभ:"
       },
       kn: {
-        heroBadge: "ಶಾಸ್ತ್ರೀಯ ಜ್ಯೋತಿಷ್ಯ • ಪ್ರೀತಿ ಹೊಂದಾಣಿಕೆ, ವಿವಾಹ ಕುಂಡಲಿ ಮತ್ತು ಪ್ರಾಣಿ ಸೇವೆ",
-        heroTitle: 'ಸಂಬಂಧದ ಸ್ಪಷ್ಟತೆ, <span class="text-rose-800">ವಿವಾಹ ಕುಂಡಲಿ</span> ಮತ್ತು ಪವಿತ್ರ <span class="text-amber-800 underline decoration-amber-300 decoration-wavy decoration-1">ಪ್ರಾಣಿ ಸೇವೆ</span>',
-        heroSubtitle: "<em>ಬೃಹತ್ ಪರಾಶರ ಹೋರಾ ಶಾಸ್ತ್ರ</em> ಆಧಾರಿತ. ನಿಮ್ಮ ಸಂಗಾತಿ/ಗೆಳತಿಯೊಂದಿಗೆ ಗ್ರಹ ಹೊಂದಾಣಿಕೆ ಮತ್ತು ಪರಿಹಾರಗಳನ್ನು ತಿಳಿಯಿರಿ, 36 ಗುಣ ವಿವಾಹ ಕುಂಡಲಿ ಪರಿಶೀಲಿಸಿ.",
-        vidyaTitle: "ವಿದ್ಯಾ ದಾನ • ಶಿಕ್ಷಣಕ್ಕಾಗಿ ಕೊಡುಗೆ",
-        vidyaDesc: "ಬುಧ ಗ್ರಹದ ಶಾಂತಿ ಮತ್ತು ಸರಸ್ವತಿ ದೇವಿಯ ಅನುಗ್ರಹಕ್ಕಾಗಿ ನಿಮ್ಮ ಇಚ್ಛೆಯಂತೆ ದಾನ ಮಾಡಿ ವಿದ್ಯಾರ್ಥಿಗಳ ಶಿಕ್ಷಣಕ್ಕೆ ನೆರವಾಗಿ.",
-        annaTitle: "ಅನ್ನ ದಾನ • ಪವಿತ್ರ ಆಹಾರ ಸೇವೆ",
-        annaDesc: "ಶಾಸ್ತ್ರಗಳಲ್ಲಿ ಅನ್ನ ದಾನವನ್ನು ಶ್ರೇಷ್ಠ ಮಹಾದಾನವೆಂದು ಕರೆಯಲಾಗಿದೆ. ನಿಮ್ಮ ಇಚ್ಛೆಯಂತೆ ದಾನ ಮಾಡಿ ಪಿತೃಗಳು ಮತ್ತು ಗ್ರಹಗಳ ಅನುಗ್ರಹ ಪಡೆಯಿರಿ.",
+        heroBadge: "ನಿತ್ಯ ಶ್ವಾನ ಸೇವೆ, ಕಾಲಾಷ್ಟಮಿ ಉಪಾಯ, ಪ್ರೀತಿ ಹೊಂದಾಣಿಕೆ ಮತ್ತು ವಿವಾಹ ಕುಂಡಲಿ",
+        heroTitle: 'ಸಂಬಂಧದ ಸ್ಪಷ್ಟತೆ, <span class="text-rose-800">ವಿವಾಹ ಕುಂಡಲಿ</span> ಮತ್ತು <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">ಪವಿತ್ರ ಸೇವೆ</span>',
+        heroSubtitle: "<em>ಬೃಹತ್ ಪರಾಶರ ಹೋರಾ ಶಾಸ್ತ್ರ</em> ಆಧಾರಿತ. ದೈನಂದಿನ ನಿತ್ಯ ಶ್ವಾನ ಮತ್ತು ಕಾಲಾಷ್ಟಮಿ ಭೈರವ ಸೇವೆ, ಪ್ರೀತಿ ಹೊಂದಾಣಿಕೆ ಮತ್ತು 36 ಗುಣ ವಿವಾಹ ಕುಂಡಲಿ ಪರಿಶೀಲಿಸಿ.",
+        vidyaTitle: "ವಿದ್ಯಾ ದಾನ — ಶಿಕ್ಷಣಕ್ಕಾಗಿ ಕೊಡುಗೆ",
+        vidyaDesc: "ಬುಧ ಗ್ರಹದ ಶಾಂತಿ ಮತ್ತು ಸರಸ್ವತಿ ದೇವಿಯ ಅನುಗ್ರಹಕ್ಕಾಗಿ ನಿಮ್ಮ ಇಚ್ಛೆಯಂತೆ ದಾನ ಮಾಡಿ.",
+        annaTitle: "ಅನ್ನ ದಾನ — ಪವಿತ್ರ ಆಹಾರ ಸೇವೆ",
+        annaDesc: "ಶಾಸ್ತ್ರಗಳಲ್ಲಿ ಅನ್ನ ದಾನವನ್ನು ಶ್ರೇಷ್ಠ ಮಹಾದಾನವೆಂದು ಕರೆಯಲಾಗಿದೆ. ನಿಮ್ಮ ಇಚ್ಛೆಯಂತೆ ದಾನ ಮಾಡಿ.",
         consecrateBtn: "ಪರಿಶೀಲಿಸಿ / ಸಂಕಲ್ಪ",
         offeringLabel: "ಮೊತ್ತ",
         animalLabel: "ವಿವರ:",
@@ -1058,7 +1040,6 @@
     function changeLanguage(lang) {
       currentLanguage = lang;
       const t = TRANSLATIONS[lang] || TRANSLATIONS.en;
-
       document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
       document.getElementById('heroBadgeText').innerText = t.heroBadge;
       document.getElementById('heroTitleText').innerHTML = t.heroTitle;
@@ -1067,7 +1048,6 @@
       document.getElementById('vidyaDescText').innerText = t.vidyaDesc;
       if (t.annaTitle) document.getElementById('annaTitleText').innerText = t.annaTitle;
       if (t.annaDesc) document.getElementById('annaDescText').innerText = t.annaDesc;
-
       renderPackages(PACKAGES);
     }
 
@@ -1085,7 +1065,7 @@
         return `₹${Number(inrAmount).toLocaleString('en-IN')}`;
       }
       const converted = Math.round(inrAmount * c.rate);
-      return `${c.symbol}${converted === 0 && inrAmount > 0 ? (inrAmount * c.rate).toFixed(2) : converted.toLocaleString('en-US')}`;
+      return `${c.symbol}${converted === 0 && inrAmount > 0 ? (inrAmount * c.rate).toFixed(2) : converted}`;
     }
 
     // --- Render Remedies & Compatibility Grid ---
@@ -1093,58 +1073,56 @@
       const container = document.getElementById('packagesContainer');
       if (!container) return;
       const t = TRANSLATIONS[currentLanguage] || TRANSLATIONS.en;
-
       container.innerHTML = list.map(pkg => {
         const isCoupleCard = pkg.requiresCoupleBirth;
+        const isNityaDog = pkg.id === 'nitya-kalashtami-dog-seva';
         const cardBorder = pkg.category === 'kundli'
           ? 'border-rose-200/90 bg-gradient-to-b from-rose-50/40 to-white/85'
-          : (isCoupleCard ? 'border-pink-200/90 bg-gradient-to-b from-pink-50/40 to-white/85' : '');
+          : (isCoupleCard
+              ? 'border-pink-200/90 bg-gradient-to-b from-pink-50/40 to-white/85'
+              : (isNityaDog ? 'border-amber-300/90 bg-gradient-to-b from-amber-50/60 to-white/85' : ''));
         const badgeStyle = pkg.category === 'kundli'
           ? 'bg-rose-100 text-rose-900'
           : (isCoupleCard ? 'bg-pink-100 text-pink-900' : 'bg-amber-100/80 text-amber-900');
         const btnStyle = pkg.category === 'kundli'
           ? 'bg-rose-900 hover:bg-rose-800'
-          : (isCoupleCard ? 'bg-pink-800 hover:bg-pink-900' : 'bg-stone-900 hover:bg-amber-800');
+          : (isCoupleCard ? 'bg-pink-800 hover:bg-pink-900' : 'bg-stone-900 hover:bg-stone-800');
 
         return `
-        <div class="pastel-card p-5 sm:p-6 rounded-3xl flex flex-col justify-between ${cardBorder}">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="px-2.5 py-0.5 rounded-full ${badgeStyle} text-[11px] font-semibold">
-                ${pkg.badge}
-              </span>
-              <span class="text-[11px] font-medium text-stone-500 text-right">${pkg.planet}</span>
-            </div>
-            
-            <h3 class="font-serif text-base sm:text-lg font-bold text-stone-900 leading-snug">${pkg.title}</h3>
-            
-            <div class="mt-3.5 space-y-2 text-xs text-stone-600">
-              <div class="flex items-start gap-1.5">
-                <span class="font-semibold text-stone-800 shrink-0">${t.animalLabel}</span>
-                <span>${pkg.animal}</span>
-              </div>
-              <div class="flex items-start gap-1.5">
-                <span class="font-semibold text-stone-800 shrink-0">${t.prescribedLabel}</span>
-                <span>${pkg.offering}</span>
-              </div>
-            </div>
-
-            <div class="mt-4 p-3 rounded-2xl bg-amber-50/70 border border-amber-200/50 text-[11px] text-amber-950 font-medium leading-relaxed">
-              ${pkg.mantra}
-            </div>
-          </div>
-
-          <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+          <div class="pastel-card p-5 sm:p-6 rounded-3xl flex flex-col justify-between ${cardBorder}">
             <div>
-              <span class="text-[11px] text-stone-400 block">${t.offeringLabel}</span>
-              <span class="font-cinzel text-base sm:text-lg font-bold text-stone-900">${formatPrice(pkg.basePriceINR)}</span>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-full ${badgeStyle} text-[11px] font-semibold">
+                  ${pkg.badge}
+                </span>
+                <span class="text-[11px] font-medium text-stone-500 text-right">${pkg.planet}</span>
+              </div>
+              <h3 class="font-serif text-base sm:text-lg font-bold text-stone-900 leading-snug">${pkg.title}</h3>
+              <div class="mt-3.5 space-y-2 text-xs text-stone-600">
+                <div class="flex items-start gap-1.5">
+                  <span class="font-semibold text-stone-800 shrink-0">${t.animalLabel}</span>
+                  <span>${pkg.animal}</span>
+                </div>
+                <div class="flex items-start gap-1.5">
+                  <span class="font-semibold text-stone-800 shrink-0">${t.prescribedLabel}</span>
+                  <span>${pkg.offering}</span>
+                </div>
+              </div>
+              <div class="mt-4 p-3 rounded-2xl bg-amber-50/70 border border-amber-200/50 text-xs text-amber-950 font-medium italic">
+                ${pkg.mantra}
+              </div>
             </div>
-            <button onclick="openCheckoutModal('${pkg.id}')" class="px-4 py-2.5 rounded-xl ${btnStyle} text-white text-xs font-semibold transition-all shadow-sm">
-              ${t.consecrateBtn}
-            </button>
+            <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between gap-2">
+              <div>
+                <span class="text-[11px] text-stone-400 block">${t.offeringLabel}</span>
+                <span class="font-cinzel text-base sm:text-lg font-bold text-stone-900">${formatPrice(pkg.basePriceINR)}</span>
+              </div>
+              <button onclick="openCheckoutModal('${pkg.id}')" class="px-4 py-2.5 rounded-xl ${btnStyle} text-white text-xs font-semibold transition shadow-sm shrink-0">
+                ${t.consecrateBtn}
+              </button>
+            </div>
           </div>
-        </div>
-      `;
+        `;
       }).join('');
     }
 
@@ -1164,7 +1142,6 @@
         activeBtn.classList.add('pill-active');
         activeBtn.classList.remove('bg-white/80', 'text-stone-700', 'bg-rose-50/90', 'text-rose-900', 'bg-pink-50/90', 'text-pink-900');
       }
-
       if (category === 'all') {
         renderPackages(PACKAGES);
       } else {
@@ -1187,7 +1164,6 @@
       ];
       const horas = ['Sun (Surya)', 'Venus (Shukra)', 'Mercury (Budha)', 'Moon (Chandra)', 'Saturn (Shani)', 'Jupiter (Guru)', 'Mars (Mangal)'];
       const currentHourHora = horas[(day + now.getHours()) % 7];
-
       const horaEl = document.getElementById('horaDisplay');
       const rahuEl = document.getElementById('rahuKaalamDisplay');
       if (horaEl) horaEl.innerText = currentHourHora;
@@ -1212,7 +1188,6 @@
         if (audioCtx.state === 'suspended') {
           audioCtx.resume();
         }
-
         gainNode = audioCtx.createGain();
         const vol = parseFloat(document.getElementById('synthVolume').value || 0.7);
         gainNode.gain.setValueAtTime(vol * 0.25, audioCtx.currentTime);
@@ -1220,16 +1195,13 @@
 
         osc1 = audioCtx.createOscillator();
         osc2 = audioCtx.createOscillator();
-
         osc1.type = 'sine';
         osc2.type = activeSoundscape === 'tanpura' ? 'triangle' : 'sine';
-
         osc1.frequency.setValueAtTime(136.1, audioCtx.currentTime);
         osc2.frequency.setValueAtTime(activeSoundscape === 'bells' ? 432 : 204.15, audioCtx.currentTime);
 
         osc1.connect(gainNode);
         osc2.connect(gainNode);
-
         osc1.start();
         osc2.start();
 
@@ -1252,18 +1224,18 @@
       isPlayingAudio = false;
       document.getElementById('audioBtnText').innerText = 'Play 432 Hz Drone';
       document.getElementById('synthStatusBadge').innerText = 'Ready';
-      document.getElementById('synthStatusBadge').className = 'text-[10px] px-2 py-0.5 rounded-full bg-stone-100 text-stone-600 font-medium';
+      document.getElementById('synthStatusBadge').className = 'text-[10px] px-2 py-0.5 rounded-full bg-stone-100 text-stone-500 font-medium';
       document.getElementById('visualizerIdleText').style.display = 'flex';
     }
 
     function setSoundscape(type) {
       activeSoundscape = type;
       document.querySelectorAll('.layer-pill').forEach(btn => {
-        btn.className = 'layer-pill px-2 py-2 rounded-xl border border-stone-200 bg-white text-stone-700 text-xs font-semibold';
+        btn.className = 'layer-pill px-2 py-2 rounded-xl border border-stone-200 bg-white text-stone-600 text-xs font-medium hover:bg-stone-50 transition';
       });
       const activeBtn = document.getElementById(`layer-${type}`);
       if (activeBtn) {
-        activeBtn.className = 'layer-pill px-2 py-2 rounded-xl border border-amber-300 bg-amber-50 text-amber-900 text-xs font-semibold';
+        activeBtn.className = 'layer-pill px-2 py-2 rounded-xl border border-amber-300 bg-amber-50 text-amber-900 text-xs font-semibold transition';
       }
       if (isPlayingAudio) {
         stopSynthAudio();
@@ -1285,12 +1257,10 @@
       const width = canvas.width;
       const height = canvas.height;
       ctx.clearRect(0, 0, width, height);
-
       const time = Date.now() * 0.004;
       ctx.beginPath();
       ctx.strokeStyle = '#D4A373';
       ctx.lineWidth = 2.5;
-
       for (let x = 0; x < width; x++) {
         const y = height / 2 + Math.sin(x * 0.03 + time) * 22 * Math.sin(x * 0.01 - time * 0.5);
         if (x === 0) ctx.moveTo(x, y);
@@ -1326,17 +1296,15 @@
       const badge = document.getElementById('trackerCounterBadge');
       const mobileCount = document.getElementById('mobileTrackerCount');
       const progressText = document.getElementById('trackerProgressText');
-
       if (badge) badge.innerText = `${completed.length}/21`;
       if (mobileCount) mobileCount.innerText = completed.length;
       if (progressText) progressText.innerText = `${completed.length} of 21 Days Completed`;
       if (!grid) return;
-
       grid.innerHTML = Array.from({ length: 21 }, (_, i) => {
         const dayNum = i + 1;
         const isDone = completed.includes(dayNum);
         return `
-          <button onclick="toggleTrackerDay(${dayNum})" class="h-10 rounded-xl font-bold text-xs border transition-all ${
+          <button onclick="toggleTrackerDay(${dayNum})" class="h-10 rounded-xl font-bold text-xs border transition ${
             isDone
               ? 'bg-emerald-600 text-white border-emerald-700 shadow-sm'
               : 'bg-stone-50 text-stone-700 border-stone-200 hover:border-amber-400'
@@ -1376,6 +1344,7 @@
       document.getElementById('rashiModal').classList.remove('hidden');
       document.getElementById('rashiModal').classList.add('flex');
     }
+
     function closeRashiModal() {
       document.getElementById('rashiModal').classList.add('hidden');
       document.getElementById('rashiModal').classList.remove('flex');
@@ -1386,6 +1355,7 @@
       document.getElementById('trackerModal').classList.remove('hidden');
       document.getElementById('trackerModal').classList.add('flex');
     }
+
     function closeTrackerModal() {
       document.getElementById('trackerModal').classList.add('hidden');
       document.getElementById('trackerModal').classList.remove('flex');
@@ -1395,6 +1365,7 @@
       document.getElementById('aiAdvisorModal').classList.remove('hidden');
       document.getElementById('aiAdvisorModal').classList.add('flex');
     }
+
     function closeAiAdvisorModal() {
       document.getElementById('aiAdvisorModal').classList.add('hidden');
       document.getElementById('aiAdvisorModal').classList.remove('flex');
@@ -1405,21 +1376,19 @@
       const box = document.getElementById('aiChatBox');
       const question = input.value.trim();
       if (!question) return;
-
-      box.innerHTML += `<div class="p-2.5 rounded-xl bg-white border border-stone-200 text-stone-800"><strong>You:</strong> ${question}</div>`;
+      box.innerHTML += `<div class="p-2.5 rounded-xl bg-white border border-stone-200 text-stone-800 text-right">${question}</div>`;
       input.value = '';
-
       setTimeout(() => {
-        let reply = 'Perform your feeding cleanly after sunrise bath, avoiding Rahu Kaalam. If a day is missed, continue the next morning and add one extra day at the end of your 21-day cycle.';
+        let reply = 'Perform your feeding cleanly after sunrise bath, avoiding Rahu Kaalam, while chanting your consecrated mantra 108 times.';
         const q = question.toLowerCase();
-        if (q.includes('girlfriend') || q.includes('gf') || q.includes('relationship') || q.includes('love') || q.includes('breakup')) {
-          reply = 'In Jyotish, Venus (Shukra) and Moon (Chandra) govern emotional bonding and trust. Offering sweet green fodder to white cows on Fridays and chanting "Om Shum Shukraya Namah" 108 times softens misunderstandings.';
-        } else if (q.includes('guna') || q.includes('kundli') || q.includes('marriage') || q.includes('manglik')) {
-          reply = 'In classical Ashtakoota Milan, 18+ out of 36 Gunas is considered compatible, alongside checking Nadi, Bhakoot, and Mangal/Kuja Dosha in both Rashi and Navamsa charts.';
+        if (q.includes('nitya') || q.includes('shwana') || q.includes('kalashtami') || q.includes('bhairav') || q.includes('dog') || q.includes('shani')) {
+          reply = 'Nitya Shwana Seva (daily dog feeding) and Kalashtami Bhairava worship pacify Shani, Rahu-Ketu, and Nazar. Light a mustard/sesame oil lamp, chant "Om Kalabhairavaya Namah" 108 times, and feed warm rotis or sweet biscuits with clean water to stray dogs.';
+        } else if (q.includes('girlfriend') || q.includes('gf') || q.includes('relationship') || q.includes('love') || q.includes('breakup')) {
+          reply = 'In Jyotish, Venus (Shukra) and Moon (Chandra) govern emotional bonding while Rahu-Ketu can cause sudden misunderstandings. Select the Girlfriend & Relationship Compatibility Check + Remedy (₹299) to enter both birth details.';
+        } else if (q.includes('guna') || q.includes('kundli') || q.includes('marriage') || q.includes('vivah')) {
+          reply = 'In classical Ashtakoota Milan, 18+ out of 36 Gunas is considered compatible, alongside checking Mangal Dosha and 7th-house strength. Choose any Marriage Kundli package to submit both partners’ birth details.';
         } else if (q.includes('crow') || q.includes('pitri')) {
-          reply = 'Offer cooked rice mixed with black sesame seeds to crows before noon facing South for ancestral peace (Pitri Shanti).';
-        } else if (q.includes('dog') || q.includes('shani')) {
-          reply = 'Feed mustard-oil brushed chapati to black stray dogs on Saturdays after sunset or early morning to pacify Shani and Bhairava.';
+          reply = 'Offer cooked rice mixed with black sesame seeds to crows before noon while chanting the Pitri mantra.';
         }
         box.innerHTML += `<div class="p-2.5 rounded-xl bg-amber-50/80 border border-amber-200/50 text-amber-950"><strong>Vedic Guide:</strong> ${reply}</div>`;
         box.scrollTop = box.scrollHeight;
@@ -1430,6 +1399,7 @@
       document.getElementById('kitModal').classList.remove('hidden');
       document.getElementById('kitModal').classList.add('flex');
     }
+
     function closeKitModal() {
       document.getElementById('kitModal').classList.add('hidden');
       document.getElementById('kitModal').classList.remove('flex');
@@ -1442,7 +1412,7 @@
         resDiv.innerHTML = '<span class="text-rose-600">Please enter a valid email address.</span>';
         return;
       }
-      resDiv.innerHTML = `<div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900">Consecrated Sankalp / Compatibility record located for <strong>${email}</strong>. You may download your scroll or listen to the 432 Hz soundscape directly on this page.</div>`;
+      resDiv.innerHTML = `<div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900">If an order exists for <strong>${email}</strong>, your Sankalp Scroll and 5-Page PDF Guide have been queued for re-delivery to your inbox.</div>`;
     }
 
     function quickDonate(type, amount) {
@@ -1456,9 +1426,9 @@
           ? `Anna Dāna Sacred Food Offering (₹${cleanAmount.toLocaleString('en-IN')})`
           : `Vidya Dāna Education Offering (₹${cleanAmount.toLocaleString('en-IN')})`,
         basePriceINR: cleanAmount,
-        planet: isAnna ? 'Surya, Chandra, Shani & Pitri Blessings' : 'Mercury (Budha) & Maa Saraswati',
-        animal: isAnna ? 'Sacred Anna Dāna & Sunrise Creature Feeding' : 'Student Education Seva & Sunrise Grain Feeding',
-        offering: isAnna ? 'Sattvic meals, grains & clean water at sunrise' : 'Notebooks, books, study kits & sunrise grain feeding',
+        planet: isAnna ? 'Surya, Chandra, Shani & Pitri Blessings' : 'Mercury (Budha) & Maa Saraswati Grace',
+        animal: isAnna ? 'Sacred Anna Dāna & Sunrise Creature Feeding' : 'Student Education & Study Kit Seva',
+        offering: isAnna ? 'Sattvic meals, grains & clean water at sunrise' : 'Notebooks, books & study support for students',
         mantra: isAnna ? 'ॐ अन्नपूर्णायै नमः (Om Annapoornayai Namah)' : 'ॐ ऐं सरस्वत्यै नमः (Om Aim Saraswatyai Namah)'
       };
       vidyaDonationAmount = 0;
@@ -1564,7 +1534,7 @@
     }
 
     async function submitOrder() {
-      const fullName = document.getElementById('orderFullName').value.trim() || 'Devotee';
+      const fullName = document.getElementById('orderFullName').value.trim() || 'Devotee Seeker';
       const email = document.getElementById('orderEmail').value.trim();
       const phone = document.getElementById('orderPhone').value.trim();
       const gotra = document.getElementById('orderGotra').value.trim() || 'Kashyapa';
@@ -1572,6 +1542,7 @@
       const kundliDetails = getKundliSummaryString();
 
       if (!email) {
+        alert('Please enter your email address to receive your Sankalp Scroll and guide.');
         document.getElementById('orderEmail').focus();
         return;
       }
@@ -1588,13 +1559,12 @@
 
       const totalDonationINR = vidyaDonationAmount + annaDonationAmount;
       const totalINR = (activePackage ? (activePackage.basePriceINR || 0) : 0) + totalDonationINR;
-
       const selectedPkg = activePackage && activePackage.mantra
         ? activePackage
         : {
             title: activePackage ? activePackage.title : 'Vidya Dāna & Anna Dāna Seva',
             planet: 'Universal Planetary & Ancestral Harmony',
-            animal: 'Cows, Birds, Anna Dāna & Student Education Seva',
+            animal: 'Cows, Dogs, Birds, Anna Dāna & Student Education Seva',
             offering: 'Sattvic meals, study kits & sunrise grain feeding',
             mantra: 'ॐ सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः',
             homePooja: [
@@ -1605,7 +1575,7 @@
           };
 
       if (!cashfree) {
-        alert('Payment gateway is still loading. Please check your internet connection and try again.');
+        alert('Payment gateway is still loading. Please check your internet connection and refresh.');
         return;
       }
 
@@ -1628,14 +1598,12 @@
         });
 
         const orderData = await orderRes.json();
-
         if (!orderRes.ok || !orderData.payment_session_id) {
-          alert('Unable to initialize payment: ' + (orderData.error || 'Please verify Cashfree API keys in Vercel.'));
+          alert('Unable to initialize payment: ' + (orderData.error || 'Please verify server settings.'));
           return;
         }
 
         const orderId = orderData.order_id;
-
         cashfree.checkout({
           paymentSessionId: orderData.payment_session_id,
           redirectTarget: '_modal'
@@ -1644,7 +1612,6 @@
             alert('Payment failed or cancelled: ' + result.error.message);
             return;
           }
-
           if (result.paymentDetails) {
             try {
               await fetch('/api/send-email', {
@@ -1679,7 +1646,6 @@
               refEl.innerText = `Sankalp ID: ${orderId}`;
               refEl.classList.remove('hidden');
             }
-
             closeCheckoutModal();
             document.getElementById('confirmationModal').classList.remove('hidden');
             document.getElementById('confirmationModal').classList.add('flex');
@@ -1705,12 +1671,13 @@
       const gotra = document.getElementById('orderGotra').value.trim() || 'Kashyapa (Universal)';
       const rashi = document.getElementById('orderRashi').value.trim() || 'Universal';
       const pkgTitle = activePackage ? activePackage.title : 'Pancha Mahayajna Seva';
-      const planet = (activePackage && activePackage.planet) ? activePackage.planet : 'Universal Planetary Harmony';
-      const animal = (activePackage && activePackage.animal) ? activePackage.animal : 'Cows, Dogs, Crows & Wild Birds';
-      const offering = (activePackage && activePackage.offering) ? activePackage.offering : 'Sattvic grains, jaggery & clean water at sunrise';
+      const planet = (activePackage && activePackage.planet) ? activePackage.planet : 'Planetary & Ancestral Harmony';
+      const animal = (activePackage && activePackage.animal) ? activePackage.animal : 'Sacred Cows, Dogs & Birds';
+      const offering = (activePackage && activePackage.offering) ? activePackage.offering : 'Sunrise Sattvic Grain & Fodder Seva';
       const mantra = (activePackage && activePackage.mantra) ? activePackage.mantra : 'ॐ सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः';
-      const refText = document.getElementById('confirmedPaymentRef')?.innerText || `Sankalp ID: VS_${Date.now()}`;
+      const refText = document.getElementById('confirmedPaymentRef')?.innerText || 'Sankalp Consecrated';
       const todayStr = new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'long', year: 'numeric' });
+
       const p1n = document.getElementById('p1Name')?.value.trim();
       const p2n = document.getElementById('p2Name')?.value.trim();
       const displayConsecratedName = (activePackage && activePackage.requiresCoupleBirth && p1n && p2n)
@@ -1754,7 +1721,6 @@
       goldGrad.addColorStop(0, '#9C5A1E');
       goldGrad.addColorStop(0.5, '#D4A359');
       goldGrad.addColorStop(1, '#8C4E16');
-
       ctx.strokeStyle = goldGrad;
       ctx.lineWidth = 8;
       ctx.strokeRect(24, 24, 1152, 852);
@@ -1764,7 +1730,7 @@
       ctx.textAlign = 'center';
       ctx.fillStyle = '#6B1D1D';
       ctx.font = 'bold 18px Georgia, serif';
-      ctx.fillText('॥ श्री गणेशाय नमः  •  शुभमस्तु  •  हरिः ॐ तत् सत् ॥', 600, 88);
+      ctx.fillText('॥ श्री गणेशाय नमः • शुभमस्तु • हरिः ॐ तत् सत् ॥', 600, 88);
 
       ctx.fillStyle = '#241E1A';
       ctx.font = 'bold 42px Georgia, serif';
@@ -1776,7 +1742,7 @@
 
       ctx.fillStyle = '#5A4E44';
       ctx.font = 'italic 20px Georgia, serif';
-      ctx.fillText('This sacred certificate affirms that a personalized sunrise Sankalp is consecrated for', 600, 218);
+      ctx.fillText('This sacred certificate affirms that a personalized Sankalp has been consecrated for', 600, 224);
 
       ctx.fillStyle = '#6B1D1D';
       ctx.font = 'bold italic 40px Georgia, serif';
@@ -1786,7 +1752,7 @@
       ctx.fillRect(280, 296, 640, 36);
       ctx.fillStyle = '#4A1818';
       ctx.font = 'bold 17px sans-serif';
-      ctx.fillText(`Gotra: ${gotra}    •    Rashi: ${rashi}`, 600, 320);
+      ctx.fillText(`Gotra: ${gotra}   •   Rashi: ${rashi}`, 600, 320);
 
       ctx.fillStyle = 'rgba(255, 253, 249, 0.88)';
       ctx.strokeStyle = '#D4A373';
@@ -1813,8 +1779,8 @@
       ctx.font = 'bold 15px sans-serif';
       ctx.fillText(
         danaList.length > 0
-          ? `✦ Mahadāna Included: ${danaList.join('  |  ')} ✦`
-          : '✦ Consecrated with 432 Hz Vedic Resonance & Sunrise Prayers ✦',
+          ? `Mahadāna Included: ${danaList.join('  |  ')}`
+          : 'Consecrated with 432 Hz Vedic Resonance & Sunrise Prayers',
         600,
         482
       );
@@ -1850,7 +1816,6 @@
       sealGrad.addColorStop(0, '#F3D08A');
       sealGrad.addColorStop(0.6, '#C4833B');
       sealGrad.addColorStop(1, '#7A3E0E');
-
       ctx.fillStyle = sealGrad;
       ctx.beginPath();
       ctx.arc(0, 0, 70, 0, Math.PI * 2);
@@ -1886,17 +1851,17 @@
       const gotra = document.getElementById('orderGotra').value.trim() || 'Kashyapa (Universal)';
       const rashi = document.getElementById('orderRashi').value.trim() || 'Universal';
       const pkgTitle = activePackage ? activePackage.title : 'Pancha Mahayajna Seva';
-      const planet = (activePackage && activePackage.planet) ? activePackage.planet : 'Universal Planetary & Ancestral Harmony';
-      const animal = (activePackage && activePackage.animal) ? activePackage.animal : 'Cows, Dogs, Crows & Wild Birds';
-      const offering = (activePackage && activePackage.offering) ? activePackage.offering : 'Sattvic grains, jaggery & clean water at sunrise';
+      const planet = (activePackage && activePackage.planet) ? activePackage.planet : 'Planetary & Ancestral Harmony';
+      const animal = (activePackage && activePackage.animal) ? activePackage.animal : 'Sacred Cows, Dogs & Birds';
+      const offering = (activePackage && activePackage.offering) ? activePackage.offering : 'Sunrise Sattvic Grain & Fodder Seva';
       const mantra = (activePackage && activePackage.mantra) ? activePackage.mantra : 'ॐ सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः';
-      const refText = document.getElementById('confirmedPaymentRef')?.innerText || `Sankalp ID: VS_${Date.now()}`;
+      const refText = document.getElementById('confirmedPaymentRef')?.innerText || 'Sankalp Consecrated';
       const todayStr = new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'long', year: 'numeric' });
       const kundliDetails = getKundliSummaryString();
       const poojaSteps = (activePackage && activePackage.homePooja) ? activePackage.homePooja : [
         'Take a morning bath and light a pure ghee or sesame oil diya facing East or North.',
         'Keep a small copper or brass bowl of clean water beside the lamp while chanting your mantra 108 times.',
-        'Offer a pinch of jaggery, soaked grains, or a small portion of your first meal to birds or animals near your home.',
+        'Offer a pinch of jaggery, soaked grains, or a small portion of your first meal to cows, dogs, or birds.',
         'Pour the energized water at the root of a Tulsi plant or clean tree.'
       ];
 
@@ -1905,70 +1870,73 @@
         <!DOCTYPE html>
         <html>
         <head>
-          <title>Vedic Shanti - 5-Page Seva & Compatibility Guide</title>
+          <title>Vedic Shanti 5-Page Seva & Compatibility Guide</title>
           <style>
             body { font-family: Georgia, serif; color: #2D2723; background: #FAF6EE; margin: 0; padding: 0; }
             .page { page-break-after: always; padding: 48px; min-height: 90vh; box-sizing: border-box; border: 6px double #B87333; margin: 16px; background: #FFFDF9; }
             .page:last-child { page-break-after: auto; }
             h1, h2 { color: #B87333; text-align: center; }
             .meta { text-align: center; font-size: 14px; color: #555; margin-bottom: 24px; }
-            .box { background: #FAF6EE; border: 1px solid #D4A373; border-radius: 10px; padding: 18px; margin: 16px 0; line-height: 1.7; }
-            .mantra-highlight { background: #FEF6E6; border-left: 5px solid #B87333; padding: 16px; margin: 18px 0; text-align: center; font-size: 17px; font-weight: bold; color: #5C3A18; }
+            .box { background: #FAF6EE; border: 1px solid #D4A373; border-radius: 10px; padding: 20px; margin: 18px 0; }
+            .mantra-highlight { background: #FEF6E6; border-left: 5px solid #B87333; padding: 16px; font-size: 18px; font-weight: bold; text-align: center; margin: 20px 0; }
             table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 13px; }
             th, td { border: 1px solid #D4A373; padding: 10px; text-align: left; }
             th { background: #FAF6EE; color: #5C3A18; }
             .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; margin-top: 20px; }
-            .day { border: 1px solid #B87333; padding: 14px 6px; text-align: center; font-size: 12px; border-radius: 6px; }
+            .day { border: 1px solid #B87333; padding: 14px 6px; text-align: center; border-radius: 6px; font-size: 12px; }
           </style>
         </head>
         <body>
           <div class="page">
             <h1>VEDIC SHANTI</h1>
-            <h2>Official Sankalp Certificate & 5-Page Sadhana Guide</h2>
+            <h2>Official Sankalp Certificate &amp; 5-Page Sadhana Guide</h2>
             <p class="meta">Grounded in <em>Brihat Parashara Hora Shastra</em> • ${todayStr}</p>
             <div class="box">
               <p><strong>Consecrated Seeker:</strong> ${name}</p>
-              <p><strong>Gotra:</strong> ${gotra} &nbsp;|&nbsp; <strong>Rashi:</strong> ${rashi}</p>
+              <p><strong>Gotra:</strong> ${gotra} &nbsp;•&nbsp; <strong>Rashi:</strong> ${rashi}</p>
               <p><strong>Reference:</strong> ${refText}</p>
               <p><strong>Selected Offering:</strong> ${pkgTitle}</p>
               ${kundliDetails ? `<p><strong>Couple Details:</strong> ${kundliDetails}</p>` : ''}
               ${vidyaDonationAmount > 0 ? `<p><strong>Vidya Dāna Add-On:</strong> ₹${vidyaDonationAmount.toLocaleString('en-IN')}</p>` : ''}
               ${annaDonationAmount > 0 ? `<p><strong>Anna Dāna Add-On:</strong> ₹${annaDonationAmount.toLocaleString('en-IN')}</p>` : ''}
               <p><strong>Astrological Focus:</strong> ${planet}</p>
-              <p><strong>Details:</strong> ${animal} — ${offering}</p>
+              <p><strong>Details:</strong> ${animal} - ${offering}</p>
             </div>
             <div class="mantra-highlight">
-              <div style="font-size:11px; letter-spacing:1.5px; color:#9C5A1E; font-family:sans-serif; margin-bottom:6px;">CONSECRATED SANKALP MANTRA</div>
+              <div style="font-size:11px; letter-spacing:1.5px; color:#9C5A1E; font-family:sans-serif; margin-bottom:6px;">CONSECRATED MANTRA</div>
               ${mantra}
             </div>
-            <p style="text-align:center; margin-top:30px; font-size:13px; color:#666;">Official Morning Seva Proofs: @vedicshanti_official</p>
+            <p style="text-align:center; margin-top: 30px; font-size:13px; color:#666;">Daily Sunrise Seva Proofs: @vedicshanti_official • vedic-shanti-lovat.vercel.app</p>
           </div>
+
           <div class="page">
-            <h2>Page 2: Pancha Mahayajna & Planetary Animal Seva</h2>
-            <p>In classical Jyotish, feeding creatures aligned with specific Grahas pacifies karmic afflictions without friction:</p>
+            <h2>Page 2: Pancha Mahayajna &amp; Planetary Animal Seva</h2>
+            <p>In classical Jyotish, feeding creatures aligned with specific Grahas and deities pacifies karmic friction through compassionate action (<em>Bhuta Yajna</em>):</p>
             <table>
-              <tr><th>Planet (Graha)</th><th>Sacred Animal</th><th>Prescribed Morning Offering</th></tr>
-              <tr><td>Sun (Surya)</td><td>Wild Birds & Cows</td><td>Wheat grains & jaggery before 8:00 AM</td></tr>
-              <tr><td>Moon (Chandra)</td><td>Cows & Water Fish</td><td>Rice-milk dough balls on Mondays</td></tr>
-              <tr><td>Mars (Mangal)</td><td>Monkeys & Stray Dogs</td><td>Roasted chana & organic jaggery on Tuesdays</td></tr>
-              <tr><td>Mercury (Budha)</td><td>Green Parrots & Birds</td><td>Soaked green moong & Vidya Dāna on Wednesdays</td></tr>
-              <tr><td>Jupiter (Guru)</td><td>Desi Indian Cows</td><td>Soaked yellow chana dal & turmeric roti on Thursdays</td></tr>
-              <tr><td>Venus (Shukra)</td><td>White Cows & Doves</td><td>Sweetened green fodder & millets on Fridays</td></tr>
-              <tr><td>Saturn (Shani)</td><td>Black Dogs & Crows</td><td>Mustard-oil brushed roti & black sesame on Saturdays</td></tr>
-              <tr><td>Rahu & Ketu</td><td>Crows, Fish & Ants</td><td>Flour-sugar pellets (Kasari) & sesame rice</td></tr>
+              <tr><th>Planet / Deity</th><th>Sacred Animal</th><th>Prescribed Morning Offering</th></tr>
+              <tr><td>Nitya Bhairava &amp; Shani</td><td>Stray Dogs (Shwana Seva)</td><td>Daily roti, sweet biscuits, mustard-oil offering &amp; clean water</td></tr>
+              <tr><td>Sun (Surya)</td><td>Wild Birds &amp; Cows</td><td>Wheat grains &amp; jaggery water</td></tr>
+              <tr><td>Moon (Chandra)</td><td>Cows &amp; Water Fish</td><td>Rice-milk dough &amp; clean water</td></tr>
+              <tr><td>Mars (Mangal)</td><td>Monkeys &amp; Stray Dogs</td><td>Roasted chana &amp; organic jaggery</td></tr>
+              <tr><td>Mercury (Budha)</td><td>Green Parrots &amp; Birds</td><td>Soaked green moong dal</td></tr>
+              <tr><td>Jupiter (Guru)</td><td>Desi Indian Cows</td><td>Soaked yellow chana dal &amp; turmeric roti</td></tr>
+              <tr><td>Venus (Shukra)</td><td>White Cows &amp; Doves</td><td>Sweetened green fodder &amp; white millets</td></tr>
+              <tr><td>Rahu &amp; Ketu</td><td>Crows, Fish &amp; Ants</td><td>Flour-sugar pellets (Kasari) &amp; sesame rice</td></tr>
             </table>
           </div>
+
           <div class="page">
-            <h2>Page 3: Your Consecrated Mantra & 108 Japa Protocol</h2>
+            <h2>Page 3: Your Consecrated Mantra &amp; 108 Japa Protocol</h2>
             <div class="mantra-highlight">
               ${mantra}
             </div>
             <div class="box">
-              <p><strong>1. Best Time:</strong> Brahma Muhurta or within 90 minutes after sunrise, strictly avoiding daily Rahu Kaalam.</p>
-              <p><strong>2. Posture & Breath:</strong> Sit facing East or North on a clean cotton or wool mat. Take 5 slow breaths before beginning.</p>
-              <p><strong>3. 108 Repetitions:</strong> Chant 108 times using your Rudraksha/Tulasi mala or the on-site 108 Japa Counter while listening to the 432 Hz drone.</p>
+              <p><strong>1. Best Time:</strong> Brahma Muhurta or within 90 minutes after sunrise (avoiding Rahu Kaalam).</p>
+              <p><strong>2. Posture &amp; Breath:</strong> Sit facing East or North on a clean cotton or wool mat. Take 5 slow, deep breaths before starting.</p>
+              <p><strong>3. 108 Repetitions:</strong> Chant 108 times using your Rudraksha or Tulsi mala, or tap the digital 108 Japa Mala alongside the 432 Hz Tanpura drone on Vedic Shanti.</p>
             </div>
           </div>
+
           <div class="page">
             <h2>Page 4: Home Altar Remedy Pooja Steps</h2>
             <div class="box">
@@ -1976,15 +1944,16 @@
                 ${poojaSteps.map(step => `<li>${step}</li>`).join('')}
               </ol>
             </div>
-            <p style="font-size:13px; color:#555;"><em>Note: If a day is missed due to travel or illness, resume the following sunrise and add one extra day at the end of your 21-day cycle.</em></p>
+            <p style="font-size: 13px; color: #555;"><em>Note: If a day is missed due to travel, simply resume the next morning with calm devotion.</em></p>
           </div>
+
           <div class="page">
             <h2>Page 5: 21-Day Sunrise Seva Tracker</h2>
             <p>Mark each day after completing your morning mantra and animal feeding:</p>
             <div class="grid">
               ${Array.from({ length: 21 }, (_, i) => `<div class="day">Day ${i + 1}<br><br>[ &nbsp; ]</div>`).join('')}
             </div>
-            <p style="text-align:center; margin-top:40px; font-size:13px; color:#B87333;"><strong>Vedic Shanti • May Peace Prevail Across All Beings</strong></p>
+            <p style="text-align:center; margin-top: 40px; font-size:13px; color:#B87333;">May peace, protection, and harmony bless you and all beings. — Vedic Shanti</p>
           </div>
           <script>window.onload = function() { window.print(); };<\/script>
         </body>
