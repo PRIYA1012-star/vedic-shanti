@@ -120,22 +120,22 @@
 
       <!-- Main Navigation & Brand Dock -->
       <div class="py-2.5 sm:py-3.5 flex items-center justify-between gap-2">
-        <div class="flex items-center gap-2.5 min-w-0">
-          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-amber-700 to-amber-500 text-white flex items-center justify-center font-serif text-lg sm:text-xl font-bold shadow-sm shrink-0">
+        <div class="flex items-center gap-2 sm:gap-2.5 flex-1 min-w-0">
+          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-amber-700 to-amber-500 text-white flex items-center justify-center font-serif text-base sm:text-xl font-bold shadow-sm shrink-0">
             ॐ
           </div>
           <div class="min-w-0">
             <div class="flex items-center gap-1.5 sm:gap-2">
-              <h1 class="font-cinzel text-base sm:text-xl font-bold tracking-wide text-stone-900 truncate">VEDIC SHANTI</h1>
-              <span class="hidden xs:inline-block text-[10px] px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 font-semibold">Jyotish &amp; Seva</span>
+              <h1 class="font-cinzel text-sm sm:text-xl font-bold tracking-wide text-stone-900 truncate">VEDIC SHANTI</h1>
+              <span class="hidden sm:inline-block text-[10px] px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 font-semibold shrink-0">Jyotish &amp; Seva</span>
             </div>
-            <p class="text-[10px] sm:text-[11px] text-stone-500 tracking-wide truncate">Classical Remedial Upayas &amp; Sacred Animal Seva</p>
+            <p class="hidden sm:block text-[11px] text-stone-500 tracking-wide truncate">Classical Remedial Upayas &amp; Sacred Animal Seva</p>
           </div>
         </div>
 
         <!-- Controls: Language, Currency, Desktop Tools & My Kit -->
-        <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
-          <select id="languageSelector" aria-label="Select Language" onchange="changeLanguage(this.value)" class="text-xs px-2 py-1.5 rounded-xl border border-stone-200 bg-white/90 text-stone-700 font-medium focus:outline-none focus:border-amber-500">
+        <div class="flex items-center gap-1 sm:gap-2.5 shrink-0">
+          <select id="languageSelector" aria-label="Select Language" onchange="changeLanguage(this.value)" class="text-[11px] sm:text-xs px-1.5 sm:px-2 py-1.5 rounded-xl border border-stone-200 bg-white/90 text-stone-700 font-medium focus:outline-none focus:border-amber-500 max-w-[74px] sm:max-w-none">
             <option value="en">EN</option>
             <option value="hi">हिन्दी</option>
             <option value="kn">ಕನ್ನಡ</option>
@@ -153,7 +153,7 @@
             <option value="pt">Português</option>
           </select>
 
-          <select id="currencySelector" aria-label="Select Currency" onchange="changeCurrency(this.value)" class="text-xs px-2 py-1.5 rounded-xl border border-stone-200 bg-white/90 text-stone-700 font-medium focus:outline-none focus:border-amber-500">
+          <select id="currencySelector" aria-label="Select Currency" onchange="changeCurrency(this.value)" class="text-[11px] sm:text-xs px-1.5 sm:px-2 py-1.5 rounded-xl border border-stone-200 bg-white/90 text-stone-700 font-medium focus:outline-none focus:border-amber-500 max-w-[72px] sm:max-w-none">
             <option value="INR">₹ INR</option>
             <option value="USD">$ USD</option>
             <option value="EUR">€ EUR</option>
@@ -171,8 +171,8 @@
             <span>Jyotish Guide</span>
           </button>
 
-          <button onclick="openKitRetrievalModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-xs font-medium transition shadow-sm">
-            <i data-lucide="download-cloud" class="w-3.5 h-3.5"></i>
+          <button onclick="openKitRetrievalModal()" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-[11px] sm:text-xs font-medium transition shadow-sm whitespace-nowrap">
+            <i data-lucide="download-cloud" class="w-3.5 h-3.5 shrink-0"></i>
             <span>My Kit</span>
           </button>
         </div>
@@ -1018,6 +1018,162 @@
         offeringLabel: "ಮೊತ್ತ",
         animalLabel: "ವಿವರ:",
         prescribedLabel: "ಒಳಗೊಂಡಿದೆ:"
+      },
+      ta: {
+        heroBadge: "நித்ய ஸ்வான சேவை, காலஷ்டமி பரிகாரம், காதல் பொருத்தம் & திருமண ஜாதகம்",
+        heroTitle: 'உறவு தெளிவு, <span class="text-rose-800">திருமண ஜாதகம்</span> &amp; <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">புனித சேவை</span>',
+        heroSubtitle: "<em>பிருஹத் பராசர ஹோரா சாஸ்திர</em> அடிப்படையில். தினசரி நாய் சேவை, காலஷ்டமி வழிபாடு மற்றும் ஜாதகப் பொருத்தத்தை நிறைவேற்றுங்கள்.",
+        vidyaTitle: "வித்யா தானம் — கல்வி உதவி",
+        vidyaDesc: "புதன் அருளும் சரஸ்வதி கடாட்சமும் கிடைக்க மாணவர்களின் புத்தகங்கள் மற்றும் கல்விக்கு உங்கள் விருப்பப்படி தானம் செய்யுங்கள்.",
+        annaTitle: "அன்ன தானம் — புனித உணவு சேவை",
+        annaDesc: "அன்ன தானம் சிறந்த அறமாகும். உங்கள் விருப்பப்படி தானம் செய்து சங்கல்பச் சான்றிதழைப் பெறுங்கள்.",
+        consecrateBtn: "பார்க்க / சங்கல்பம்",
+        offeringLabel: "தொகை",
+        animalLabel: "கவனம்:",
+        prescribedLabel: "உள்ளடக்கம்:"
+      },
+      te: {
+        heroBadge: "నిత్య శ్వాన సేవ, కాలాష్టమి పరిహారాలు, ప్రేమ పొంతన & వివాహ కుండలి",
+        heroTitle: 'సంబంధ స్పష్టత, <span class="text-rose-800">వివాహ కుండలి</span> &amp; <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">పవిత్ర సేవ</span>',
+        heroSubtitle: "<em>బృహత్ పరాశర హోరా శాస్త్ర</em> ఆధారంగా. నిత్య శ్వాన &amp; కాలాష్టమి సేవ, ప్రేమ పొంతన మరియు 36 గుణాల కుండలి పొందండి.",
+        vidyaTitle: "విద్యా దానం — విద్యా సహాయం",
+        vidyaDesc: "బుధ గ్రహ శాంతి మరియు సరస్వతి అనుగ్రహం కోసం విద్యార్థుల పుస్తకాలు, చదువుకు మీ ఇష్టానుసారం దానం చేయండి.",
+        annaTitle: "అన్న దానం — పవిత్ర ఆహార సేవ",
+        annaDesc: "అన్న దానం శ్రేష్ఠమైన దానం. మీ ఇష్టానుసారం దానం చేసి సంకల్ప పత్రాన్ని పొందండి.",
+        consecrateBtn: "చూడండి / సంకల్పం",
+        offeringLabel: "మొత్తం",
+        animalLabel: "దృష్టి:",
+        prescribedLabel: "ఉన్నవి:"
+      },
+      bn: {
+        heroBadge: "নিত্য শ্বান সেবা, কালাষ্টমী উপায়, সম্পর্ক সামঞ্জস্য ও বিবাহ কুণ্ডলী",
+        heroTitle: 'সম্পর্কের স্পষ্টতা, <span class="text-rose-800">বিবাহ কুণ্ডলী</span> ও <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">পবিত্র সেবা</span>',
+        heroSubtitle: "<em>বৃহৎ পরাশর হোরা শাস্ত্র</em> অনুসারে। নিত্য শ্বান ও কালাষ্টমী সেবা, সম্পর্ক সামঞ্জস্য এবং ৩৬ গুণ মিলন গ্রহণ করুন।",
+        vidyaTitle: "বিদ্যা দান — শিক্ষা সহায়তা",
+        vidyaDesc: "বুধ ও মা সরস্বতীর কৃপায় শিক্ষার্থীদের বই ও শিক্ষার জন্য আপনার ইচ্ছামতো দান করুন।",
+        annaTitle: "অন্ন দান — পবিত্র খাদ্য সেবা",
+        annaDesc: "অন্ন দান শ্রেষ্ঠ দান। আপনার ইচ্ছামতো দান করে সংকল্প পত্র সংগ্রহ করুন।",
+        consecrateBtn: "যাচাই / সংকল্প",
+        offeringLabel: "পরিমাণ",
+        animalLabel: "মূল বিষয়:",
+        prescribedLabel: "যা আছে:"
+      },
+      ml: {
+        heroBadge: "നിത്യ ശ്വാന സേവ, കാലാഷ്ടമി പരിഹാരം, പ്രണയ പൊരുത്തം & വിവാഹ ജാതകം",
+        heroTitle: 'ബന്ധത്തിന്റെ വ്യക്തത, <span class="text-rose-800">വിവാഹ ജാതകം</span> &amp; <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">പവിത്ര സേവ</span>',
+        heroSubtitle: "<em>ബൃഹത് പരാശര ഹോരാ ശാസ്ത്ര</em> അടിസ്ഥാനമാക്കി. നിത്യ ശ്വാന-കാലാഷ്ടമി സേവയും ജാതക പൊരുത്തവും സ്വീകരിക്കൂ.",
+        vidyaTitle: "വിദ്യാ ദാനം — വിദ്യാഭ്യാസ സഹായം",
+        vidyaDesc: "ബുധനും സരസ്വതി ദേവിയുടെയും അനുഗ്രഹത്തിനായി വിദ്യാർത്ഥികളുടെ പഠനത്തിനായി ഇഷ്ടാനുസരണം ദാനം ചെയ്യുക.",
+        annaTitle: "അന്ന ദാനം — പുണ്യ ഭക്ഷണ സേവ",
+        annaDesc: "അന്ന ദാനം ശ്രേഷ്ഠമായ ദാനമാണ്. ഇഷ്ടാനുസരണം ദാനം ചെയ്ത് സങ്കല്പ സർട്ടിഫിക്കറ്റ് നേടൂ.",
+        consecrateBtn: "പരിശോധിക്കുക / സങ്കല്പം",
+        offeringLabel: "തുക",
+        animalLabel: "ശ്രദ്ധ:",
+        prescribedLabel: "ഉൾപ്പെടുന്നത്:"
+      },
+      gu: {
+        heroBadge: "નિત્ય શ્વાન સેવા, કાલાષ્ટમી ઉપાય, સંબંધ સુસંગતતા અને વિવાહ કુંડળી",
+        heroTitle: 'સંબંધની સ્પષ્ટતા, <span class="text-rose-800">વિવાહ કુંડળી</span> અને <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">પવિત્ર સેવા</span>',
+        heroSubtitle: "<em>બૃહત્ પરાશર હોરા શાસ્ત્ર</em> પર આધારિત. નિત્ય શ્વાન અને કાલાષ્ટમી સેવા, સંબંધ સુસંગતતા અને ૩૬ ગુણ મિલન મેળવો.",
+        vidyaTitle: "વિદ્યા દાન — શિક્ષણ સહાય",
+        vidyaDesc: "બુધ અને મા સરસ્વતીની કૃપા માટે વિદ્યાર્થીઓના પુસ્તકો અને શિક્ષણ માટે તમારી ઈચ્છા મુજબ દાન કરો.",
+        annaTitle: "અન્ન દાન — પવિત્ર ભોજન સેવા",
+        annaDesc: "અન્ન દાન શ્રેષ્ઠ દાન છે. તમારી ઈચ્છા મુજબ દાન કરી સંકલ્પ પત્ર મેળવો.",
+        consecrateBtn: "તપાસો / સંકલ્પ",
+        offeringLabel: "રકમ",
+        animalLabel: "ધ્યાન:",
+        prescribedLabel: "સામેલ:"
+      },
+      mr: {
+        heroBadge: "नित्य श्वान सेवा, कालाष्टमी उपाय, नाते सुसंगतता व विवाह कुंडली",
+        heroTitle: 'नात्यातील स्पष्टता, <span class="text-rose-800">विवाह कुंडली</span> आणि <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">पवित्र सेवा</span>',
+        heroSubtitle: "<em>बृहत् पाराशर होरा शास्त्र</em> वर आधारित. नित्य श्वान व कालाष्टमी सेवा, नाते सुसंगतता आणि ३६ गुण मिलन घ्या.",
+        vidyaTitle: "विद्या दान — शिक्षण मदत",
+        vidyaDesc: "बुध आणि सरस्वती कृपेसाठी विद्यार्थ्यांच्या पुस्तकांसाठी व शिक्षणासाठी इच्छेनुसार दान करा.",
+        annaTitle: "अन्न दान — पवित्र अन्न सेवा",
+        annaDesc: "अन्न दान सर्वश्रेष्ठ दान आहे. इच्छेनुसार दान करून संकल्प पत्र मिळवा.",
+        consecrateBtn: "तपासा / संकल्प",
+        offeringLabel: "रक्कम",
+        animalLabel: "लक्ष:",
+        prescribedLabel: "समाविष्ट:"
+      },
+      pa: {
+        heroBadge: "ਨਿੱਤ ਸ਼ਵਾਨ ਸੇਵਾ, ਕਾਲਾਸ਼ਟਮੀ ਉਪਾਅ, ਰਿਸ਼ਤਾ ਮੇਲ ਅਤੇ ਵਿਆਹ ਕੁੰਡਲੀ",
+        heroTitle: 'ਰਿਸ਼ਤੇ ਦੀ ਸਪੱਸ਼ਟਤਾ, <span class="text-rose-800">ਵਿਆਹ ਕੁੰਡਲੀ</span> ਅਤੇ <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">ਪਵਿੱਤਰ ਸੇਵਾ</span>',
+        heroSubtitle: "<em>ਬ੍ਰਿਹਤ ਪਰਾਸ਼ਰ ਹੋਰਾ ਸ਼ਾਸਤਰ</em> ਅਨੁਸਾਰ। ਨਿੱਤ ਸ਼ਵਾਨ ਅਤੇ ਕਾਲਾਸ਼ਟਮੀ ਸੇਵਾ, ਰਿਸ਼ਤਾ ਮੇਲ ਅਤੇ ੩੬ ਗੁਣ ਮਿਲਾਨ ਲਵੋ।",
+        vidyaTitle: "ਵਿੱਦਿਆ ਦਾਨ — ਸਿੱਖਿਆ ਸਹਾਇਤਾ",
+        vidyaDesc: "ਬੁੱਧ ਅਤੇ ਸਰਸਵਤੀ ਕਿਰਪਾ ਲਈ ਵਿਦਿਆਰਥੀਆਂ ਦੀਆਂ ਕਿਤਾਬਾਂ ਅਤੇ ਪੜ੍ਹਾਈ ਲਈ ਆਪਣੀ ਮਰਜ਼ੀ ਅਨੁਸਾਰ ਦਾਨ ਕਰੋ।",
+        annaTitle: "ਅੰਨ ਦਾਨ — ਪਵਿੱਤਰ ਭੋਜਨ ਸੇਵਾ",
+        annaDesc: "ਅੰਨ ਦਾਨ ਸਭ ਤੋਂ ਉੱਤਮ ਦਾਨ ਹੈ। ਆਪਣੀ ਮਰਜ਼ੀ ਅਨੁਸਾਰ ਦਾਨ ਕਰਕੇ ਸੰਕਲਪ ਪੱਤਰ ਪ੍ਰਾਪਤ ਕਰੋ।",
+        consecrateBtn: "ਜਾਂਚੋ / ਸੰਕਲਪ",
+        offeringLabel: "ਰਕਮ",
+        animalLabel: "ਧਿਆਨ:",
+        prescribedLabel: "ਸ਼ਾਮਲ:"
+      },
+      ar: {
+        heroBadge: "خدمة شوان اليومية، علاجات كالاشتامي، التوافق العاطفي وزيجات الكوندلي",
+        heroTitle: 'وضوح العلاقة، <span class="text-rose-800">كوندلي الزواج</span> و<span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">الخدمة المقدسة</span>',
+        heroSubtitle: "مستوحى من <em>بريهاد باراشارا هورا شاسترا</em>. خصص خدمة إطعام الكلاب اليومية وعلاجات التوافق واحصل على شهادتك.",
+        vidyaTitle: "فيديا دانا — دعم التعليم",
+        vidyaDesc: "ادعم كتب وتعليم الطلاب المحتاجين بأي مبلغ تختاره وفق رغبتك.",
+        annaTitle: "آنا دانا — خدمة الطعام المقدس",
+        annaDesc: "تبرع بأي مبلغ تختاره لدعم الوجبات الصافية وخدمة الحيوانات عند الشروق.",
+        consecrateBtn: "تحقق / تكريس",
+        offeringLabel: "المبلغ",
+        animalLabel: "التركيز:",
+        prescribedLabel: "يشمل:"
+      },
+      es: {
+        heroBadge: "Nitya Shwana Seva, Remedios Kalashtami, Compatibilidad y Kundli Matrimonial",
+        heroTitle: 'Claridad en tu Relación, <span class="text-rose-800">Kundli Matrimonial</span> y <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">Seva Sagrada</span>',
+        heroSubtitle: "Basado en <em>Brihat Parashara Hora Shastra</em>. Realiza seva diaria para perros, consulta compatibilidad y descarga tu pergamino Sankalp.",
+        vidyaTitle: "Vidya Dāna (Ofrenda Educativa)",
+        vidyaDesc: "Apoya libros y estudios para estudiantes necesitados donando ₹1, ₹50 o el monto que desees.",
+        annaTitle: "Anna Dāna (Ofrenda de Alimentos)",
+        annaDesc: "Dona el monto que desees para comidas sáttvicas y alimentación animal al amanecer.",
+        consecrateBtn: "Consultar / Consagrar",
+        offeringLabel: "Monto",
+        animalLabel: "Enfoque:",
+        prescribedLabel: "Incluye:"
+      },
+      it: {
+        heroBadge: "Nitya Shwana Seva, Rimedi Kalashtami, Compatibilità e Kundli Matrimoniale",
+        heroTitle: 'Chiarezza nella Relazione, <span class="text-rose-800">Kundli Matrimoniale</span> e <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">Seva Sacra</span>',
+        heroSubtitle: "Basato su <em>Brihat Parashara Hora Shastra</em>. Dedica seva quotidiana ai cani, verifica la compatibilità e ricevi il tuo Sankalp.",
+        vidyaTitle: "Vidya Dāna (Offerta per lo Studio)",
+        vidyaDesc: "Sostieni libri e istruzione per gli studenti donando ₹1, ₹50 o l'importo che desideri.",
+        annaTitle: "Anna Dāna (Offerta di Cibo Sacro)",
+        annaDesc: "Dona l'importo che desideri per pasti sattvici e cura degli animali all'alba.",
+        consecrateBtn: "Verifica / Consacra",
+        offeringLabel: "Importo",
+        animalLabel: "Focus:",
+        prescribedLabel: "Include:"
+      },
+      fr: {
+        heroBadge: "Nitya Shwana Seva, Remèdes Kalashtami, Compatibilité et Kundli de Mariage",
+        heroTitle: 'Clarté Relationnelle, <span class="text-rose-800">Kundli de Mariage</span> et <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">Seva Sacrée</span>',
+        heroSubtitle: "Fondé sur <em>Brihat Parashara Hora Shastra</em>. Consacrez une seva quotidienne aux chiens, vérifiez la compatibilité et recevez votre Sankalp.",
+        vidyaTitle: "Vidya Dāna (Offrande Éducative)",
+        vidyaDesc: "Soutenez les livres et l'éducation des étudiants en donnant ₹1, ₹50 ou le montant de votre choix.",
+        annaTitle: "Anna Dāna (Offrande Alimentaire Sacrée)",
+        annaDesc: "Donnez le montant de votre choix pour des repas sattviques et l'aide aux animaux à l'aube.",
+        consecrateBtn: "Vérifier / Consacrer",
+        offeringLabel: "Montant",
+        animalLabel: "Focus :",
+        prescribedLabel: "Inclut :"
+      },
+      pt: {
+        heroBadge: "Nitya Shwana Seva, Remédios Kalashtami, Compatibilidade e Kundli de Casamento",
+        heroTitle: 'Clareza no Relacionamento, <span class="text-rose-800">Kundli de Casamento</span> e <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">Seva Sagrada</span>',
+        heroSubtitle: "Baseado em <em>Brihat Parashara Hora Shastra</em>. Consagre seva diária para cães, avalie a compatibilidade e receba seu pergaminho Sankalp.",
+        vidyaTitle: "Vidya Dāna (Oferenda Educacional)",
+        vidyaDesc: "Apoie livros e estudos para estudantes doando ₹1, ₹50 ou qualquer valor da sua vontade.",
+        annaTitle: "Anna Dāna (Oferenda Sagrada de Alimentos)",
+        annaDesc: "Doe qualquer valor da sua vontade para refeições sáttvicas e alimentação animal ao amanhecer.",
+        consecrateBtn: "Verificar / Consagrar",
+        offeringLabel: "Valor",
+        animalLabel: "Foco:",
+        prescribedLabel: "Inclui:"
       }
     };
 
