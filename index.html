@@ -278,81 +278,6 @@
       </div>
     </section>
 
-    <!-- Sacred Dana Offerings: Vidya Dāna & Anna Dāna -->
-    <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mb-14 sm:mb-16">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6">
-        <!-- 1. Vidya Dana Card -->
-        <div class="pastel-card p-5 sm:p-7 rounded-3xl border border-emerald-200/80 bg-gradient-to-br from-emerald-50/75 via-white to-amber-50/50 flex flex-col justify-between gap-5">
-          <div>
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-[11px] font-bold mb-2">
-              <i data-lucide="book-open" class="w-3.5 h-3.5 text-emerald-700"></i>
-              <span>Saraswati &amp; Budha Upaya • Vidya Dāna</span>
-            </div>
-            <h3 id="vidyaTitleText" class="font-serif text-lg sm:text-xl font-bold text-stone-900">Vidya Dāna (Education Offering)</h3>
-            <p id="vidyaDescText" class="mt-1.5 text-stone-600 text-xs leading-relaxed">
-              Appease Mercury (Budha) and invoke Maa Saraswati's wisdom by supporting books and learning tools for underprivileged students. Donate ₹1, ₹50, or any amount as your wish.
-            </p>
-          </div>
-          <div class="space-y-3">
-            <div class="grid grid-cols-4 gap-1.5 sm:gap-2">
-              <button onclick="quickDonate('vidya', 1)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹1</button>
-              <button onclick="quickDonate('vidya', 50)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹50</button>
-              <button onclick="quickDonate('vidya', 250)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹250</button>
-              <button onclick="quickDonate('vidya', 1000)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹1,000</button>
-              <button onclick="quickDonate('vidya', 5000)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹5,000</button>
-              <button onclick="quickDonate('vidya', 11000)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹11,000</button>
-              <button onclick="quickDonate('vidya', 51000)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹51,000</button>
-              <button onclick="quickDonate('vidya', 100000)" class="py-2 rounded-xl border border-emerald-200 bg-white hover:bg-emerald-600 hover:text-white text-xs font-bold text-emerald-900 transition">₹1,00,000</button>
-            </div>
-            <div class="flex items-center gap-2">
-              <div class="relative flex-grow">
-                <span class="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-bold text-stone-400">₹</span>
-                <input type="number" id="customVidyaInput" min="1" step="1" placeholder="Enter amount as your wish" class="w-full pl-7 pr-3 py-2.5 rounded-xl border border-emerald-200 bg-white text-xs focus:outline-none focus:border-emerald-600">
-              </div>
-              <button onclick="submitCustomSevaDonate('vidya')" class="px-3.5 sm:px-4 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold shrink-0 shadow-sm transition">
-                Donate as Wish
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- 2. Anna Dana Card -->
-        <div class="pastel-card p-5 sm:p-7 rounded-3xl border border-amber-300/80 bg-gradient-to-br from-amber-50/85 via-white to-orange-50/50 flex flex-col justify-between gap-5">
-          <div>
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-[11px] font-bold mb-2">
-              <i data-lucide="utensils" class="w-3.5 h-3.5 text-amber-700"></i>
-              <span>Annapoorna &amp; Pitri Mahadāna • Anna Dāna</span>
-            </div>
-            <h3 id="annaTitleText" class="font-serif text-lg sm:text-xl font-bold text-stone-900">Anna Dāna (Sacred Food Offering)</h3>
-            <p id="annaDescText" class="mt-1.5 text-stone-600 text-xs leading-relaxed">
-              Vedic scriptures extol <em>Anna Dāna</em> as the highest charity—pacifying Surya, Shani, and Pitri Dosha through pure sattvic meals and sunrise animal feeding. Donate ₹1, ₹50, or any amount as your wish.
-            </p>
-          </div>
-          <div class="space-y-3">
-            <div class="grid grid-cols-4 gap-1.5 sm:gap-2">
-              <button onclick="quickDonate('anna', 1)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹1</button>
-              <button onclick="quickDonate('anna', 50)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹50</button>
-              <button onclick="quickDonate('anna', 250)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹250</button>
-              <button onclick="quickDonate('anna', 1000)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹1,000</button>
-              <button onclick="quickDonate('anna', 5000)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹5,000</button>
-              <button onclick="quickDonate('anna', 11000)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹11,000</button>
-              <button onclick="quickDonate('anna', 51000)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹51,000</button>
-              <button onclick="quickDonate('anna', 100000)" class="py-2 rounded-xl border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-xs font-bold text-amber-900 transition">₹1,00,000</button>
-            </div>
-            <div class="flex items-center gap-2">
-              <div class="relative flex-grow">
-                <span class="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-bold text-stone-400">₹</span>
-                <input type="number" id="customAnnaInput" min="1" step="1" placeholder="Enter amount as your wish" class="w-full pl-7 pr-3 py-2.5 rounded-xl border border-amber-300 bg-white text-xs focus:outline-none focus:border-amber-700">
-              </div>
-              <button onclick="submitCustomSevaDonate('anna')" class="px-3.5 sm:px-4 py-2.5 rounded-xl bg-amber-800 hover:bg-amber-900 text-white text-xs font-bold shrink-0 shadow-sm transition">
-                Donate as Wish
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Interactive Spiritual Tools: 108 Mala & 432Hz Drone Synth -->
     <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 sm:pb-20">
       <div class="text-center mb-6 sm:mb-8">
@@ -463,7 +388,7 @@
             <li>• Nitya Shwana &amp; Kalashtami Seva</li>
             <li>• GF &amp; Love Compatibility + Remedy</li>
             <li>• Marriage Kundli &amp; Gun Milan</li>
-            <li>• Vidya Dāna &amp; Anna Dāna</li>
+            <li>• Planetary &amp; Lineage Upayas</li>
           </ul>
         </div>
 
@@ -648,46 +573,6 @@
           </div>
         </div>
 
-        <!-- Add-On 1: Vidya Dāna -->
-        <div id="vidyaAddonBox" class="p-3 rounded-2xl bg-emerald-50/70 border border-emerald-200/80">
-          <div class="flex items-center justify-between">
-            <span class="font-bold text-emerald-900">Add Vidya Dāna (Education Offering)</span>
-            <span class="text-emerald-700 font-semibold" id="vidyaDonationDisplay">+ ₹0</span>
-          </div>
-          <div class="mt-2 grid grid-cols-4 gap-1.5">
-            <button type="button" onclick="setVidyaDonation(0)" class="py-1.5 rounded-lg border border-stone-200 bg-white hover:bg-stone-100 text-[11px] font-medium">None</button>
-            <button type="button" onclick="setVidyaDonation(1)" class="py-1.5 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-600 hover:text-white text-[11px] font-semibold">₹1</button>
-            <button type="button" onclick="setVidyaDonation(50)" class="py-1.5 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-600 hover:text-white text-[11px] font-semibold">₹50</button>
-            <button type="button" onclick="setVidyaDonation(250)" class="py-1.5 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-600 hover:text-white text-[11px] font-semibold">₹250</button>
-            <button type="button" onclick="setVidyaDonation(1000)" class="py-1.5 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-600 hover:text-white text-[11px] font-semibold">₹1,000</button>
-            <button type="button" onclick="setVidyaDonation(5000)" class="py-1.5 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-600 hover:text-white text-[11px] font-semibold">₹5,000</button>
-            <button type="button" onclick="setVidyaDonation(11000)" class="py-1.5 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-600 hover:text-white text-[11px] font-semibold">₹11,000</button>
-          </div>
-          <div class="mt-2">
-            <input type="number" id="checkoutCustomVidya" min="0" step="1" oninput="setCustomVidyaCheckout(this.value)" placeholder="Or type any Vidya Dāna amount (₹)" class="w-full px-3 py-1.5 rounded-lg border border-emerald-200 bg-white text-[11px] focus:outline-none focus:border-emerald-600">
-          </div>
-        </div>
-
-        <!-- Add-On 2: Anna Dāna -->
-        <div id="annaAddonBox" class="p-3 rounded-2xl bg-amber-50/80 border border-amber-200/80">
-          <div class="flex items-center justify-between">
-            <span class="font-bold text-amber-950">Add Anna Dāna (Sacred Food Offering)</span>
-            <span class="text-amber-800 font-semibold" id="annaDonationDisplay">+ ₹0</span>
-          </div>
-          <div class="mt-2 grid grid-cols-4 gap-1.5">
-            <button type="button" onclick="setAnnaDonation(0)" class="py-1.5 rounded-lg border border-stone-200 bg-white hover:bg-stone-100 text-[11px] font-medium">None</button>
-            <button type="button" onclick="setAnnaDonation(1)" class="py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-[11px] font-semibold">₹1</button>
-            <button type="button" onclick="setAnnaDonation(50)" class="py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-[11px] font-semibold">₹50</button>
-            <button type="button" onclick="setAnnaDonation(250)" class="py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-[11px] font-semibold">₹250</button>
-            <button type="button" onclick="setAnnaDonation(1000)" class="py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-[11px] font-semibold">₹1,000</button>
-            <button type="button" onclick="setAnnaDonation(5000)" class="py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-[11px] font-semibold">₹5,000</button>
-            <button type="button" onclick="setAnnaDonation(11000)" class="py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-700 hover:text-white text-[11px] font-semibold">₹11,000</button>
-          </div>
-          <div class="mt-2">
-            <input type="number" id="checkoutCustomAnna" min="0" step="1" oninput="setCustomAnnaCheckout(this.value)" placeholder="Or type any Anna Dāna amount (₹)" class="w-full px-3 py-1.5 rounded-lg border border-amber-200 bg-white text-[11px] focus:outline-none focus:border-amber-700">
-          </div>
-        </div>
-
         <!-- Total Price Summary -->
         <div class="pt-3 border-t border-stone-100 flex items-center justify-between text-sm">
           <span class="font-bold text-stone-800">Total Offering:</span>
@@ -742,15 +627,15 @@
       about: {
         title: 'About Us — Vedic Shanti',
         body: `
-          <p><strong>Vedic Shanti</strong> is an online spiritual seva and classical Jyotish platform dedicated to making traditional Vedic remedies, Nitya Shwana Seva (daily dog feeding), Kalashtami Bhairava upayas, relationship compatibility, Marriage Kundli matching, and charitable offerings (<em>Vidya Dāna</em> and <em>Anna Dāna</em>) accessible to seekers worldwide.</p>
+          <p><strong>Vedic Shanti</strong> is an online spiritual seva and classical Jyotish platform dedicated to making traditional Vedic remedies, Nitya Shwana Seva (daily dog feeding), Kalashtami Bhairava upayas, relationship compatibility, and Marriage Kundli matching accessible to seekers worldwide.</p>
           <p>Rooted in classical principles from <em>Brihat Parashara Hora Shastra</em>, every Sankalp includes a personalized digital Sankalp Scroll and a 5-page home altar Sadhana guide.</p>
         `
       },
       terms: {
         title: 'Terms & Conditions',
         body: `
-          <p>By booking a Sankalp, Nitya Shwana &amp; Kalashtami Seva, Relationship/Marriage Kundli report, or seva offering on <strong>Vedic Shanti</strong>, you agree to provide accurate name, birth, and contact details for personalization.</p>
-          <p>All offerings are priced in Indian Rupees (INR). Vedic Shanti provides traditional spiritual guidance and charitable seva facilitation and does not guarantee specific medical, legal, or financial outcomes.</p>
+          <p>By booking a Sankalp, Nitya Shwana &amp; Kalashtami Seva, or Relationship/Marriage Kundli report on <strong>Vedic Shanti</strong>, you agree to provide accurate name, birth, and contact details for personalization.</p>
+          <p>All offerings are priced in Indian Rupees (INR). Vedic Shanti provides traditional spiritual guidance and digital consultation reports and does not guarantee specific medical, legal, or financial outcomes.</p>
         `
       },
       privacy: {
@@ -763,7 +648,7 @@
       refund: {
         title: 'Refund & Cancellation Policy',
         body: `
-          <p><strong>No Refunds or Cancellations:</strong> All Sankalp bookings, Nitya Shwana &amp; Kalashtami Seva, Relationship/Marriage Kundli reports, and charitable contributions (<em>Vidya Dāna</em> / <em>Anna Dāna</em>) are personalized and allocated immediately upon confirmation and are non-refundable.</p>
+          <p><strong>No Refunds or Cancellations:</strong> All Sankalp bookings, Nitya Shwana &amp; Kalashtami Seva, and Relationship/Marriage Kundli reports are personalized and allocated immediately upon confirmation and are non-refundable.</p>
           <p><strong>Duplicate / Technical Errors:</strong> In the rare event of a verified duplicate payment due to a technical gateway error, please email <strong>vedicshanti.seva@gmail.com</strong> within 48 hours with your payment reference for review.</p>
         `
       },
@@ -895,7 +780,7 @@
         homePooja: [
           'Light a ghee lamp before your Kuldevta / Ishta Devta shrine on an auspicious morning.',
           'Keep clean water in a copper vessel while chanting your Vivah Shanti mantra 108 times.',
-          'Perform sunrise Gau Seva and Anna Dāna to bless the upcoming union.'
+          'Perform sunrise Gau Seva to bless the upcoming union.'
         ],
         basePriceINR: 1199,
         badge: 'Complete Dossier'
@@ -984,10 +869,6 @@
         heroBadge: "Nitya Shwana Seva, Kalashtami Upayas, Love Compatibility & Marriage Kundli",
         heroTitle: 'Relationship Clarity, <span class="text-rose-800">Marriage Kundli</span> &amp; <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">Sacred Seva</span>',
         heroSubtitle: "Grounded in <em>Brihat Parashara Hora Shastra</em>. Consecrate daily Nitya Shwana &amp; Kalashtami dog seva, check relationship compatibility, and receive your personalized Sankalp Scroll.",
-        vidyaTitle: "Vidya Dāna (Education Offering)",
-        vidyaDesc: "Appease Mercury (Budha) and invoke Maa Saraswati's wisdom by supporting books and learning tools for underprivileged students. Donate ₹1, ₹50, or any amount as your wish.",
-        annaTitle: "Anna Dāna (Sacred Food Offering)",
-        annaDesc: "Vedic scriptures extol Anna Dāna as the highest charity—pacifying Surya, Shani, and Pitri Dosha through pure sattvic meals and sunrise animal feeding. Donate ₹1, ₹50, or any amount as your wish.",
         consecrateBtn: "Check / Consecrate",
         offeringLabel: "Amount",
         animalLabel: "Focus:",
@@ -997,10 +878,6 @@
         heroBadge: "नित्य श्वान सेवा, कालाष्टमी उपाय, लव कम्पैटिबिलिटी एवं विवाह कुंडली",
         heroTitle: 'रिश्तों की स्पष्टता, <span class="text-rose-800">विवाह कुंडली</span> एवं <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">पावन सेवा</span>',
         heroSubtitle: "<em>बृहत् पाराशर होरा शास्त्र</em> पर आधारित। दैनिक नित्य श्वान एवं कालाष्टमी भैरव सेवा, रिलेशनशिप कम्पैटिबिलिटी और 36 गुण विवाह कुंडली का संकल्प लें।",
-        vidyaTitle: "विद्या दान — शिक्षा हेतु सहयोग",
-        vidyaDesc: "बुध ग्रह की शांति और माँ सरस्वती की कृपा हेतु विद्यार्थियों की पुस्तकों व शिक्षा में ₹1, ₹50 या अपनी इच्छानुसार दान करें।",
-        annaTitle: "अन्न दान — महादान सेवा",
-        annaDesc: "शास्त्रों में अन्न दान को सर्वश्रेष्ठ महादान कहा गया है। अपनी इच्छानुसार दान कर पावन संकल्प पत्र प्राप्त करें।",
         consecrateBtn: "संकल्प / चेक करें",
         offeringLabel: "राशि",
         animalLabel: "विवरण:",
@@ -1010,10 +887,6 @@
         heroBadge: "ನಿತ್ಯ ಶ್ವಾನ ಸೇವೆ, ಕಾಲಾಷ್ಟಮಿ ಉಪಾಯ, ಪ್ರೀತಿ ಹೊಂದಾಣಿಕೆ ಮತ್ತು ವಿವಾಹ ಕುಂಡಲಿ",
         heroTitle: 'ಸಂಬಂಧದ ಸ್ಪಷ್ಟತೆ, <span class="text-rose-800">ವಿವಾಹ ಕುಂಡಲಿ</span> ಮತ್ತು <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">ಪವಿತ್ರ ಸೇವೆ</span>',
         heroSubtitle: "<em>ಬೃಹತ್ ಪರಾಶರ ಹೋರಾ ಶಾಸ್ತ್ರ</em> ಆಧಾರಿತ. ದೈನಂದಿನ ನಿತ್ಯ ಶ್ವಾನ ಮತ್ತು ಕಾಲಾಷ್ಟಮಿ ಭೈರವ ಸೇವೆ, ಪ್ರೀತಿ ಹೊಂದಾಣಿಕೆ ಮತ್ತು 36 ಗುಣ ವಿವಾಹ ಕುಂಡಲಿ ಪರಿಶೀಲಿಸಿ.",
-        vidyaTitle: "ವಿದ್ಯಾ ದಾನ — ಶಿಕ್ಷಣಕ್ಕಾಗಿ ಕೊಡುಗೆ",
-        vidyaDesc: "ಬುಧ ಗ್ರಹದ ಶಾಂತಿ ಮತ್ತು ಸರಸ್ವತಿ ದೇವಿಯ ಅನುಗ್ರಹಕ್ಕಾಗಿ ನಿಮ್ಮ ಇಚ್ಛೆಯಂತೆ ದಾನ ಮಾಡಿ.",
-        annaTitle: "ಅನ್ನ ದಾನ — ಪವಿತ್ರ ಆಹಾರ ಸೇವೆ",
-        annaDesc: "ಶಾಸ್ತ್ರಗಳಲ್ಲಿ ಅನ್ನ ದಾನವನ್ನು ಶ್ರೇಷ್ಠ ಮಹಾದಾನವೆಂದು ಕರೆಯಲಾಗಿದೆ. ನಿಮ್ಮ ಇಚ್ಛೆಯಂತೆ ದಾನ ಮಾಡಿ.",
         consecrateBtn: "ಪರಿಶೀಲಿಸಿ / ಸಂಕಲ್ಪ",
         offeringLabel: "ಮೊತ್ತ",
         animalLabel: "ವಿವರ:",
@@ -1023,10 +896,6 @@
         heroBadge: "நித்ய ஸ்வான சேவை, காலஷ்டமி பரிகாரம், காதல் பொருத்தம் & திருமண ஜாதகம்",
         heroTitle: 'உறவு தெளிவு, <span class="text-rose-800">திருமண ஜாதகம்</span> &amp; <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">புனித சேவை</span>',
         heroSubtitle: "<em>பிருஹத் பராசர ஹோரா சாஸ்திர</em> அடிப்படையில். தினசரி நாய் சேவை, காலஷ்டமி வழிபாடு மற்றும் ஜாதகப் பொருத்தத்தை நிறைவேற்றுங்கள்.",
-        vidyaTitle: "வித்யா தானம் — கல்வி உதவி",
-        vidyaDesc: "புதன் அருளும் சரஸ்வதி கடாட்சமும் கிடைக்க மாணவர்களின் புத்தகங்கள் மற்றும் கல்விக்கு உங்கள் விருப்பப்படி தானம் செய்யுங்கள்.",
-        annaTitle: "அன்ன தானம் — புனித உணவு சேவை",
-        annaDesc: "அன்ன தானம் சிறந்த அறமாகும். உங்கள் விருப்பப்படி தானம் செய்து சங்கல்பச் சான்றிதழைப் பெறுங்கள்.",
         consecrateBtn: "பார்க்க / சங்கல்பம்",
         offeringLabel: "தொகை",
         animalLabel: "கவனம்:",
@@ -1036,10 +905,6 @@
         heroBadge: "నిత్య శ్వాన సేవ, కాలాష్టమి పరిహారాలు, ప్రేమ పొంతన & వివాహ కుండలి",
         heroTitle: 'సంబంధ స్పష్టత, <span class="text-rose-800">వివాహ కుండలి</span> &amp; <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">పవిత్ర సేవ</span>',
         heroSubtitle: "<em>బృహత్ పరాశర హోరా శాస్త్ర</em> ఆధారంగా. నిత్య శ్వాన &amp; కాలాష్టమి సేవ, ప్రేమ పొంతన మరియు 36 గుణాల కుండలి పొందండి.",
-        vidyaTitle: "విద్యా దానం — విద్యా సహాయం",
-        vidyaDesc: "బుధ గ్రహ శాంతి మరియు సరస్వతి అనుగ్రహం కోసం విద్యార్థుల పుస్తకాలు, చదువుకు మీ ఇష్టానుసారం దానం చేయండి.",
-        annaTitle: "అన్న దానం — పవిత్ర ఆహార సేవ",
-        annaDesc: "అన్న దానం శ్రేష్ఠమైన దానం. మీ ఇష్టానుసారం దానం చేసి సంకల్ప పత్రాన్ని పొందండి.",
         consecrateBtn: "చూడండి / సంకల్పం",
         offeringLabel: "మొత్తం",
         animalLabel: "దృష్టి:",
@@ -1049,10 +914,6 @@
         heroBadge: "নিত্য শ্বান সেবা, কালাষ্টমী উপায়, সম্পর্ক সামঞ্জস্য ও বিবাহ কুণ্ডলী",
         heroTitle: 'সম্পর্কের স্পষ্টতা, <span class="text-rose-800">বিবাহ কুণ্ডলী</span> ও <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">পবিত্র সেবা</span>',
         heroSubtitle: "<em>বৃহৎ পরাশর হোরা শাস্ত্র</em> অনুসারে। নিত্য শ্বান ও কালাষ্টমী সেবা, সম্পর্ক সামঞ্জস্য এবং ৩৬ গুণ মিলন গ্রহণ করুন।",
-        vidyaTitle: "বিদ্যা দান — শিক্ষা সহায়তা",
-        vidyaDesc: "বুধ ও মা সরস্বতীর কৃপায় শিক্ষার্থীদের বই ও শিক্ষার জন্য আপনার ইচ্ছামতো দান করুন।",
-        annaTitle: "অন্ন দান — পবিত্র খাদ্য সেবা",
-        annaDesc: "অন্ন দান শ্রেষ্ঠ দান। আপনার ইচ্ছামতো দান করে সংকল্প পত্র সংগ্রহ করুন।",
         consecrateBtn: "যাচাই / সংকল্প",
         offeringLabel: "পরিমাণ",
         animalLabel: "মূল বিষয়:",
@@ -1062,10 +923,6 @@
         heroBadge: "നിത്യ ശ്വാന സേവ, കാലാഷ്ടമി പരിഹാരം, പ്രണയ പൊരുത്തം & വിവാഹ ജാതകം",
         heroTitle: 'ബന്ധത്തിന്റെ വ്യക്തത, <span class="text-rose-800">വിവാഹ ജാതകം</span> &amp; <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">പവിത്ര സേവ</span>',
         heroSubtitle: "<em>ബൃഹത് പരാശര ഹോരാ ശാസ്ത്ര</em> അടിസ്ഥാനമാക്കി. നിത്യ ശ്വാന-കാലാഷ്ടമി സേവയും ജാതക പൊരുത്തവും സ്വീകരിക്കൂ.",
-        vidyaTitle: "വിദ്യാ ദാനം — വിദ്യാഭ്യാസ സഹായം",
-        vidyaDesc: "ബുധനും സരസ്വതി ദേവിയുടെയും അനുഗ്രഹത്തിനായി വിദ്യാർത്ഥികളുടെ പഠനത്തിനായി ഇഷ്ടാനുസരണം ദാനം ചെയ്യുക.",
-        annaTitle: "അന്ന ദാനം — പുണ്യ ഭക്ഷണ സേവ",
-        annaDesc: "അന്ന ദാനം ശ്രേഷ്ഠമായ ദാനമാണ്. ഇഷ്ടാനുസരണം ദാനം ചെയ്ത് സങ്കല്പ സർട്ടിഫിക്കറ്റ് നേടൂ.",
         consecrateBtn: "പരിശോധിക്കുക / സങ്കല്പം",
         offeringLabel: "തുക",
         animalLabel: "ശ്രദ്ധ:",
@@ -1075,10 +932,6 @@
         heroBadge: "નિત્ય શ્વાન સેવા, કાલાષ્ટમી ઉપાય, સંબંધ સુસંગતતા અને વિવાહ કુંડળી",
         heroTitle: 'સંબંધની સ્પષ્ટતા, <span class="text-rose-800">વિવાહ કુંડળી</span> અને <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">પવિત્ર સેવા</span>',
         heroSubtitle: "<em>બૃહત્ પરાશર હોરા શાસ્ત્ર</em> પર આધારિત. નિત્ય શ્વાન અને કાલાષ્ટમી સેવા, સંબંધ સુસંગતતા અને ૩૬ ગુણ મિલન મેળવો.",
-        vidyaTitle: "વિદ્યા દાન — શિક્ષણ સહાય",
-        vidyaDesc: "બુધ અને મા સરસ્વતીની કૃપા માટે વિદ્યાર્થીઓના પુસ્તકો અને શિક્ષણ માટે તમારી ઈચ્છા મુજબ દાન કરો.",
-        annaTitle: "અન્ન દાન — પવિત્ર ભોજન સેવા",
-        annaDesc: "અન્ન દાન શ્રેષ્ઠ દાન છે. તમારી ઈચ્છા મુજબ દાન કરી સંકલ્પ પત્ર મેળવો.",
         consecrateBtn: "તપાસો / સંકલ્પ",
         offeringLabel: "રકમ",
         animalLabel: "ધ્યાન:",
@@ -1088,10 +941,6 @@
         heroBadge: "नित्य श्वान सेवा, कालाष्टमी उपाय, नाते सुसंगतता व विवाह कुंडली",
         heroTitle: 'नात्यातील स्पष्टता, <span class="text-rose-800">विवाह कुंडली</span> आणि <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">पवित्र सेवा</span>',
         heroSubtitle: "<em>बृहत् पाराशर होरा शास्त्र</em> वर आधारित. नित्य श्वान व कालाष्टमी सेवा, नाते सुसंगतता आणि ३६ गुण मिलन घ्या.",
-        vidyaTitle: "विद्या दान — शिक्षण मदत",
-        vidyaDesc: "बुध आणि सरस्वती कृपेसाठी विद्यार्थ्यांच्या पुस्तकांसाठी व शिक्षणासाठी इच्छेनुसार दान करा.",
-        annaTitle: "अन्न दान — पवित्र अन्न सेवा",
-        annaDesc: "अन्न दान सर्वश्रेष्ठ दान आहे. इच्छेनुसार दान करून संकल्प पत्र मिळवा.",
         consecrateBtn: "तपासा / संकल्प",
         offeringLabel: "रक्कम",
         animalLabel: "लक्ष:",
@@ -1101,10 +950,6 @@
         heroBadge: "ਨਿੱਤ ਸ਼ਵਾਨ ਸੇਵਾ, ਕਾਲਾਸ਼ਟਮੀ ਉਪਾਅ, ਰਿਸ਼ਤਾ ਮੇਲ ਅਤੇ ਵਿਆਹ ਕੁੰਡਲੀ",
         heroTitle: 'ਰਿਸ਼ਤੇ ਦੀ ਸਪੱਸ਼ਟਤਾ, <span class="text-rose-800">ਵਿਆਹ ਕੁੰਡਲੀ</span> ਅਤੇ <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">ਪਵਿੱਤਰ ਸੇਵਾ</span>',
         heroSubtitle: "<em>ਬ੍ਰਿਹਤ ਪਰਾਸ਼ਰ ਹੋਰਾ ਸ਼ਾਸਤਰ</em> ਅਨੁਸਾਰ। ਨਿੱਤ ਸ਼ਵਾਨ ਅਤੇ ਕਾਲਾਸ਼ਟਮੀ ਸੇਵਾ, ਰਿਸ਼ਤਾ ਮੇਲ ਅਤੇ ੩੬ ਗੁਣ ਮਿਲਾਨ ਲਵੋ।",
-        vidyaTitle: "ਵਿੱਦਿਆ ਦਾਨ — ਸਿੱਖਿਆ ਸਹਾਇਤਾ",
-        vidyaDesc: "ਬੁੱਧ ਅਤੇ ਸਰਸਵਤੀ ਕਿਰਪਾ ਲਈ ਵਿਦਿਆਰਥੀਆਂ ਦੀਆਂ ਕਿਤਾਬਾਂ ਅਤੇ ਪੜ੍ਹਾਈ ਲਈ ਆਪਣੀ ਮਰਜ਼ੀ ਅਨੁਸਾਰ ਦਾਨ ਕਰੋ।",
-        annaTitle: "ਅੰਨ ਦਾਨ — ਪਵਿੱਤਰ ਭੋਜਨ ਸੇਵਾ",
-        annaDesc: "ਅੰਨ ਦਾਨ ਸਭ ਤੋਂ ਉੱਤਮ ਦਾਨ ਹੈ। ਆਪਣੀ ਮਰਜ਼ੀ ਅਨੁਸਾਰ ਦਾਨ ਕਰਕੇ ਸੰਕਲਪ ਪੱਤਰ ਪ੍ਰਾਪਤ ਕਰੋ।",
         consecrateBtn: "ਜਾਂਚੋ / ਸੰਕਲਪ",
         offeringLabel: "ਰਕਮ",
         animalLabel: "ਧਿਆਨ:",
@@ -1114,10 +959,6 @@
         heroBadge: "خدمة شوان اليومية، علاجات كالاشتامي، التوافق العاطفي وزيجات الكوندلي",
         heroTitle: 'وضوح العلاقة، <span class="text-rose-800">كوندلي الزواج</span> و<span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">الخدمة المقدسة</span>',
         heroSubtitle: "مستوحى من <em>بريهاد باراشارا هورا شاسترا</em>. خصص خدمة إطعام الكلاب اليومية وعلاجات التوافق واحصل على شهادتك.",
-        vidyaTitle: "فيديا دانا — دعم التعليم",
-        vidyaDesc: "ادعم كتب وتعليم الطلاب المحتاجين بأي مبلغ تختاره وفق رغبتك.",
-        annaTitle: "آنا دانا — خدمة الطعام المقدس",
-        annaDesc: "تبرع بأي مبلغ تختاره لدعم الوجبات الصافية وخدمة الحيوانات عند الشروق.",
         consecrateBtn: "تحقق / تكريس",
         offeringLabel: "المبلغ",
         animalLabel: "التركيز:",
@@ -1127,10 +968,6 @@
         heroBadge: "Nitya Shwana Seva, Remedios Kalashtami, Compatibilidad y Kundli Matrimonial",
         heroTitle: 'Claridad en tu Relación, <span class="text-rose-800">Kundli Matrimonial</span> y <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">Seva Sagrada</span>',
         heroSubtitle: "Basado en <em>Brihat Parashara Hora Shastra</em>. Realiza seva diaria para perros, consulta compatibilidad y descarga tu pergamino Sankalp.",
-        vidyaTitle: "Vidya Dāna (Ofrenda Educativa)",
-        vidyaDesc: "Apoya libros y estudios para estudiantes necesitados donando ₹1, ₹50 o el monto que desees.",
-        annaTitle: "Anna Dāna (Ofrenda de Alimentos)",
-        annaDesc: "Dona el monto que desees para comidas sáttvicas y alimentación animal al amanecer.",
         consecrateBtn: "Consultar / Consagrar",
         offeringLabel: "Monto",
         animalLabel: "Enfoque:",
@@ -1140,10 +977,6 @@
         heroBadge: "Nitya Shwana Seva, Rimedi Kalashtami, Compatibilità e Kundli Matrimoniale",
         heroTitle: 'Chiarezza nella Relazione, <span class="text-rose-800">Kundli Matrimoniale</span> e <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">Seva Sacra</span>',
         heroSubtitle: "Basato su <em>Brihat Parashara Hora Shastra</em>. Dedica seva quotidiana ai cani, verifica la compatibilità e ricevi il tuo Sankalp.",
-        vidyaTitle: "Vidya Dāna (Offerta per lo Studio)",
-        vidyaDesc: "Sostieni libri e istruzione per gli studenti donando ₹1, ₹50 o l'importo che desideri.",
-        annaTitle: "Anna Dāna (Offerta di Cibo Sacro)",
-        annaDesc: "Dona l'importo che desideri per pasti sattvici e cura degli animali all'alba.",
         consecrateBtn: "Verifica / Consacra",
         offeringLabel: "Importo",
         animalLabel: "Focus:",
@@ -1153,10 +986,6 @@
         heroBadge: "Nitya Shwana Seva, Remèdes Kalashtami, Compatibilité et Kundli de Mariage",
         heroTitle: 'Clarté Relationnelle, <span class="text-rose-800">Kundli de Mariage</span> et <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">Seva Sacrée</span>',
         heroSubtitle: "Fondé sur <em>Brihat Parashara Hora Shastra</em>. Consacrez une seva quotidienne aux chiens, vérifiez la compatibilité et recevez votre Sankalp.",
-        vidyaTitle: "Vidya Dāna (Offrande Éducative)",
-        vidyaDesc: "Soutenez les livres et l'éducation des étudiants en donnant ₹1, ₹50 ou le montant de votre choix.",
-        annaTitle: "Anna Dāna (Offrande Alimentaire Sacrée)",
-        annaDesc: "Donnez le montant de votre choix pour des repas sattviques et l'aide aux animaux à l'aube.",
         consecrateBtn: "Vérifier / Consacrer",
         offeringLabel: "Montant",
         animalLabel: "Focus :",
@@ -1166,10 +995,6 @@
         heroBadge: "Nitya Shwana Seva, Remédios Kalashtami, Compatibilidade e Kundli de Casamento",
         heroTitle: 'Clareza no Relacionamento, <span class="text-rose-800">Kundli de Casamento</span> e <span class="text-amber-800 underline decoration-amber-300 decoration-2 underline-offset-4">Seva Sagrada</span>',
         heroSubtitle: "Baseado em <em>Brihat Parashara Hora Shastra</em>. Consagre seva diária para cães, avalie a compatibilidade e receba seu pergaminho Sankalp.",
-        vidyaTitle: "Vidya Dāna (Oferenda Educacional)",
-        vidyaDesc: "Apoie livros e estudos para estudantes doando ₹1, ₹50 ou qualquer valor da sua vontade.",
-        annaTitle: "Anna Dāna (Oferenda Sagrada de Alimentos)",
-        annaDesc: "Doe qualquer valor da sua vontade para refeições sáttvicas e alimentação animal ao amanhecer.",
         consecrateBtn: "Verificar / Consagrar",
         offeringLabel: "Valor",
         animalLabel: "Foco:",
@@ -1180,8 +1005,6 @@
     let currentLanguage = 'en';
     let currentCurrency = 'INR';
     let activePackage = null;
-    let vidyaDonationAmount = 0;
-    let annaDonationAmount = 0;
     let japaCount = 0;
 
     // Web Audio Synthesizer State
@@ -1200,10 +1023,6 @@
       document.getElementById('heroBadgeText').innerText = t.heroBadge;
       document.getElementById('heroTitleText').innerHTML = t.heroTitle;
       document.getElementById('heroSubtitleText').innerHTML = t.heroSubtitle;
-      document.getElementById('vidyaTitleText').innerText = t.vidyaTitle;
-      document.getElementById('vidyaDescText').innerText = t.vidyaDesc;
-      if (t.annaTitle) document.getElementById('annaTitleText').innerText = t.annaTitle;
-      if (t.annaDesc) document.getElementById('annaDescText').innerText = t.annaDesc;
       renderPackages(PACKAGES);
     }
 
@@ -1571,46 +1390,6 @@
       resDiv.innerHTML = `<div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900">If an order exists for <strong>${email}</strong>, your Sankalp Scroll and 5-Page PDF Guide have been queued for re-delivery to your inbox.</div>`;
     }
 
-    function quickDonate(type, amount) {
-      const cleanAmount = Math.max(1, Math.round(Number(amount) || 1));
-      const isAnna = type === 'anna';
-      activePackage = {
-        id: isAnna ? 'anna-dana' : 'vidya-dana',
-        category: 'dana',
-        requiresCoupleBirth: false,
-        title: isAnna
-          ? `Anna Dāna Sacred Food Offering (₹${cleanAmount.toLocaleString('en-IN')})`
-          : `Vidya Dāna Education Offering (₹${cleanAmount.toLocaleString('en-IN')})`,
-        basePriceINR: cleanAmount,
-        planet: isAnna ? 'Surya, Chandra, Shani & Pitri Blessings' : 'Mercury (Budha) & Maa Saraswati Grace',
-        animal: isAnna ? 'Sacred Anna Dāna & Sunrise Creature Feeding' : 'Student Education & Study Kit Seva',
-        offering: isAnna ? 'Sattvic meals, grains & clean water at sunrise' : 'Notebooks, books & study support for students',
-        mantra: isAnna ? 'ॐ अन्नपूर्णायै नमः (Om Annapoornayai Namah)' : 'ॐ ऐं सरस्वत्यै नमः (Om Aim Saraswatyai Namah)'
-      };
-      vidyaDonationAmount = 0;
-      annaDonationAmount = 0;
-      const customVidyaField = document.getElementById('checkoutCustomVidya');
-      const customAnnaField = document.getElementById('checkoutCustomAnna');
-      if (customVidyaField) customVidyaField.value = '';
-      if (customAnnaField) customAnnaField.value = '';
-      toggleKundliFields(false);
-      updateCheckoutDisplay();
-      document.getElementById('checkoutModal').classList.remove('hidden');
-      document.getElementById('checkoutModal').classList.add('flex');
-    }
-
-    function submitCustomSevaDonate(type) {
-      const inputId = type === 'anna' ? 'customAnnaInput' : 'customVidyaInput';
-      const inputEl = document.getElementById(inputId);
-      const val = Number(inputEl.value);
-      if (!val || val < 1) {
-        alert('Please enter any donation amount of ₹1 or more as your wish.');
-        inputEl.focus();
-        return;
-      }
-      quickDonate(type, Math.round(val));
-    }
-
     function toggleKundliFields(show) {
       const box = document.getElementById('kundliBirthFields');
       if (!box) return;
@@ -1623,12 +1402,6 @@
 
     function openCheckoutModal(pkgId) {
       activePackage = PACKAGES.find(p => p.id === pkgId) || PACKAGES[0];
-      vidyaDonationAmount = 0;
-      annaDonationAmount = 0;
-      const customVidyaField = document.getElementById('checkoutCustomVidya');
-      const customAnnaField = document.getElementById('checkoutCustomAnna');
-      if (customVidyaField) customVidyaField.value = '';
-      if (customAnnaField) customAnnaField.value = '';
       toggleKundliFields(Boolean(activePackage.requiresCoupleBirth));
       updateCheckoutDisplay();
       document.getElementById('checkoutModal').classList.remove('hidden');
@@ -1640,38 +1413,10 @@
       document.getElementById('checkoutModal').classList.remove('flex');
     }
 
-    function setVidyaDonation(amt) {
-      vidyaDonationAmount = Math.max(0, Math.round(Number(amt) || 0));
-      const customField = document.getElementById('checkoutCustomVidya');
-      if (customField) customField.value = vidyaDonationAmount > 0 ? vidyaDonationAmount : '';
-      updateCheckoutDisplay();
-    }
-
-    function setCustomVidyaCheckout(val) {
-      const num = Number(val);
-      vidyaDonationAmount = (!val || num < 0) ? 0 : Math.round(num);
-      updateCheckoutDisplay();
-    }
-
-    function setAnnaDonation(amt) {
-      annaDonationAmount = Math.max(0, Math.round(Number(amt) || 0));
-      const customField = document.getElementById('checkoutCustomAnna');
-      if (customField) customField.value = annaDonationAmount > 0 ? annaDonationAmount : '';
-      updateCheckoutDisplay();
-    }
-
-    function setCustomAnnaCheckout(val) {
-      const num = Number(val);
-      annaDonationAmount = (!val || num < 0) ? 0 : Math.round(num);
-      updateCheckoutDisplay();
-    }
-
     function updateCheckoutDisplay() {
       if (!activePackage) return;
       document.getElementById('checkoutTitle').innerText = activePackage.title;
-      document.getElementById('vidyaDonationDisplay').innerText = `+ ${formatPrice(vidyaDonationAmount)}`;
-      document.getElementById('annaDonationDisplay').innerText = `+ ${formatPrice(annaDonationAmount)}`;
-      const totalINR = (activePackage.basePriceINR || 0) + vidyaDonationAmount + annaDonationAmount;
+      const totalINR = activePackage.basePriceINR || 0;
       document.getElementById('checkoutTotalAmount').innerText = formatPrice(totalINR);
     }
 
@@ -1713,22 +1458,8 @@
         }
       }
 
-      const totalDonationINR = vidyaDonationAmount + annaDonationAmount;
-      const totalINR = (activePackage ? (activePackage.basePriceINR || 0) : 0) + totalDonationINR;
-      const selectedPkg = activePackage && activePackage.mantra
-        ? activePackage
-        : {
-            title: activePackage ? activePackage.title : 'Vidya Dāna & Anna Dāna Seva',
-            planet: 'Universal Planetary & Ancestral Harmony',
-            animal: 'Cows, Dogs, Birds, Anna Dāna & Student Education Seva',
-            offering: 'Sattvic meals, study kits & sunrise grain feeding',
-            mantra: 'ॐ सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः',
-            homePooja: [
-              'Light a pure ghee lamp on your home altar facing East or North.',
-              'Keep a clean copper vessel of water beside the lamp and chant your mantra 108 times.',
-              'Offer food and clean water to birds or stray animals near your home.'
-            ]
-          };
+      const selectedPkg = activePackage || PACKAGES[0];
+      const totalINR = selectedPkg.basePriceINR || 0;
 
       if (!cashfree) {
         alert('Payment gateway is still loading. Please check your internet connection and refresh.');
@@ -1787,9 +1518,6 @@
                   orderId,
                   paymentId: orderId,
                   amountINR: totalINR,
-                  donationAmount: totalDonationINR,
-                  vidyaDonationAmount,
-                  annaDonationAmount,
                   kundliDetails
                 })
               });
@@ -1928,18 +1656,9 @@
       ctx.font = '15px sans-serif';
       ctx.fillText(`${animal} — ${offering}`, 600, 446);
 
-      let danaList = [];
-      if (vidyaDonationAmount > 0) danaList.push(`Vidya Dāna: ₹${vidyaDonationAmount.toLocaleString('en-IN')}`);
-      if (annaDonationAmount > 0) danaList.push(`Anna Dāna: ₹${annaDonationAmount.toLocaleString('en-IN')}`);
       ctx.fillStyle = '#1E5631';
       ctx.font = 'bold 15px sans-serif';
-      ctx.fillText(
-        danaList.length > 0
-          ? `Mahadāna Included: ${danaList.join('  |  ')}`
-          : 'Consecrated with 432 Hz Vedic Resonance & Sunrise Prayers',
-        600,
-        482
-      );
+      ctx.fillText('Consecrated with 432 Hz Vedic Resonance & Sunrise Prayers', 600, 482);
 
       ctx.fillStyle = '#FEF6E6';
       ctx.strokeStyle = '#B87333';
@@ -1964,7 +1683,7 @@
       ctx.fillText('Daily Sunrise Seva Proofs: @vedicshanti_official', 110, 743);
       ctx.fillStyle = '#7A6E65';
       ctx.font = '14px sans-serif';
-      ctx.fillText('https://vedic-shanti-lovat.vercel.app', 110, 770);
+      ctx.fillText('https://vedicshanti.life', 110, 770);
 
       ctx.save();
       ctx.translate(1010, 725);
@@ -2053,8 +1772,6 @@
               <p><strong>Reference:</strong> ${refText}</p>
               <p><strong>Selected Offering:</strong> ${pkgTitle}</p>
               ${kundliDetails ? `<p><strong>Couple Details:</strong> ${kundliDetails}</p>` : ''}
-              ${vidyaDonationAmount > 0 ? `<p><strong>Vidya Dāna Add-On:</strong> ₹${vidyaDonationAmount.toLocaleString('en-IN')}</p>` : ''}
-              ${annaDonationAmount > 0 ? `<p><strong>Anna Dāna Add-On:</strong> ₹${annaDonationAmount.toLocaleString('en-IN')}</p>` : ''}
               <p><strong>Astrological Focus:</strong> ${planet}</p>
               <p><strong>Details:</strong> ${animal} - ${offering}</p>
             </div>
@@ -2062,7 +1779,7 @@
               <div style="font-size:11px; letter-spacing:1.5px; color:#9C5A1E; font-family:sans-serif; margin-bottom:6px;">CONSECRATED MANTRA</div>
               ${mantra}
             </div>
-            <p style="text-align:center; margin-top: 30px; font-size:13px; color:#666;">Daily Sunrise Seva Proofs: @vedicshanti_official • vedic-shanti-lovat.vercel.app</p>
+            <p style="text-align:center; margin-top: 30px; font-size:13px; color:#666;">Daily Sunrise Seva Proofs: @vedicshanti_official • vedicshanti.life</p>
           </div>
 
           <div class="page">
