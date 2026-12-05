@@ -30,7 +30,9 @@ export default async function handler(req, res) {
       mantra,
       homePooja,
       orderId,
-      donationAmount
+      paymentId,
+      amountINR,
+      kundliDetails
     } = req.body || {};
 
     if (!email) {
@@ -38,6 +40,7 @@ export default async function handler(req, res) {
     }
 
     const resendApiKey = process.env.RESEND_API_KEY;
+    const senderEmail = process.env.RESEND_FROM_EMAIL || 'Vedic Shanti <onboarding@resend.dev>';
 
     // Email HTML template with full Sankalp Certificate, Mantra, Offering & Home Pooja
     const emailHtml = `
@@ -67,20 +70,20 @@ export default async function handler(req, res) {
         <div class="container">
           <div class="header">
             <h1>वैदिक शांति • VEDIC SHANTI</h1>
-            <p>OFFICIAL SANKALP CERTIFICATE & HOME SADHANA GUIDE</p>
+            <p>OFFICIAL SANKALP CERTIFICATE &amp; HOME SADHANA GUIDE</p>
           </div>
           <div class="content">
             <p>Hari Om <strong>${fullName || 'Seeker'}</strong>,</p>
-            <p>Your sacred resolution (Sankalp) has been consecrated into our sunrise prayers. Below is your official digital certificate along with your personalized mantra, our seva commitment, and your home remedy pooja steps.</p>
+            <p>Your sacred resolution (Sankalp) has been consecrated into our sunrise prayers. Below is your official digital certificate along with your personalized mantra, guidance details, and home remedy steps.</p>
 
             <!-- Digital Sankalp Certificate -->
             <div class="certificate-box">
               <div class="cert-header">🕉️ Certificate of Sacred Consecration 🕉️</div>
               <div class="cert-name">${fullName || 'Devotee'}</div>
               <p style="margin: 4px 0; font-size: 13px; color: #555;"><strong>Gotra:</strong> ${gotra || 'Kashyapa (Universal)'} &nbsp;|&nbsp; <strong>Rashi:</strong> ${rashi || 'Universal'}</p>
-              <p style="margin: 8px 0 4px; font-size: 14px; color: #B87333; font-weight: 700;">${packageTitle || 'Vedic Remedial Seva'}</p>
-              <p style="margin: 0; font-size: 11px; color: #8C827A;">Sankalp Reference ID: ${orderId || 'VS-' + Date.now()}</p>
-              ${donationAmount > 0 ? `<p style="margin: 8px 0 0; font-size: 12px; color: #2E7D32; font-weight: 600;">✓ Includes Vidya Dāna Education Offering: ₹${donationAmount}</p>` : ''}
+              <p style="margin: 8px 0 4px; font-size: 14px; color: #B87333; font-weight: 700;">${packageTitle || 'Vedic Remedial Consultation'}</p>
+              ${kundliDetails ? `<p style="margin: 6px 0; font-size: 12px; color: #4A1818;"><strong>Submitted Birth Details:</strong> ${kundliDetails}</p>` : ''}
+              <p style="margin: 4px 0 0; font-size: 11px; color: #8C827A;">Payment ID: ${paymentId || orderId || 'VS-' + Date.now()}${amountINR ? ` &nbsp;|&nbsp; Amount Paid: ₹${amountINR}` : ''}</p>
             </div>
 
             <!-- Chosen Sacred Mantra -->
@@ -89,17 +92,17 @@ export default async function handler(req, res) {
               ${mantra || 'ॐ सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः'}
             </div>
 
-            <!-- What We Offer On Your Behalf -->
+            <!-- Offering & Consultation Details -->
             <div class="section-box">
-              <div class="section-title">What Vedic Shanti Offers on Your Behalf (Sunrise Seva)</div>
+              <div class="section-title">Consultation &amp; Remedial Alignment Summary</div>
               <p style="margin: 4px 0; font-size: 13.5px;"><strong>Planetary Alignment:</strong> ${planet || 'Universal Harmony'}</p>
-              <p style="margin: 4px 0; font-size: 13.5px;"><strong>Sacred Creatures Served:</strong> ${animal || 'Cows, Birds & Stray Animals'}</p>
-              <p style="margin: 4px 0; font-size: 13.5px;"><strong>Seva Offering Performed:</strong> ${offering || 'Fresh sattvic grains, fodder, and clean water at sunrise'}</p>
+              <p style="margin: 4px 0; font-size: 13.5px;"><strong>Focus Area:</strong> ${animal || 'Classical Vedic Guidance'}</p>
+              <p style="margin: 4px 0; font-size: 13.5px;"><strong>Deliverable Details:</strong> ${offering || 'Personalized Digital Consultation & Sadhana Guide'}</p>
             </div>
 
             <!-- Simple Remedy Pooja Within Their Home -->
             <div class="section-box" style="background: #F4F8F6; border-color: #B7D4C8;">
-              <div class="section-title" style="color: #2E6F56;">Simple Remedy Pooja to Perform Within Your Home</div>
+              <div class="section-title" style="color: #2E6F56;">Simple Remedy Steps to Perform Within Your Home</div>
               <ul class="pooja-list">
                 ${(homePooja && Array.isArray(homePooja) ? homePooja : [
                   'Take a morning bath and light a pure ghee or sesame oil lamp (Diya) facing East or North.',
@@ -111,13 +114,13 @@ export default async function handler(req, res) {
             </div>
 
             <div style="text-align: center; margin: 24px 0;">
-              <a href="https://instagram.com/vedicshanti_official" class="btn" style="color: #ffffff;">View Morning Seva Proof (@vedicshanti_official)</a>
+              <a href="https://instagram.com/vedicshanti_official" class="btn" style="color: #ffffff;">Follow Updates (@vedicshanti_official)</a>
             </div>
 
-            <p style="font-size: 12.5px; color: #666; text-align: center;">May this intentional seva dissolve past planetary bondages and bring lasting peace to your home.</p>
+            <p style="font-size: 12.5px; color: #666; text-align: center;">May this intentional practice dissolve planetary friction and bring lasting peace to your home.</p>
           </div>
           <div class="footer">
-            Vedic Shanti • Classical Remedial Upayas & Sacred Seva<br>
+            Vedic Shanti • Classical Jyotish Consultation &amp; Digital Guides<br>
             Official Updates: @vedicshanti_official
           </div>
         </div>
@@ -134,9 +137,9 @@ export default async function handler(req, res) {
           'Content-Type': 'application/json'
         },
         body: JSON.stringify({
-          from: 'Vedic Shanti <onboarding@resend.dev>',
+          from: senderEmail,
           to: [email],
-          subject: `🕉️ Your Sankalp Certificate, Mantra & Home Pooja Guide: ${packageTitle || 'Vedic Shanti'}`,
+          subject: `🕉️ Your Sankalp Certificate, Mantra & Home Sadhana Guide: ${packageTitle || 'Vedic Shanti'}`,
           html: emailHtml
         })
       });
