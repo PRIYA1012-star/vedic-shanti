@@ -1,0 +1,7 @@
+{
+  "name": "vedic-shanti",
+  "type": "module",
+  "dependencies": {
+    "razorpay": "^2.9.4"
+  }
+}
