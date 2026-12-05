@@ -12,8 +12,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
-  <!-- Cashfree Payments v3 SDK -->
-  <script src="https://sdk.cashfree.com/js/v3/cashfree.js"></script>
+  <!-- Razorpay Standard Checkout SDK -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
   <!-- Custom Spiritual Pastel Styling -->
   <style>
     :root {
@@ -620,8 +620,6 @@
 
   <!-- JAVASCRIPT LOGIC -->
   <script>
-    const cashfree = typeof Cashfree !== 'undefined' ? Cashfree({ mode: 'production' }) : null;
-
     // --- Compliance Policies Data ---
     const POLICY_CONTENT = {
       about: {
@@ -1434,6 +1432,7 @@
       return `Partner 1: ${p1n} (${p1d} ${p1t}, ${p1p}) | Partner 2: ${p2n} (${p2d} ${p2t}, ${p2p})`;
     }
 
+    // --- Razorpay Standard Web Checkout ---
     async function submitOrder() {
       const fullName = document.getElementById('orderFullName').value.trim() || 'Devotee Seeker';
       const email = document.getElementById('orderEmail').value.trim();
@@ -1459,86 +1458,152 @@
       }
 
       const selectedPkg = activePackage || PACKAGES[0];
-      const totalINR = selectedPkg.basePriceINR || 0;
+      const totalINR = Number(selectedPkg.basePriceINR || 0);
 
-      if (!cashfree) {
-        alert('Payment gateway is still loading. Please check your internet connection and refresh.');
+      if (typeof window.Razorpay === 'undefined') {
+        alert('Razorpay Checkout SDK is still loading. Please check your internet connection and refresh.');
         return;
       }
 
       const submitBtn = document.getElementById('paySubmitBtn');
       const originalBtnText = submitBtn.innerText;
       submitBtn.disabled = true;
-      submitBtn.innerText = 'Preparing Sacred Checkout...';
+      submitBtn.innerText = 'Creating Sacred Order...';
 
       try {
-        const orderRes = await fetch('/api/create-cashfree-order', {
+        // STEP 1: Create Razorpay Order on Backend
+        const orderRes = await fetch('/api/create-order', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             amount: totalINR,
-            customerName: fullName,
-            customerEmail: email,
-            customerPhone: phone,
-            serviceName: selectedPkg.title
+            currency: 'INR',
+            receipt: `vs_${selectedPkg.id}_${Date.now()}`,
+            notes: {
+              serviceName: selectedPkg.title,
+              customerName: fullName,
+              customerEmail: email
+            }
           })
         });
 
         const orderData = await orderRes.json();
-        if (!orderRes.ok || !orderData.payment_session_id) {
+        if (!orderRes.ok || !orderData.order_id || !orderData.key_id) {
           alert('Unable to initialize payment: ' + (orderData.error || 'Please verify server settings.'));
+          submitBtn.disabled = false;
+          submitBtn.innerText = originalBtnText;
           return;
         }
 
-        const orderId = orderData.order_id;
-        cashfree.checkout({
-          paymentSessionId: orderData.payment_session_id,
-          redirectTarget: '_modal'
-        }).then(async (result) => {
-          if (result.error) {
-            alert('Payment failed or cancelled: ' + result.error.message);
-            return;
-          }
-          if (result.paymentDetails) {
+        // STEP 2: Open Razorpay Standard Checkout Modal
+        const options = {
+          key: orderData.key_id,
+          amount: orderData.amount,
+          currency: orderData.currency,
+          name: 'Vedic Shanti',
+          description: selectedPkg.title,
+          order_id: orderData.order_id,
+          prefill: {
+            name: fullName,
+            email: email,
+            contact: phone
+          },
+          notes: {
+            gotra,
+            rashi,
+            packageId: selectedPkg.id
+          },
+          theme: {
+            color: '#B87333'
+          },
+          modal: {
+            ondismiss: function () {
+              submitBtn.disabled = false;
+              submitBtn.innerText = originalBtnText;
+            }
+          },
+          handler: async function (response) {
+            submitBtn.innerText = 'Verifying Payment...';
             try {
-              await fetch('/api/send-email', {
+              // STEP 3: Verify Signature on Backend
+              const verifyRes = await fetch('/api/verify-payment', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
-                  email,
-                  fullName,
-                  gotra,
-                  rashi,
-                  packageTitle: selectedPkg.title,
-                  planet: selectedPkg.planet,
-                  animal: selectedPkg.animal,
-                  offering: kundliDetails ? `${selectedPkg.offering} (${kundliDetails})` : selectedPkg.offering,
-                  mantra: selectedPkg.mantra,
-                  homePooja: selectedPkg.homePooja,
-                  orderId,
-                  paymentId: orderId,
-                  amountINR: totalINR,
-                  kundliDetails
+                  razorpay_order_id: response.razorpay_order_id,
+                  razorpay_payment_id: response.razorpay_payment_id,
+                  razorpay_signature: response.razorpay_signature
                 })
               });
-            } catch (err) {
-              console.warn('Email dispatch offline or simulated:', err);
-            }
 
-            const refEl = document.getElementById('confirmedPaymentRef');
-            if (refEl) {
-              refEl.innerText = `Sankalp ID: ${orderId}`;
-              refEl.classList.remove('hidden');
+              const verifyData = await verifyRes.json();
+              if (!verifyRes.ok || !verifyData.verified) {
+                alert('Payment verification failed: ' + (verifyData.error || 'Signature mismatch.'));
+                submitBtn.disabled = false;
+                submitBtn.innerText = originalBtnText;
+                return;
+              }
+
+              try {
+                await fetch('/api/send-email', {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify({
+                    email,
+                    fullName,
+                    gotra,
+                    rashi,
+                    packageTitle: selectedPkg.title,
+                    planet: selectedPkg.planet,
+                    animal: selectedPkg.animal,
+                    offering: kundliDetails ? `${selectedPkg.offering} (${kundliDetails})` : selectedPkg.offering,
+                    mantra: selectedPkg.mantra,
+                    homePooja: selectedPkg.homePooja,
+                    orderId: response.razorpay_order_id,
+                    paymentId: response.razorpay_payment_id,
+                    amountINR: totalINR,
+                    kundliDetails
+                  })
+                });
+              } catch (err) {
+                console.warn('Email dispatch offline or simulated:', err);
+              }
+
+              const refEl = document.getElementById('confirmedPaymentRef');
+              if (refEl) {
+                refEl.innerText = `Sankalp ID: ${response.razorpay_payment_id}`;
+                refEl.classList.remove('hidden');
+              }
+
+              closeCheckoutModal();
+              document.getElementById('confirmationModal').classList.remove('hidden');
+              document.getElementById('confirmationModal').classList.add('flex');
+            } catch (verifyErr) {
+              console.error('Verification error:', verifyErr);
+              alert('Network error while verifying payment. Please save Payment ID: ' + response.razorpay_payment_id);
+            } finally {
+              submitBtn.disabled = false;
+              submitBtn.innerText = originalBtnText;
             }
-            closeCheckoutModal();
-            document.getElementById('confirmationModal').classList.remove('hidden');
-            document.getElementById('confirmationModal').classList.add('flex');
           }
+        };
+
+        const rzp = new window.Razorpay(options);
+
+        rzp.on('payment.failed', function (failureResponse) {
+          const reason =
+            failureResponse?.error?.description ||
+            failureResponse?.error?.reason ||
+            'Payment could not be completed.';
+          alert('Payment failed: ' + reason);
+          submitBtn.disabled = false;
+          submitBtn.innerText = originalBtnText;
         });
+
+        rzp.open();
       } catch (err) {
         console.error('Checkout error:', err);
         alert('Network error while connecting to payment gateway.');
-      } finally {
         submitBtn.disabled = false;
         submitBtn.innerText = originalBtnText;
       }
